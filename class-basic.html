@@ -396,12 +396,67 @@ body.has-bar{padding-bottom:76px}
 .calc-big{font-size:48px;font-weight:800;letter-spacing:-.02em;line-height:1.1}
 .calc-out p{color:#d6d6d6;font-size:15px}
 .calc-out .note{color:#9a9a9a;font-size:12.5px;margin-top:6px}
+.proof{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;border-top:1px solid var(--border-default);margin-top:40px}
+.proof div{padding:24px 16px 0 0}
+.proof b{display:block;font-size:clamp(26px,3vw,36px);font-weight:800;color:var(--text-black);letter-spacing:-.02em}
+.proof span{font-size:14px;color:var(--text-gray)}
+.sc-group{margin-top:28px}
+.sc-group h4{font-size:14px;font-weight:800;color:var(--text-light);letter-spacing:.08em;margin-bottom:10px}
+.sc{display:grid;gap:10px}
+.sc button{display:flex;gap:12px;align-items:flex-start;text-align:left;width:100%;background:#fff;border:1px solid var(--border-light);border-radius:var(--radius-md);padding:16px 18px;font-size:15.5px;color:var(--text-dark);line-height:1.55}
+.tone-a .sc button{background:var(--bg-light);border-color:transparent}
+.sc button i{flex:0 0 20px;margin-top:2px;color:var(--text-muted)}
+.sc button.on{background:var(--text-black);color:#fff;border-color:var(--text-black)}
+.sc button.on i{color:#fff}
+.sc-result{position:sticky;bottom:92px;margin-top:28px;background:var(--bg-dark);color:#fff;border-radius:var(--radius-md);padding:18px 22px;display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+.sc-result b{font-size:22px}
+.sc-result p{color:#d0d0d0;font-size:15px}
+.clips{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.clip .ph{position:relative}
+.clip .dur{position:absolute;right:10px;bottom:10px;background:rgba(0,0,0,.7);color:#fff;font-size:12px;font-weight:700;border-radius:4px;padding:2px 6px}
+.clip h4{font-size:16.5px;font-weight:700;color:var(--text-black);margin:12px 0 4px}
+.clip p{font-size:14.5px;color:var(--text-gray)}
+.tried{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.tried .card b{display:block;font-size:18px;color:var(--text-black);margin-bottom:10px}
+.tried .card q{display:block;font-size:15.5px;color:var(--text-dark);quotes:"“" "”";line-height:1.65}
+.wall{margin-top:40px;text-align:center;font-size:clamp(18px,2vw,22px);font-weight:700;color:var(--text-black);line-height:1.6}
+.order{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.order .col{border-radius:var(--radius-md);padding:32px}
+.order .bad{background:var(--bg-light)}
+.order .good{background:var(--bg-dark);color:#fff}
+.order .col h4{font-size:14px;font-weight:800;letter-spacing:.08em;margin-bottom:16px;color:var(--text-light)}
+.order .good h4{color:#a8a8a8}
+.order ol{list-style:none;display:grid;gap:10px;counter-reset:o}
+.order li{counter-increment:o;display:flex;gap:12px;align-items:center;font-size:16.5px;font-weight:700}
+.order li::before{content:counter(o,decimal-leading-zero);font-size:12px;font-weight:800;color:var(--text-light);flex:0 0 24px}
+.order .bad li{color:var(--text-gray)}
+.order .good li{color:#fff}
+.chg{display:grid;gap:14px;margin-top:40px}
+.chg div{display:grid;grid-template-columns:1fr auto 1fr;gap:16px;align-items:center;background:#fff;border:1px solid var(--border-light);border-radius:var(--radius-md);padding:20px 24px}
+.chg s{color:var(--text-light);font-size:15.5px}
+.chg i{color:var(--text-muted)}
+.chg b{color:var(--text-black);font-size:16px}
+.flow3{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-bottom:40px}
+.flow3 div{border:1.5px solid var(--text-black);border-radius:var(--radius-md);padding:18px;text-align:center;font-weight:700;color:var(--text-black)}
+.flow3 div.hl{background:var(--text-black);color:#fff}
+.flow3 small{display:block;font-size:12px;font-weight:800;color:var(--text-light);letter-spacing:.1em;margin-bottom:4px}
+.demo{display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:stretch}
+.demo .card h4{margin-top:4px}
+.qa-row{display:flex;justify-content:space-between;gap:12px;padding:12px 0;border-bottom:1px dashed var(--border-default);font-size:15px}
+.qa-row:last-child{border-bottom:0}
+.qa-row span{color:var(--text-gray)}.qa-row b{color:var(--text-black);text-align:right}
+.qa-row b.miss{border:1.5px dashed var(--text-black);border-radius:6px;padding:0 8px}
+.fit{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.fit div{display:grid;grid-template-columns:1fr auto 1.2fr;gap:12px;align-items:center;background:#fff;border:1px solid var(--border-light);border-radius:var(--radius-md);padding:18px 20px;font-size:15px}
+.fit span{color:var(--text-gray)}.fit b{color:var(--text-black)}
+.fit i{color:var(--text-muted)}
 .midcta{display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap;background:#fff;border:1.5px solid var(--text-black);border-radius:var(--radius-md);padding:28px 32px;margin-top:56px}
 .midcta b{font-size:20px;color:var(--text-black)}
 .midcta p{font-size:15px;color:var(--text-gray);margin-top:4px}
 
 @media (max-width:1024px){
   .loss,.routine{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .clips{grid-template-columns:repeat(2,minmax(0,1fr))}
   .voices{grid-template-columns:1fr}
   .gnb,.util .txt{display:none}
   .hamb{display:grid}
@@ -448,6 +503,14 @@ body.has-bar{padding-bottom:76px}
   .perday div{border-right:0;border-bottom:1px solid var(--border-light)}
   .perday div:last-child{border-bottom:0}
   .midcta{padding:24px}
+  .proof{grid-template-columns:repeat(2,1fr)}
+  .clips,.tried,.order,.demo,.fit{grid-template-columns:1fr}
+  .flow3{grid-template-columns:repeat(2,1fr)}
+  .chg div{grid-template-columns:1fr;gap:6px}
+  .chg i{transform:rotate(90deg)}
+  .fit div{grid-template-columns:1fr;gap:4px}
+  .fit i{transform:rotate(90deg)}
+  .sc-result{bottom:84px}
   .calc{grid-template-columns:1fr}
   .calc-in,.calc-out{padding:24px}
   .calc-row select{min-width:0;flex:0 0 140px}
@@ -478,346 +541,237 @@ body.has-bar{padding-bottom:76px}
 </nav>
 <main>
 
-<!-- ========== 1단계 · 주의 : 3초 안에 "내 얘기네" ========== -->
+<!-- ══════════ 1막 · 결론 먼저 : 약속 · 다른 점 · 결과 ══════════ -->
 
-<!-- 1. INTRO : 익숙한 방식에 줄 긋기 -->
-<section class="sec tone-a" style="padding-bottom:72px">
-  <div class="wrap">
-    <div class="head center" style="margin-bottom:40px">
-      <p class="eyebrow">웨딩 액세서리 창작 기본과정</p>
-      <h2 class="h2">공예, 지금까지<br>이렇게 배우셨죠?</h2>
-    </div>
-    <ul class="strike">
-      <li><s>도안 받아서 똑같이 따라 만들기</s><i data-lucide="x"></i></li>
-      <li><s>다 만들면 사진 찍어서 피드에 올리고 끝</s><i data-lucide="x"></i></li>
-      <li><s>다음 작품 하려고 또 새 도안 사기</s><i data-lucide="x"></i></li>
-    </ul>
-    <p class="turn">이번엔 도안 없이 내 디자인으로 만들고,<br>팔아보는 데까지 가 봐요</p>
-  </div>
-</section>
-
-<!-- 2. HERO : 인트로와 대비 + 솔직한 단서를 먼저 -->
+<!-- 1. HERO : 약속 -->
 <section class="subhero">
   <div class="wrap">
     <div class="grid c2">
       <div>
-        <p class="eyebrow">창작 기본과정 · VOD 68강</p>
-        <h1>만들 줄 아는 데서 끝나면<br>아깝잖아요</h1>
-        <p class="lead">헤어핀부터 티아라, 한복 장신구까지 내 디자인으로 만드는 법을 배워요. 막히는 손은 피드백데이에서 직접 봐드리고, 다 만들면 팔아볼 곳까지 있어요.</p>
-        <p class="honest"><i data-lucide="info"></i><span>먼저 솔직하게 말씀드릴게요. 수강한다고 모두 입점하는 건 아니에요. 기준을 통과한 작품만 메종아르벨에 올라가요.</span></p>
+        <p class="eyebrow">퇴근 후 손으로 무언가를 만들어 팔고 싶은 분들을 위한 창작 과정</p>
+        <h1>도안 없이 내 디자인으로,<br>팔아보는 데까지 가요</h1>
+        <p class="lead">헤어핀부터 티아라, 한복 장신구까지 12개 모듈, VOD 68강. 막히는 손은 피드백데이에서 직접 봐드리고, 기준을 통과한 작품은 메종아르벨에 올라가요.</p>
+        <p class="honest"><i data-lucide="info"></i><span>먼저 솔직하게 말씀드릴게요. 수강한다고 모두 입점하는 건 아니에요. 기준을 통과한 작품만 올라가요.</span></p>
         <div class="btn-row">
-          <a href="#preview" class="btn btn-primary"><i data-lucide="play"></i>맛보기 영상 먼저 보기</a>
-          <a href="#curriculum" class="btn btn-secondary">커리큘럼 보기</a>
+          <a href="#apply" class="btn btn-primary">수강 신청하기</a>
+          <a href="#preview" class="btn btn-secondary"><i data-lucide="play"></i>맛보기 먼저 보기</a>
         </div>
       </div>
       <div class="ph portrait"><i data-lucide="image"></i>수강생이 직접 디자인한 티아라 클로즈업<br>(얼굴 없이 손 · 작품 중심)</div>
     </div>
-    <div class="stats">
-      <div><b>68강</b><span>VOD 강의 · 44시간 56분</span></div>
-      <div><b>12개</b><span>창작 모듈</span></div>
-      <div><b>분기 1회</b><span>오프라인 피드백데이</span></div>
-      <div><b>365일</b><span>수강 기간</span></div>
-    </div>
   </div>
 </section>
 
-<!-- 3. LOSS : 따라 만들기만 할 때 잃고 있는 것 -->
+<!-- 2. 가격 먼저 + 대표가 실제로 해온 것 -->
 <section class="sec tone-b">
   <div class="wrap">
     <div class="head center">
-      <p class="eyebrow">따라 만들기만 하면</p>
-      <h2 class="h2">예쁘게 만들었는데,<br>남는 게 없었던 적 있죠</h2>
-      <p class="desc">손재주가 없어서가 아니에요. 따라 만드는 방식으로는 이런 게 자꾸 쌓여요.</p>
+      <p class="eyebrow">퀸메이커 창작 기본과정</p>
+      <h2 class="h2">말로만 하는 창작이 아니라,<br>직접 해온 걸 그대로 담았어요</h2>
+      <p class="desc">4평 공방에서 시작해서, 매달 새 디자인을 내고 수강생 작품을 파는 편집숍까지 만들었어요.</p>
     </div>
-    <div class="loss">
-      <div class="card"><span class="lt">서랍 속</span><h4>완성작이 상자에만 쌓여요</h4><p>하나 끝내면 다음 거, 또 다음 거. 정작 쓸 데도 팔 데도 없어서 서랍만 채워요.</p></div>
-      <div class="card"><span class="lt">도안값</span><h4>새로 만들 때마다 도안을 또 사요</h4><p>내 디자인이 없으니까, 새 작품을 하려면 늘 누군가의 도안이 필요해요.</p></div>
-      <div class="card"><span class="lt">팔 수 없음</span><h4>따라 만든 건 팔 수가 없어요</h4><p>남의 도안 그대로 만든 작품은 저작권 때문에 내 이름으로 팔 수 없어요.</p></div>
-      <div class="card"><span class="lt">언젠가</span><h4>"나중에 팔아봐야지"만 1년째</h4><p>사진은 어떻게 찍고 가격은 얼마로 할지, 생각만 하다가 한 해가 지나가요.</p></div>
+    <div class="pricebox" style="grid-template-columns:1fr">
+      <div class="l center">
+        <span class="chip on">얼리버드</span>
+        <p class="mt16"><del>정가 1,100,000원</del></p>
+        <p class="big">820,000<small>원</small></p>
+        <p class="note mt8">VOD 68강 · 365일 수강 · 재료 별도 <span class="ck">[클라이언트 확인 필요: 오픈 시점 판매가 · 할인 기한]</span></p>
+      </div>
     </div>
+    <div class="proof">
+      <div><b>2년 · 20개</b><span>매달 하나씩 공개한 새 디자인</span></div>
+      <div><b>13개</b><span>메종아르벨 입점 브랜드 (2026년 9월)</span></div>
+      <div><b>40만원대</b><span>수강생이 메종아르벨에서 판 티아라</span></div>
+      <div><b>2025 · 2026</b><span>SBS 생방송투데이 · 게임 팝업 티아라 제작</span></div>
+    </div>
+    <p class="note mt16"><span class="ck">[클라이언트 확인 필요: 입점 브랜드 수 최신 기준 · 방송/협업 표기 문구]</span></p>
   </div>
 </section>
 
-<!-- ========== 2단계 · 욕구 : 머릿속에서 먼저 써 보게 ========== -->
-
-<!-- 4. WORDLESS : 말 없이 작품만 -->
+<!-- 3. 받는 것 : 3가지 구성 -->
 <section class="sec tone-a">
   <div class="wrap">
     <div class="head center">
-      <p class="eyebrow">수강생 작품</p>
-      <h2 class="h2">설명보다,<br>수강생이 만든 걸 먼저 보세요</h2>
+      <p class="eyebrow">과정 구성</p>
+      <h2 class="h2">배우고, 확인받고, 팔아보는<br>세 가지 구성</h2>
     </div>
     <div class="grid c3">
-      <div class="ph sq"><i data-lucide="image"></i>수강생 창작 티아라</div>
-      <div class="ph sq"><i data-lucide="image"></i>수강생 창작 헤어피스</div>
-      <div class="ph sq"><i data-lucide="image"></i>수강생 창작 헤어콤</div>
-      <div class="ph sq"><i data-lucide="image"></i>수강생 창작 이어링</div>
-      <div class="ph sq"><i data-lucide="image"></i>수강생 창작 한복 장신구</div>
-      <div class="ph sq"><i data-lucide="image"></i>착용 컷 (얼굴 없이 뒷모습)</div>
+      <div class="card soft"><div class="ph"><i data-lucide="monitor-play"></i>강의 화면 · 수업 자료 PDF</div><span class="num">01 · VOD 68강</span><h3>원리를 배우는 강의</h3><p>도안을 그대로 주지 않아요. 왜 이렇게 놓는지 원리를 배우고, 꽃 하나 디테일 하나를 바꿔 내 디자인으로 만들어요.</p><p class="src">44시간 56분 · 디지털 자료 20개(173쪽) · 365일</p></div>
+      <div class="card soft"><div class="ph"><i data-lucide="hand"></i>피드백데이 현장</div><span class="num">02 · 피드백데이</span><h3>손을 직접 확인받는 자리</h3><p>막힌 작품을 들고 오세요. 영상으로는 안 보이는 힘 조절과 각도를 바로 앞에서 짚어드려요.</p><p class="src">분기 1회 · 2시간 · 최대 4명 · 수강 중 무료</p></div>
+      <div class="card soft"><div class="ph"><i data-lucide="store"></i>메종아르벨 상품 페이지</div><span class="num">03 · 메종아르벨</span><h3>팔아볼 수 있는 곳</h3><p>기준을 통과한 작품은 퀸메이커가 운영하는 웨딩 편집숍에 내 브랜드로 올라가요. 혼자 판매처를 찾지 않아도 돼요.</p><p class="src">수료 후 선별 입점 <span class="ck">[클라이언트 확인 필요: 입점 기준]</span></p></div>
     </div>
-    <p class="note mt16 center"><span class="ck">[클라이언트 확인 필요: 수강생 작품 사진 · 사용 동의 · 작가명 표기 여부]</span></p>
   </div>
 </section>
 
-<!-- 5. CHAT : 가장 많은 오해부터 대화로 -->
+<!-- ══════════ 4막 미리보기 · 나 같은 사람 ══════════ -->
+
+<!-- 4. 셀프 체크 -->
 <section class="sec tone-b">
-  <div class="wrap">
-    <div class="head center">
-      <p class="eyebrow">상담에서 제일 먼저 나오는 질문</p>
-      <h2 class="h2">결제 전에 다들<br>이것부터 물어보세요</h2>
-    </div>
-    <div class="chat">
-      <div class="bub me"><small>수강 문의</small>공예는 직접 봐야 하잖아요. 오프라인 수업은 없어요?</div>
-      <div class="bub you"><small>퀸메이커</small>강의는 VOD예요. 제대로 봐드리려면 1:1이나 1:2가 한계라서요. 대신 분기마다 4명까지만 모여서, 만든 작품을 직접 보고 고쳐드리는 피드백데이를 열어요. 수강 기간엔 무료예요.</div>
-      <div class="bub me"><small>수강 문의</small>그럼 배우고 나서는요? 만든 걸 어떻게 팔아요?</div>
-      <div class="bub you"><small>퀸메이커</small>만드는 건 잘해야 하는 거고, 파는 건 또 다른 얘기라 쉽지 않아요. 그래서 기준을 통과한 작품은 저희가 운영하는 웨딩 편집숍, 메종아르벨에서 판매를 시작할 수 있게 도와드려요. 혼자 시작하지 않아도 돼요.</div>
-    </div>
-  </div>
-</section>
-
-<!-- 6. FORMULA : 구조를 한 줄로 -->
-<section class="sec dark">
-  <div class="wrap">
-    <div class="head center">
-      <p class="eyebrow">창작 기본과정은 이렇게 돌아가요</p>
-      <h2 class="h2">배우고, 확인받고,<br>팔아봐요</h2>
-    </div>
-    <div class="formula">
-      <div class="f"><div class="icon-box"><i data-lucide="monitor-play"></i></div><b>VOD 68강</b><p>퇴근 후, 주말에 내 속도대로 들어요</p></div>
-      <div class="plus">+</div>
-      <div class="f"><div class="icon-box"><i data-lucide="hand"></i></div><b>피드백데이</b><p>막힌 작품을 들고 와서 직접 확인받아요</p></div>
-      <div class="plus">+</div>
-      <div class="f"><div class="icon-box"><i data-lucide="store"></i></div><b>메종아르벨</b><p>기준을 통과한 작품은 내 브랜드로 올라가요</p></div>
-    </div>
-  </div>
-</section>
-
-<!-- 7. BASE TRUST : 결제 전에 직접 확인 -->
-<section class="sec tone-a" id="preview">
   <div class="wrap narrow">
     <div class="head center">
-      <p class="eyebrow">맛보기</p>
-      <h2 class="h2">결제하기 전에,<br>강의 화면부터 보세요</h2>
-      <p class="desc">손을 얼마나 가까이 찍었는지, 설명 속도가 나한테 맞는지 직접 보고 정하세요.</p>
+      <p class="eyebrow">셀프 체크</p>
+      <h2 class="h2">이 중 3개 이상이면,<br>이 과정이 필요한 분이에요</h2>
+      <p class="desc">읽다가 '어, 내 얘기인데?' 싶은 문장을 눌러보세요.</p>
     </div>
-    <div class="ph wide"><i data-lucide="play-circle"></i>맛보기 영상 (기본 스킬 모듈 중 3~5분)<br><span class="ck">[클라이언트 확인 필요: 맛보기 영상 원본]</span></div>
-    <div class="grid c3 mt24">
-      <div class="ph"><i data-lucide="image"></i>강의 화면 캡처</div>
-      <div class="ph"><i data-lucide="file-text"></i>수업 자료 PDF 미리보기</div>
-      <div class="ph"><i data-lucide="image"></i>실물 크기 도안 미리보기</div>
-    </div>
-    <div class="badge-row" style="justify-content:center">
-      <span class="b"><i data-lucide="file-text"></i>디지털 자료 20개 (수업 자료 14개 · 173쪽)</span>
-      <span class="b"><i data-lucide="calendar-check"></i>365일 다시 보기</span>
-      <span class="b"><i data-lucide="messages-square"></i>수강생 카톡방</span>
-    </div>
+    <div class="sc-group"><h4>창작</h4><div class="sc"><button type="button" data-sc><i data-lucide="check"></i><span>도안이 있으면 곧잘 만드는데, 빈 종이 앞에서는 뭘 만들어야 할지 손이 멈춰요.</span></button><button type="button" data-sc><i data-lucide="check"></i><span>마음에 드는 디자인을 보면 일단 도안부터 찾아요. 내 걸로 바꿔볼 생각은 잘 안 들어요.</span></button><button type="button" data-sc><i data-lucide="check"></i><span>비즈, 꽃, 레진까지 이것저것 배워봤는데, 정작 '내 작품'이라고 할 만한 건 없어요.</span></button></div></div><div class="sc-group"><h4>완성</h4><div class="sc"><button type="button" data-sc><i data-lucide="check"></i><span>영상이랑 똑같이 꼬았는데 내 건 자꾸 비뚤어져요. 뭐가 다른지 물어볼 데가 없어요.</span></button><button type="button" data-sc><i data-lucide="check"></i><span>원데이 클래스에선 잘 만들었는데, 집에 와서 혼자 하려니 기억이 안 나요.</span></button><button type="button" data-sc><i data-lucide="check"></i><span>다 만들고 나면 지쳐서, 완성작이 상자 속에 그대로 들어가 있어요.</span></button></div></div><div class="sc-group"><h4>판매</h4><div class="sc"><button type="button" data-sc><i data-lucide="check"></i><span>언젠가 팔아봐야지 하면서, 피드에 올리고 '예쁘다' 댓글 받는 걸로 끝나요.</span></button><button type="button" data-sc><i data-lucide="check"></i><span>팔고는 싶은데 어디에 올려야 할지, 가격을 얼마로 해야 할지 모르겠어요.</span></button><button type="button" data-sc><i data-lucide="check"></i><span>티아라는 결혼식 때 한 번 쓰는 거라, 정말 사는 사람이 있을지 반신반의해요.</span></button></div></div><div class="sc-group"><h4>시간</h4><div class="sc"><button type="button" data-sc><i data-lucide="check"></i><span>회사는 계속 다닐 거예요. 그래도 퇴근 후 몇 시간은 내 걸로 채우고 싶어요.</span></button><button type="button" data-sc><i data-lucide="check"></i><span>결제만 해놓고 못 들은 온라인 강의가 이미 몇 개 있어요.</span></button><button type="button" data-sc><i data-lucide="check"></i><span>나이 들어서도 손으로 계속할 수 있는 일을 지금부터 준비하고 싶어요.</span></button></div></div>
+    <div class="sc-result"><div><b id="sc-n">0</b>개 골랐어요<p id="sc-msg">해당하는 문장을 눌러보세요</p></div><a href="#why" class="btn btn-primary" style="background:#fff;color:#1a1a1a">왜 그런지 보기</a></div>
   </div>
 </section>
 
-<!-- 8. RESULT ANCHOR : 숫자 하나로 기준점 -->
-<section class="sec tone-b">
+<!-- 5. 후기 1 : 먼저 해 본 사람들 -->
+<section class="sec dark">
   <div class="wrap">
-    <div class="head center">
-      <p class="eyebrow">메종아르벨 판매 사례</p>
-      <h2 class="h2">경력 1년이 안 됐는데,<br>이 가격에 팔렸어요</h2>
-      <p class="desc">둘 다 창작 기본과정을 듣고 메종아르벨에 입점한 수강생이에요. 그전에는 하나도 못 팔아 봤어요.</p>
-    </div>
-    <div class="anchor">
-      <div class="card"><span class="chip">50대 후반 · 은퇴 후 시작</span><p class="big">40만원<small>대</small></p><h4>직접 디자인한 티아라</h4><p>퇴직 후에 뭔가 해보고 싶어서 시작했어요. 지금 메종아르벨에서 제일 열심히 하는 작가님이에요.</p><div class="ph wide mt16"><i data-lucide="image"></i>판매된 티아라 사진</div><p class="note mt8"><span class="ck">[클라이언트 확인 필요: 수강생 동의 · 브랜드명 · 정확한 판매가 · 판매 시점]</span></p></div>
-      <div class="card"><span class="chip">입점 수강생</span><p class="big">10만원<small>대</small></p><h4>직접 디자인한 작품</h4><p>수강하고 입점한 뒤, 메종아르벨에서 첫 판매를 했어요.</p><div class="ph wide mt16"><i data-lucide="image"></i>판매된 작품 사진</div><p class="note mt8"><span class="ck">[클라이언트 확인 필요: 수강생 동의 · 작품 정보 · 판매 시점]</span></p></div>
-    </div>
-    <p class="tip"><b>사례는 사례일 뿐이에요</b> — 판매 금액은 작품과 운영에 따라 달라요. 수익을 약속드리진 않아요.</p>
-  </div>
-</section>
-
-<!-- 9. USE : 시장이 좁지 않냐는 질문에 -->
-<section class="sec tone-a">
-  <div class="wrap">
-    <div class="head center">
-      <p class="eyebrow">찾는 사람</p>
-      <h2 class="h2">"시장이 너무 좁지 않아요?"<br>생각보다 찾는 곳이 많아요</h2>
-      <p class="desc">이름은 웨딩 액세서리지만, 사실은 와이어로 만드는 커스텀 주얼리에 가까워요.</p>
-    </div>
-    <div class="grid c5">
-      <div class="card soft"><div class="ph sq"><i data-lucide="image"></i></div><h4>신부 본식 · 2부</h4><p>하나뿐인 웨딩 액세서리</p></div>
-      <div class="card soft"><div class="ph sq"><i data-lucide="image"></i></div><h4>아이 발레 · 행사</h4><p>무대에 서는 날 쓰는 티아라</p></div>
-      <div class="card soft"><div class="ph sq"><i data-lucide="image"></i></div><h4>스냅 촬영 소품</h4><p>웨딩 · 프로필 촬영 때</p></div>
-      <div class="card soft"><div class="ph sq"><i data-lucide="image"></i></div><h4>드레스숍</h4><p>드레스와 같이 나가는 액세서리</p></div>
-      <div class="card soft"><div class="ph sq"><i data-lucide="image"></i></div><h4>브랜드 팝업</h4><p>게임 팝업에 들어간 티아라도 만들었어요</p></div>
-    </div>
-  </div>
-</section>
-
-<!-- 10. ROADMAP : 히어로 약속을 다시 -->
-<section class="sec tone-b">
-  <div class="wrap">
-    <div class="head center">
-      <p class="eyebrow">수강 기간</p>
-      <h2 class="h2">주말에 3~4시간씩 하면,<br>두 달쯤이면 내 디자인이 나와요</h2>
-      <p class="desc">평일엔 못 해도 괜찮아요. 수강 기간이 365일이라 내 속도대로 들으면 돼요.</p>
-    </div>
-    <div class="steps s6">
-      <div class="step"><span class="sn">STEP 01</span><h4>기본기</h4><p>재료 가이드 · 기본 스킬</p></div>
-      <div class="step"><span class="sn">STEP 02</span><h4>작은 작품</h4><p>헤어핀 · 헤어콤 · 이어링</p></div>
-      <div class="step"><span class="sn">STEP 03</span><h4>큰 구조</h4><p>헤어피스 · 헤어밴드 · 티아라</p></div>
-      <div class="step"><span class="sn">STEP 04</span><h4>내 디자인</h4><p>컬러링 · 재료의 확장</p></div>
-      <div class="step"><span class="sn">STEP 05</span><h4>확인받기</h4><p>분기 피드백데이</p></div>
-      <div class="step"><span class="sn">STEP 06</span><h4>팔아보기</h4><p>메종아르벨 선별 입점</p></div>
-    </div>
-    <div class="calc mt40" id="calc">
-      <div class="calc-in">
-        <p class="calc-t">내 시간으로 계산해 보세요</p>
-        <div class="calc-row"><label for="c-wd">평일에 하루</label><select id="c-wd"><option value="0">못 해요</option><option value="0.5">30분</option><option value="1" selected>1시간</option><option value="2">2시간</option></select></div>
-        <div class="calc-row"><label for="c-dn">평일 중</label><select id="c-dn"><option value="1">1일</option><option value="2" selected>2일</option><option value="3">3일</option><option value="5">5일</option></select></div>
-        <div class="calc-row"><label for="c-we">주말에</label><select id="c-we"><option value="0">못 해요</option><option value="2">2시간</option><option value="3.5" selected>3~4시간</option><option value="6">6시간</option><option value="8">하루 종일</option></select></div>
+    <div class="car-wrap">
+      <div class="head split">
+        <div><p class="eyebrow">수강생 후기</p><h2 class="h2">먼저 해 본 분들이<br>보내준 이야기</h2><p class="desc">카톡으로 받은 그대로 보여드려요.</p></div>
+        <div class="car-nav"><button data-prev aria-label="이전"><i data-lucide="chevron-left"></i></button><button data-next aria-label="다음"><i data-lucide="chevron-right"></i></button></div>
       </div>
-      <div class="calc-out">
-        <span class="lbl">한 주에 <b id="c-h">5.5</b>시간이면</span>
-        <p class="calc-big">약 <b id="c-w">6</b>주</p>
-        <p id="c-m">두 달 안쪽이면 STEP 04 내 디자인까지 갈 수 있어요</p>
-        <p class="note">대표 상담 기준(주말 3~4시간 → 약 두 달)으로 계산한 예상이에요. 손 속도에 따라 달라요. <span class="ck">[클라이언트 확인 필요: 계산 기준 시간 확인]</span></p>
+      <div class="car">
+        <div class="review"><div class="ph tall"><i data-lucide="image"></i>카톡 후기 캡처 원본 (이름 가림)</div><h4>"도안 없이 처음으로 내 걸 만들었어요"</h4><p><span class="ck">[클라이언트 확인 필요: 첫 창작 작품 후기 원문 + 사용 동의]</span></p><span class="who">직장인 수강생 · 이니셜</span></div>
+        <div class="review"><div class="ph tall"><i data-lucide="image"></i>카톡 후기 캡처 원본 (이름 가림)</div><h4>"피드백데이에서 손이 고쳐졌어요"</h4><p><span class="ck">[클라이언트 확인 필요: 후기 원문 + 사용 동의]</span></p><span class="who">수강생 · 이니셜</span></div>
+        <div class="review"><div class="ph tall"><i data-lucide="image"></i>카톡 후기 캡처 원본 (이름 가림)</div><h4>"처음으로 내 작품이 팔렸어요"</h4><p><span class="ck">[클라이언트 확인 필요: 후기 원문 + 사용 동의]</span></p><span class="who">입점 수강생 · 브랜드명</span></div>
+        <div class="review"><div class="ph tall"><i data-lucide="image"></i>카톡 후기 캡처 원본 (이름 가림)</div><h4>"육아하면서도 끝까지 들었어요"</h4><p><span class="ck">[클라이언트 확인 필요: 후기 원문 + 사용 동의]</span></p><span class="who">수강생 · 이니셜</span></div>
       </div>
     </div>
-    <script>
-    (function(){
-      const BASE=30; // 주 3.5시간 × 약 8.5주 (대표 상담 기준)
-      const $=id=>document.getElementById(id);
-      function run(){
-        const wd=+$('c-wd').value, dn=+$('c-dn').value, we=+$('c-we').value;
-        const h=wd*dn+we; $('c-dn').disabled=(wd===0);
-        $('c-h').textContent=(wd===0?we:h);
-        const hh=wd===0?we:h;
-        if(!hh){$('c-w').textContent='-';$('c-m').textContent='한 주에 1시간이라도 내야 시작할 수 있어요';return;}
-        const w=Math.max(1,Math.ceil(BASE/hh)); $('c-w').textContent=w;
-        const m=w/4.3;
-        $('c-m').textContent = w>52 ? '365일 수강 기간 안에 끝내려면 시간을 조금 더 내 보세요'
-          : (m<=2 ? '두 달 안쪽이면 STEP 04 내 디자인까지 갈 수 있어요' : '약 '+Math.round(m)+'개월. 365일 수강 기간 안에 충분히 끝나요');
-      }
-      ['c-wd','c-dn','c-we'].forEach(id=>$(id).addEventListener('change',run)); run();
-    })();
-    </script>
-    <p class="tip"><b>기간 안내</b> — 강의만 몰아 보면 2~3일이면 끝나지만, 손은 만들어 본 시간만큼 늘어요. 다 듣고 나서도 계속 연습하는 만큼 실력이 늘어요.</p>
   </div>
 </section>
 
-<!-- ========== 3단계 · 신뢰 : 혜택을 본 다음에 사람 이야기 ========== -->
+<!-- ══════════ 2막 · 공감 → 반전 ══════════ -->
 
-<!-- 11. FOUNDER -->
-<section class="sec tone-a">
+<!-- 6. 대표 이야기 -->
+<section class="sec tone-a" id="why">
   <div class="wrap split">
     <div class="media"><div class="ph portrait"><i data-lucide="image"></i>구효은 대표 작업 컷 (손 · 작업대 중심)</div></div>
     <div class="story">
       <p class="eyebrow">대표 이야기</p>
-      <h2 class="h2">저도 퇴근하고<br>팔 수 있는 걸 찾아다녔어요</h2>
-      <p>20대 때 다닌 회사는 야근이 일상인 곳이었어요. 이 일을 평생은 못 하겠다 싶어서, 회사를 다니면서도 계속 뭔가를 배웠어요. 블로그, 애드센스 같은 건 도저히 손에 안 잡혔고요. <strong>내 손으로 만들어서 팔 수 있는 게 없을까</strong>, 그것만 찾아다녔어요.</p>
-      <p>그러다 만난 게 와이어로 만드는 웨딩 액세서리였어요. 4평짜리 공방에서 시작해서 지금은 매달 새 디자인을 공개하고 있어요. 제가 가르치는 기준은 하나예요. <strong>돈값 하는 디자인.</strong> 같은 시간을 들일 거면, 디테일을 더 챙겨서 제값을 받자는 거예요.</p>
-      <blockquote class="q">"이거 배워도 뭔가는 해야 해요.<br>근데 하면, 이렇게 될 수 있어요."<cite>— 퀸메이커 대표 구효은</cite></blockquote>
-      <div class="badge-row">
-        <span class="b"><i data-lucide="tv"></i>SBS 생방송투데이 출연 (2025)</span>
-        <span class="b"><i data-lucide="crown"></i>와일드 리프트 팝업 티아라 제작 (2026)</span>
+      <h2 class="h2">"어떻게 팔아요?"<br>상담에서 제일 많이 듣는 질문이에요</h2>
+      <p>20대 때 다닌 회사는 야근이 일상이었어요. 이 일을 평생은 못 하겠다 싶어서, 회사를 다니면서도 계속 뭔가를 배웠어요. 블로그, 애드센스 같은 건 손에 안 잡혔고요. <strong>내 손으로 만들어서 팔 수 있는 게 없을까</strong>, 그것만 찾아다녔어요.</p>
+      <p>그러다 와이어로 만드는 웨딩 액세서리를 만났고, 4평 공방에서 시작했어요. 지금 상담하러 오시는 분들도 그때의 저랑 비슷해요. 손재주는 이미 있어요. 다들 제일 먼저 "이거 만들어서 어떻게 팔아요?"를 물어보세요.</p>
+      <p>그런데 이야기를 나눠 보면, 막힌 건 파는 법보다 한 단계 앞이에요. <strong>팔 수 있는 '내 디자인'이 아직 없는 거예요.</strong> 남의 도안으로 만든 건 아무리 예뻐도 내 이름으로 팔 수 없거든요.</p>
+      <blockquote class="q">"만드는 건 당연히 잘해야 하는 거고,<br>파는 건 또 다른 이야기예요."<cite>— 퀸메이커 대표 구효은</cite></blockquote>
+    </div>
+  </div>
+</section>
+
+<!-- 7. 강의 속 장면 -->
+<section class="sec tone-b">
+  <div class="wrap">
+    <div class="head center">
+      <p class="eyebrow">강의 속 장면</p>
+      <h2 class="h2">대표가 강의에서<br>실제로 하는 말을 짧게 담았어요</h2>
+      <p class="desc">따라 만들기 전에 먼저 알아야 할 것들이에요.</p>
+    </div>
+    <div class="clips">
+      <div class="clip"><div class="ph wide"><i data-lucide="play-circle"></i><span class="dur">0:30</span></div><h4>도안만 보지 마세요</h4><p>도안은 참고만. 직접 놓아보고 내 걸로 만들어 보세요.</p></div>
+      <div class="clip"><div class="ph wide"><i data-lucide="play-circle"></i><span class="dur">0:30</span></div><h4>돈값 하는 디자인</h4><p>7천원 백반과 7만원 한식의 차이는 담는 디테일이에요.</p></div>
+      <div class="clip"><div class="ph wide"><i data-lucide="play-circle"></i><span class="dur">0:30</span></div><h4>같은 시간, 더 높은 값</h4><p>같은 시간을 들일 거면, 디테일을 챙겨서 제값을 받아요.</p></div>
+      <div class="clip"><div class="ph wide"><i data-lucide="play-circle"></i><span class="dur">0:30</span></div><h4>재료는 이것부터</h4><p>몇백 가지 재료 중에, 처음엔 많이 쓰는 꽃·수술·잎만.</p></div>
+      <div class="clip"><div class="ph wide"><i data-lucide="play-circle"></i><span class="dur">0:30</span></div><h4>꽃 하나만 바꿔도</h4><p>같은 구조에 꽃과 색만 바꾸면 전혀 다른 작품이 돼요.</p></div>
+      <div class="clip"><div class="ph wide"><i data-lucide="play-circle"></i><span class="dur">0:30</span></div><h4>남의 작품 보는 것도 공부</h4><p>피드백데이에선 다른 사람 작품을 보는 것만으로도 늘어요.</p></div>
+    </div>
+    <p class="note mt16 center"><span class="ck">[클라이언트 확인 필요: 강의 클립 원본 · 길이]</span></p>
+  </div>
+</section>
+
+<!-- 8. 다 해봤죠 -->
+<section class="sec tone-a">
+  <div class="wrap">
+    <div class="head center">
+      <p class="eyebrow">같은 고민</p>
+      <h2 class="h2">혹시 이것도<br>다 해보지 않았나요?</h2>
+    </div>
+    <div class="tried">
+      <div class="card"><b>공예를 하나 더 배웠어요</b><q>비즈, 꽃, 레진까지 해봤어요. 할 줄 아는 건 많아졌는데, 어떻게 돈으로 바꿀지는 여전히 모르겠어요.</q></div>
+      <div class="card"><b>도안을 또 샀어요</b><q>새 작품을 하려면 새 도안이 필요했어요. 도안대로 만든 건 팔 수도 없고요.</q></div>
+      <div class="card"><b>원데이 클래스를 또 들었어요</b><q>그날은 잘 만들었는데, 집에 와서 혼자 하려니 기억이 잘 안 났어요.</q></div>
+      <div class="card"><b>영상 보면서 혼자 해봤어요</b><q>독학해 보려 해도 어려워서 금방 포기했어요. 하지 말라는 건 다 하고 있더라고요.</q></div>
+    </div>
+    <p class="wall">시간 쪼개서 배우고, 도안 사고, 영상 보고.<br>열심히 했는데도 '내 작품'은 아직 없어요.</p>
+    <p class="note mt16 center">공예 수강생 후기와 대표 상담 내용을 바탕으로 다시 썼어요.</p>
+  </div>
+</section>
+
+<!-- 9. 순서가 거꾸로 -->
+<section class="sec tone-b">
+  <div class="wrap">
+    <div class="head center">
+      <p class="eyebrow">막힌 진짜 이유</p>
+      <h2 class="h2">손재주가 부족했던 게 아니라,<br>순서가 거꾸로였어요</h2>
+      <p class="desc">팔 곳을 찾기 전에, 먼저 '팔 수 있는 내 디자인'이 있어야 해요.</p>
+    </div>
+    <div class="order">
+      <div class="col bad"><h4>다들 이렇게 해요</h4><ol><li>도안 사서 따라 만들기</li><li>완성하면 피드에 올리기</li><li>팔 곳 찾아보기</li><li>도안 작품이라 못 팖</li><li>다시 새 도안 사기</li></ol></div>
+      <div class="col good"><h4>사실 이 순서예요</h4><ol><li>재료와 원리 익히기</li><li>꽃 · 디테일 바꿔 내 디자인 만들기</li><li>피드백데이에서 확인받기</li><li>기준 통과 → 메종아르벨 입점</li><li>내 이름으로 첫 판매</li></ol></div>
+    </div>
+    <div class="chg">
+      <div><s>도안대로 만든 작품</s><i data-lucide="arrow-right"></i><b>내 이름으로 팔 수 있는 작품</b></div>
+      <div><s>새 작품마다 새 도안</s><i data-lucide="arrow-right"></i><b>원리를 알아서 계속 새 디자인</b></div>
+      <div><s>막히면 혼자 끙끙</s><i data-lucide="arrow-right"></i><b>피드백데이에서 바로 짚어줌</b></div>
+      <div><s>서랍 속 완성작</s><i data-lucide="arrow-right"></i><b>메종아르벨 상품 페이지</b></div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════ 3막 · 납득 ══════════ -->
+
+<!-- 10. 이 과정에서 하는 것 -->
+<section class="sec tone-a">
+  <div class="wrap">
+    <div class="head center">
+      <p class="eyebrow">이 과정에서 하는 것</p>
+      <h2 class="h2">보고, 만들고, 확인받다 보면<br>내 디자인이 나와요</h2>
+      <p class="desc">손이 막히는 곳이 지금 내가 연습할 부분이에요. 거기를 피드백데이에서 짚어드려요.</p>
+    </div>
+    <div class="flow3">
+      <div><small>01</small>강의 보기</div>
+      <div><small>02</small>키트로 만들기</div>
+      <div><small>03</small>꽃 · 디테일 바꾸기</div>
+      <div class="hl"><small>04</small>막힌 곳 확인받기</div>
+    </div>
+    <div class="demo">
+      <div class="card soft"><span class="num">예시 · 헤어콤 모듈</span><h4>같은 구조에서 바꿔 보기</h4>
+        <div class="qa-row"><span>강의 속 디자인</span><b>장미 + 진주 헤어콤</b></div>
+        <div class="qa-row"><span>꽃 바꾸기</span><b>장미 → 작은 들꽃</b></div>
+        <div class="qa-row"><span>디테일 바꾸기</span><b>진주 → 스톤 포인트</b></div>
+        <div class="qa-row"><span>막힌 곳</span><b class="miss">균형이 한쪽으로 쏠려요</b></div>
+        <p class="note mt8"><span class="ck">[클라이언트 확인 필요: 모듈 실제 예시 · 사진]</span></p>
       </div>
-      <p class="note mt8"><span class="ck">[클라이언트 확인 필요: 방송 · 협업 표기 문구와 이미지 사용 가능 여부]</span></p>
+      <div class="ph"><i data-lucide="image"></i>강의 디자인 → 수강생이 바꾼 디자인 비교 사진</div>
     </div>
   </div>
 </section>
 
-<!-- 12. REVIEWS : 첫 후기는 인트로 주장을 고객 말로 -->
-<section class="sec tone-b">
-  <div class="wrap">
-    <div class="head split">
-      <div><p class="eyebrow">수강생 후기</p><h2 class="h2">수강생들이 보내준 이야기</h2><p class="desc">카톡으로 받은 그대로 보여드려요.</p></div>
-      <div class="car-nav"><button data-prev aria-label="이전"><i data-lucide="chevron-left"></i></button><button data-next aria-label="다음"><i data-lucide="chevron-right"></i></button></div>
+<!-- 11. 커리큘럼 + 재료 -->
+<section class="sec tone-b" id="curriculum">
+  <div class="wrap narrow">
+    <div class="head center">
+      <p class="eyebrow">커리큘럼</p>
+      <h2 class="h2">한눈에 보는<br>12개 모듈</h2>
+      <p class="desc">재료와 기본 스킬부터 잡고, 작품 종류를 하나씩 늘려가요.</p>
     </div>
-    <div class="car-wrap"><div class="car">
-      <div class="review"><div class="ph tall"><i data-lucide="image"></i>카톡 후기 캡처 원본 (이름 가림)</div><h4>"도안 없이 처음으로 내 걸 만들었어요"</h4><p><span class="ck">[클라이언트 확인 필요: 첫 창작 작품 후기 원문 + 사용 동의]</span></p><span class="who">직장인 수강생 · 이니셜</span></div>
-      <div class="review"><div class="ph tall"><i data-lucide="image"></i>카톡 후기 캡처 원본 (이름 가림)</div><h4>피드백데이에서 손을 고친 후기</h4><p><span class="ck">[클라이언트 확인 필요: 후기 원문 + 사용 동의]</span></p><span class="who">수강생 · 이니셜</span></div>
-      <div class="review"><div class="ph tall"><i data-lucide="image"></i>카톡 후기 캡처 원본 (이름 가림)</div><h4>메종아르벨 첫 판매 후기</h4><p><span class="ck">[클라이언트 확인 필요: 후기 원문 + 사용 동의]</span></p><span class="who">입점 수강생 · 브랜드명</span></div>
-      <div class="review"><div class="ph tall"><i data-lucide="image"></i>카톡 후기 캡처 원본 (이름 가림)</div><h4>육아하면서 끝까지 들은 후기</h4><p><span class="ck">[클라이언트 확인 필요: 후기 원문 + 사용 동의]</span></p><span class="who">수강생 · 이니셜</span></div>
-    </div></div>
-    <div class="grid c2 mt40">
-      <div class="ph wide"><i data-lucide="image"></i>수강생 카톡방 대화 캡처 (프로필 · 이름 블러)</div>
-      <div class="ph wide"><i data-lucide="image"></i>피드백데이 현장 사진</div>
-    </div>
-    <div class="midcta">
-      <div><b>여기까지 보고 마음이 정해졌다면</b><p>바로 신청하셔도 돼요. 아직 궁금한 게 남았다면 아래에서 하나씩 짚어드릴게요.</p></div>
-      <a href="#apply" class="btn btn-primary">수강 신청하러 가기</a>
-    </div>
+    <div class="acc"><div class="acc-item open"><button class="acc-q"><span><span class="tag">01</span>재료 가이드</span><i data-lucide="chevron-down"></i></button><div class="acc-a">와이어, 스톤, 진주, 부자재. 뭘 어떤 기준으로 고르는지부터 알려드려요<br><span class="note"><span class="ck">[클라이언트 확인 필요: 모듈 01 강의 수 · 강의명 · 완성 작품 사진]</span></span></div></div><div class="acc-item"><button class="acc-q"><span><span class="tag">02</span>기본 스킬</span><i data-lucide="chevron-down"></i></button><div class="acc-a">와이어를 일정하게 꼬고, 끊기지 않게 잇는 손 연습<br><span class="note"><span class="ck">[클라이언트 확인 필요: 모듈 02 강의 수 · 강의명 · 완성 작품 사진]</span></span></div></div><div class="acc-item"><button class="acc-q"><span><span class="tag">03</span>헤어핀</span><i data-lucide="chevron-down"></i></button><div class="acc-a">가장 작은 작품으로 구조와 균형부터 익혀요<br><span class="note"><span class="ck">[클라이언트 확인 필요: 모듈 03 강의 수 · 강의명 · 완성 작품 사진]</span></span></div></div><div class="acc-item"><button class="acc-q"><span><span class="tag">04</span>헤어콤</span><i data-lucide="chevron-down"></i></button><div class="acc-a">빗에 단단히 고정하는 법, 꽂았을 때 편한 착용감<br><span class="note"><span class="ck">[클라이언트 확인 필요: 모듈 04 강의 수 · 강의명 · 완성 작품 사진]</span></span></div></div><div class="acc-item"><button class="acc-q"><span><span class="tag">05</span>헤어피스</span><i data-lucide="chevron-down"></i></button><div class="acc-a">빈 곳 없이 면을 채우고 볼륨을 살리는 구성<br><span class="note"><span class="ck">[클라이언트 확인 필요: 모듈 05 강의 수 · 강의명 · 완성 작품 사진]</span></span></div></div><div class="acc-item"><button class="acc-q"><span><span class="tag">06</span>헤어밴드</span><i data-lucide="chevron-down"></i></button><div class="acc-a">둥근 밴드 위에 디자인을 어떻게 놓을지<br><span class="note"><span class="ck">[클라이언트 확인 필요: 모듈 06 강의 수 · 강의명 · 완성 작품 사진]</span></span></div></div><div class="acc-item"><button class="acc-q"><span><span class="tag">07</span>이어링</span><i data-lucide="chevron-down"></i></button><div class="acc-a">작은 크기에서도 디테일이 보이게<br><span class="note"><span class="ck">[클라이언트 확인 필요: 모듈 07 강의 수 · 강의명 · 완성 작품 사진]</span></span></div></div><div class="acc-item"><button class="acc-q"><span><span class="tag">08</span>티아라</span><i data-lucide="chevron-down"></i></button><div class="acc-a">월계수 티아라를 직접 만들면서 큰 구조를 세워요<br><span class="note"><span class="ck">[클라이언트 확인 필요: 모듈 08 강의 수 · 강의명 · 완성 작품 사진]</span></span></div></div><div class="acc-item"><button class="acc-q"><span><span class="tag">09</span>컬러링</span><i data-lucide="chevron-down"></i></button><div class="acc-a">같은 구조도 색만 바꾸면 다른 작품이 돼요<br><span class="note"><span class="ck">[클라이언트 확인 필요: 모듈 09 강의 수 · 강의명 · 완성 작품 사진]</span></span></div></div><div class="acc-item"><button class="acc-q"><span><span class="tag">10</span>재료의 확장</span><i data-lucide="chevron-down"></i></button><div class="acc-a">기본 재료 밖으로 디자인 폭을 넓혀요<br><span class="note"><span class="ck">[클라이언트 확인 필요: 모듈 10 강의 수 · 강의명 · 완성 작품 사진]</span></span></div></div><div class="acc-item"><button class="acc-q"><span><span class="tag">11</span>브로치</span><i data-lucide="chevron-down"></i></button><div class="acc-a">웨딩 말고 일상에서도 쓰는 아이템으로<br><span class="note"><span class="ck">[클라이언트 확인 필요: 모듈 11 강의 수 · 강의명 · 완성 작품 사진]</span></span></div></div><div class="acc-item"><button class="acc-q"><span><span class="tag">12</span>한복 장신구</span><i data-lucide="chevron-down"></i></button><div class="acc-a">뒤꽂이처럼 한복에 어울리는 장신구<br><span class="note"><span class="ck">[클라이언트 확인 필요: 모듈 12 강의 수 · 강의명 · 완성 작품 사진]</span></span></div></div><div class="acc-item"><button class="acc-q"><span><span class="tag">보너스</span>퀸메이커 디자인 20개</span><i data-lucide="chevron-down"></i></button><div class="acc-a">2년 동안 매달 하나씩 공개해 온 디자인이에요. 모듈을 끝낼 때마다 그 종류에 해당하는 디자인 강의와 도안이 열려요. 만들어도 되고, 참고만 해도 돼요.<br><span class="note"><span class="ck">[클라이언트 확인 필요: 보너스 디자인 목록 · 모듈별 공개 순서]</span></span></div></div></div>
+    <div class="tbl mt40"><table>
+      <thead><tr><th>재료</th><th>가격</th><th>만드는 작품</th></tr></thead>
+      <tbody>
+        <tr><td class="hl">스타터 키트</td><td>170,000원</td><td>헤어핀 · 헤어콤 · 헤어피스 · 헤어밴드 · 이어링 · 티아라</td></tr>
+        <tr><td class="hl">확장 파트까지 전체 재료</td><td>약 311,500원</td><td>기본 6개 + 확장 3개</td></tr>
+      </tbody>
+    </table></div>
+    <p class="note mt16">재료는 수강료와 별도예요. 처음엔 스타터 키트만 있으면 돼요. <span class="ck">[클라이언트 확인 필요: 키트 구성표 · 확장 3개 작품명]</span></p>
   </div>
 </section>
 
-<!-- ========== 4단계 · 납득 : 문제 → 영향 → 목표 → 답 → 반박 ========== -->
+<!-- ══════════ 4막 · 결정 ══════════ -->
 
-<!-- 13. PROBLEM SCENES -->
+<!-- 12. 반박 1 : 원데이·독학이랑 뭐가 달라요? -->
 <section class="sec tone-a">
   <div class="wrap">
     <div class="head center">
-      <p class="eyebrow">이런 분들이 오세요</p>
-      <h2 class="h2">이 중에 내 얘기가 있나요?</h2>
+      <p class="eyebrow">이런 걱정 드시죠</p>
+      <h2 class="h2">"원데이 클래스나 다른 강의<br>하나 더 듣는 거랑 뭐가 달라요?"</h2>
+      <p class="desc">만드는 법만 알려주고 끝나지 않아요. 내 디자인이 나오고, 확인받고, 팔아볼 곳까지 이어져요.</p>
     </div>
-    <div class="grid c2">
-      <div class="qcard"><div class="icon-box"><i data-lucide="briefcase"></i></div><div><b>"퇴근하고 뭐라도 해보고 싶은데"</b><p>회사는 계속 다닐 거예요. 그래도 퇴근 후 몇 시간, 주말 하루쯤은 내 걸로 채우고 싶어요.</p></div></div>
-      <div class="qcard"><div class="icon-box"><i data-lucide="sparkles"></i></div><div><b>"할 줄 아는 공예는 많은데"</b><p>비즈, 꽃, 레진까지 이것저것 다 해봤어요. 근데 돈이 된 건 하나도 없어요.</p></div></div>
-      <div class="qcard"><div class="icon-box"><i data-lucide="shopping-bag"></i></div><div><b>"배워도 어떻게 팔아요?"</b><p>작품은 쌓여 가는데, 어디에 올려야 할지 몰라서 피드에만 올려두고 있어요.</p></div></div>
-      <div class="qcard"><div class="icon-box"><i data-lucide="sunrise"></i></div><div><b>"은퇴하고 나서도 할 수 있는 걸로"</b><p>나이 들어서도 손으로 계속할 수 있는 일을 지금부터 준비하고 싶어요.</p></div></div>
-    </div>
-  </div>
-</section>
-
-<!-- 14. IMPACT : 혼자 하면 어떻게 되는지 -->
-<section class="sec dark">
-  <div class="wrap">
-    <div class="head">
-      <p class="eyebrow">혼자 시작하면</p>
-      <h2 class="h2">만드는 것보다<br>파는 게 훨씬 어려워요</h2>
-      <p class="desc">핸드메이드로 부업을 해본 사람들이 직접 쓴 말이에요.</p>
-    </div>
-    <div class="voices">
-      <div class="voice" style="background:#383838;border-color:#4a4a4a"><b>핸드메이드 블로거</b><p style="color:#fff">"만드는 시간보다 판매하는 시간이 더 어렵다"</p><p class="src">네이버 블로그</p></div>
-      <div class="voice" style="background:#383838;border-color:#4a4a4a"><b>아이디어스 작가</b><p style="color:#fff">"처음 1년은 의미 있는 수익이 없었어요"</p><p class="src">네이버 블로그</p></div>
-      <div class="voice" style="background:#383838;border-color:#4a4a4a"><b>핸드메이드 판매자</b><p style="color:#fff">"마케팅이 안 따라주면 절대 뭘 할 수가 없어요"</p><p class="src">네이버 카페</p></div>
-    </div>
-    <p class="note mt24" style="color:#a8a8a8">사진 찍기, 가격 정하기, 사러 올 사람 찾기까지 혼자 하다 보면 첫 판매가 한참 멀어져요. <span class="ck">[클라이언트 확인 필요: 인용 출처 표기 방식 · 사용 여부]</span></p>
-  </div>
-</section>
-
-<!-- 15. SMALL GOAL : 작은 목표로 희망 -->
-<section class="sec tone-b">
-  <div class="wrap narrow center">
-    <p class="eyebrow">처음 목표</p>
-    <h2 class="h2">처음부터 월 얼마를<br>목표로 할 필요는 없어요</h2>
-    <p class="desc" style="margin-left:auto;margin-right:auto">첫 목표는 딱 하나예요. <b style="color:var(--text-black)">내 디자인으로 만든 작품 하나를, 내 이름으로 팔아보는 것.</b> 그 하나가 되면, 다음 작품은 훨씬 쉬워져요.</p>
-  </div>
-</section>
-
-<!-- 16. ANSWER : 그래서 만들었어요 -->
-<section class="sec tone-a">
-  <div class="wrap">
-    <div class="head center">
-      <p class="eyebrow">그래서 만들었어요</p>
-      <h2 class="h2">첫 판매까지 혼자 가지 않게,<br>창작 기본과정을 만들었어요</h2>
-    </div>
-    <div class="grid c3">
-      <div class="card soft"><div class="ph"><i data-lucide="image"></i>모듈별 완성 작품</div><span class="num">01</span><h3>내 디자인을 만드는 힘</h3><p>도안을 그대로 주지 않아요. 원리를 알려주고, 꽃 하나 디테일 하나를 바꿔서 내 디자인으로 만들게 해요.</p></div>
-      <div class="card soft"><div class="ph"><i data-lucide="image"></i>피드백데이 현장</div><span class="num">02</span><h3>직접 확인받는 손</h3><p>영상으로는 안 보이는 힘 조절, 각도를 피드백데이에서 바로 앞에서 짚어드려요.</p></div>
-      <div class="card soft"><div class="ph"><i data-lucide="image"></i>메종아르벨 상품 페이지</div><span class="num">03</span><h3>팔아볼 수 있는 곳</h3><p>기준을 통과한 작품은 퀸메이커가 운영하는 웨딩 편집숍, 메종아르벨에 내 브랜드로 올라가요.</p></div>
-    </div>
-  </div>
-</section>
-
-<!-- 17. WHY THIS : 다른 방법과 비교 (다른 사람들의 말 → 비교표) -->
-<section class="sec tone-b">
-  <div class="wrap">
-    <div class="head center">
-      <p class="eyebrow">다른 방법도 있잖아요</p>
-      <h2 class="h2">원데이 클래스나 독학이면<br>안 될까요?</h2>
-      <p class="desc">다른 방법으로 배워 본 사람들은 이렇게 말해요.</p>
-    </div>
-    <div class="voices">
-      <div class="voice"><b>공방 원데이 클래스</b><p>"막상 집에 와서 혼자 하려고 하면 기억이 잘 안 나요"</p><p class="src">네이버 카페</p></div>
-      <div class="voice"><b>다른 온라인 공예 강의</b><p>"온라인 수업은 미루게 되고, 바로 물어보기 어렵고"</p><p class="src">네이버 카페</p></div>
-      <div class="voice"><b>영상 보고 독학</b><p>"쌤이 하지 말라는 건 다 하고 있다"</p><p class="src">네이버 블로그</p></div>
-    </div>
-    <div class="tbl cmp mt40"><table>
+    <div class="tbl cmp"><table>
       <thead><tr><th>비교</th><th>원데이 클래스</th><th>일반 온라인 강의</th><th>영상 독학</th><th class="us">창작 기본과정</th></tr></thead>
       <tbody>
         <tr><td class="hl">내 디자인 만들기</td><td class="mk">×</td><td class="mk">△</td><td class="mk">×</td><td class="us mk">○</td></tr>
@@ -830,165 +784,122 @@ body.has-bar{padding-bottom:76px}
   </div>
 </section>
 
-<!-- 18. CONCLUSION : 첫 문장 반복 -->
-<section class="sec dark center">
-  <div class="wrap narrow">
-    <p class="eyebrow">그래서</p>
-    <h2 class="h2">따라 만들기는 이제 그만,<br>내 디자인으로 팔아보는 데까지</h2>
-    <p class="desc" style="margin-left:auto;margin-right:auto">만들 줄 아는 데서 끝나면 아깝잖아요.</p>
-  </div>
-</section>
-
-<!-- ========== 5단계 · 불안 해소 : 결제 직전 남는 질문을 먼저 ========== -->
-
-<!-- 19. CURRICULUM (원리) -->
-<section class="sec tone-a" id="curriculum">
-  <div class="wrap narrow">
-    <div class="head center">
-      <p class="eyebrow">무엇을 배우나요</p>
-      <h2 class="h2">재료 고르는 법부터<br>한복 장신구까지, 12개 모듈</h2>
-      <p class="desc">처음엔 재료와 기본 스킬부터 잡고, 작품 종류를 하나씩 늘려가요.</p>
-    </div>
-    <div class="acc"><div class="acc-item open"><button class="acc-q"><span><span class="tag">01</span>재료 가이드</span><i data-lucide="chevron-down"></i></button><div class="acc-a">와이어, 스톤, 진주, 부자재. 뭘 어떤 기준으로 고르는지부터 알려드려요<br><span class="note"><span class="ck">[클라이언트 확인 필요: 모듈 01 강의 수 · 강의명 · 완성 작품 사진]</span></span></div></div><div class="acc-item"><button class="acc-q"><span><span class="tag">02</span>기본 스킬</span><i data-lucide="chevron-down"></i></button><div class="acc-a">와이어를 일정하게 꼬고, 끊기지 않게 잇는 손 연습<br><span class="note"><span class="ck">[클라이언트 확인 필요: 모듈 02 강의 수 · 강의명 · 완성 작품 사진]</span></span></div></div><div class="acc-item"><button class="acc-q"><span><span class="tag">03</span>헤어핀</span><i data-lucide="chevron-down"></i></button><div class="acc-a">가장 작은 작품으로 구조와 균형부터 익혀요<br><span class="note"><span class="ck">[클라이언트 확인 필요: 모듈 03 강의 수 · 강의명 · 완성 작품 사진]</span></span></div></div><div class="acc-item"><button class="acc-q"><span><span class="tag">04</span>헤어콤</span><i data-lucide="chevron-down"></i></button><div class="acc-a">빗에 단단히 고정하는 법, 꽂았을 때 편한 착용감<br><span class="note"><span class="ck">[클라이언트 확인 필요: 모듈 04 강의 수 · 강의명 · 완성 작품 사진]</span></span></div></div><div class="acc-item"><button class="acc-q"><span><span class="tag">05</span>헤어피스</span><i data-lucide="chevron-down"></i></button><div class="acc-a">빈 곳 없이 면을 채우고 볼륨을 살리는 구성<br><span class="note"><span class="ck">[클라이언트 확인 필요: 모듈 05 강의 수 · 강의명 · 완성 작품 사진]</span></span></div></div><div class="acc-item"><button class="acc-q"><span><span class="tag">06</span>헤어밴드</span><i data-lucide="chevron-down"></i></button><div class="acc-a">둥근 밴드 위에 디자인을 어떻게 놓을지<br><span class="note"><span class="ck">[클라이언트 확인 필요: 모듈 06 강의 수 · 강의명 · 완성 작품 사진]</span></span></div></div><div class="acc-item"><button class="acc-q"><span><span class="tag">07</span>이어링</span><i data-lucide="chevron-down"></i></button><div class="acc-a">작은 크기에서도 디테일이 보이게<br><span class="note"><span class="ck">[클라이언트 확인 필요: 모듈 07 강의 수 · 강의명 · 완성 작품 사진]</span></span></div></div><div class="acc-item"><button class="acc-q"><span><span class="tag">08</span>티아라</span><i data-lucide="chevron-down"></i></button><div class="acc-a">월계수 티아라를 직접 만들면서 큰 구조를 세워요<br><span class="note"><span class="ck">[클라이언트 확인 필요: 모듈 08 강의 수 · 강의명 · 완성 작품 사진]</span></span></div></div><div class="acc-item"><button class="acc-q"><span><span class="tag">09</span>컬러링</span><i data-lucide="chevron-down"></i></button><div class="acc-a">같은 구조도 색만 바꾸면 다른 작품이 돼요<br><span class="note"><span class="ck">[클라이언트 확인 필요: 모듈 09 강의 수 · 강의명 · 완성 작품 사진]</span></span></div></div><div class="acc-item"><button class="acc-q"><span><span class="tag">10</span>재료의 확장</span><i data-lucide="chevron-down"></i></button><div class="acc-a">기본 재료 밖으로 디자인 폭을 넓혀요<br><span class="note"><span class="ck">[클라이언트 확인 필요: 모듈 10 강의 수 · 강의명 · 완성 작품 사진]</span></span></div></div><div class="acc-item"><button class="acc-q"><span><span class="tag">11</span>브로치</span><i data-lucide="chevron-down"></i></button><div class="acc-a">웨딩 말고 일상에서도 쓰는 아이템으로<br><span class="note"><span class="ck">[클라이언트 확인 필요: 모듈 11 강의 수 · 강의명 · 완성 작품 사진]</span></span></div></div><div class="acc-item"><button class="acc-q"><span><span class="tag">12</span>한복 장신구</span><i data-lucide="chevron-down"></i></button><div class="acc-a">뒤꽂이처럼 한복에 어울리는 장신구<br><span class="note"><span class="ck">[클라이언트 확인 필요: 모듈 12 강의 수 · 강의명 · 완성 작품 사진]</span></span></div></div><div class="acc-item"><button class="acc-q"><span><span class="tag">보너스</span>퀸메이커 디자인 20개</span><i data-lucide="chevron-down"></i></button><div class="acc-a">2년 동안 매달 하나씩 공개해 온 디자인이에요. 모듈을 끝낼 때마다 그 종류에 해당하는 디자인 강의와 도안이 열려요. 만들어도 되고, 참고만 해도 돼요.<br><span class="note"><span class="ck">[클라이언트 확인 필요: 보너스 디자인 목록 · 모듈별 공개 순서]</span></span></div></div></div>
-  </div>
-</section>
-
-<!-- 20. KIT (재료) -->
-<section class="sec tone-b">
-  <div class="wrap">
-    <div class="head">
-      <p class="eyebrow">재료</p>
-      <h2 class="h2">재료는 몇백 가지지만,<br>처음엔 스타터 키트 하나면 돼요</h2>
-      <p class="desc">많이 쓰는 꽃, 수술, 잎만 골라 담았어요. 이 키트로 강의 속 작품 6개를 만들 수 있어요.</p>
-    </div>
-    <div class="grid c6">
-      <div><div class="ph sq"><i data-lucide="image"></i>헤어핀</div></div>
-      <div><div class="ph sq"><i data-lucide="image"></i>헤어콤</div></div>
-      <div><div class="ph sq"><i data-lucide="image"></i>헤어피스</div></div>
-      <div><div class="ph sq"><i data-lucide="image"></i>헤어밴드</div></div>
-      <div><div class="ph sq"><i data-lucide="image"></i>이어링</div></div>
-      <div><div class="ph sq"><i data-lucide="image"></i>티아라</div></div>
-    </div>
-    <div class="tbl mt40"><table>
-      <thead><tr><th>재료 구성</th><th>가격</th><th>만드는 작품</th></tr></thead>
-      <tbody>
-        <tr><td class="hl">스타터 키트</td><td>170,000원</td><td>기본 작품 6개</td></tr>
-        <tr><td class="hl">확장 파트까지 전체 재료</td><td>약 311,500원</td><td>기본 6개 + 확장 3개</td></tr>
-      </tbody>
-    </table></div>
-    <p class="note mt16">재료는 수강료와 별도예요. <span class="ck">[클라이언트 확인 필요: 키트 구성표 · 확장 3개 작품명]</span></p>
-  </div>
-</section>
-
-<!-- 21. SAFETY (판매 범위 · 저작권) -->
-<section class="sec tone-a">
-  <div class="wrap">
-    <div class="head">
-      <p class="eyebrow">판매 범위</p>
-      <h2 class="h2">내 디자인이면,<br>어떻게 팔든 자유예요</h2>
-      <p class="desc">그중 완제품은 퀸메이커가 메종아르벨에서 판매를 도와요. 나머지는 직접 하셔야 해요.</p>
-    </div>
-    <div class="tbl"><table>
-      <thead><tr><th>판매 형태</th><th>판매 가능</th><th>퀸메이커 지원</th></tr></thead>
-      <tbody>
-        <tr><td class="hl">완제품</td><td>가능</td><td>메종아르벨 선별 입점으로 판매 시작 지원</td></tr>
-        <tr><td class="hl">내 디자인 도안</td><td>가능</td><td>—</td></tr>
-        <tr><td class="hl">DIY 키트</td><td>가능</td><td>—</td></tr>
-        <tr><td class="hl">클래스 운영</td><td>가능</td><td>—</td></tr>
-      </tbody>
-    </table></div>
-    <p class="note mt16">강의 도안과 영상을 그대로 파는 건 저작권 때문에 안 돼요. 직접 디자인한 작품만 팔 수 있어요.</p>
-  </div>
-</section>
-
-<!-- 22. CHECK : 실망 포인트를 먼저 -->
+<!-- 13. 반박 2 : 저에게도 될까요? -->
 <section class="sec tone-b">
   <div class="wrap">
     <div class="head center">
-      <p class="eyebrow">수강 전에 꼭 알아두세요</p>
-      <h2 class="h2">결제하고 나서 "몰랐어요" 하지 않게,<br>먼저 말씀드릴게요</h2>
+      <p class="eyebrow">이런 걱정도요</p>
+      <h2 class="h2">"저도 할 수 있을까요?"</h2>
+      <p class="desc">직업도, 나이도 상관없어요. 다만 만들어 보는 시간은 꼭 내야 해요.</p>
     </div>
-    <div class="check">
-      <div class="card"><span class="ck-n">CHECK 01</span><h4>수강한다고 모두 입점하는 건 아니에요</h4><p>메종아르벨에는 수료 후 기준을 통과한 작품만 올라가요. 입점해도 판매 금액은 작품과 운영에 따라 달라요.</p><p class="todo"><b>이렇게 하세요</b> — 피드백데이에서 입점 전에 작품을 먼저 봐달라고 하세요. <span class="ck">[클라이언트 확인 필요: 입점 기준 공개 범위]</span></p></div>
-      <div class="card"><span class="ck-n">CHECK 02</span><h4>재료비는 따로 들어요</h4><p>수강료에 재료는 들어 있지 않아요. 스타터 키트가 170,000원, 확장까지 다 준비하면 약 311,500원이에요.</p><p class="todo"><b>이렇게 하세요</b> — 처음엔 스타터 키트만 준비하고, 확장 재료는 필요할 때 사도 돼요.</p></div>
-      <div class="card"><span class="ck-n">CHECK 03</span><h4>강의만 봐서는 손이 안 늘어요</h4><p>강의는 몰아 보면 2~3일이면 끝나요. 하지만 만들어 보는 시간이 따로 있어야 해요.</p><p class="todo"><b>이렇게 하세요</b> — 주말 3~4시간을 미리 비워두세요. 그 기준으로 두 달쯤 걸려요.</p></div>
-      <div class="card"><span class="ck-n">CHECK 04</span><h4>자료를 열어보면 환불이 안 돼요</h4><p>디지털 자료(PDF 등)를 열람하면 환불이 불가해요. 그 전엔 경과율과 진도율 중 높은 비율을 빼고 환불해요.</p><p class="todo"><b>이렇게 하세요</b> — 결제 전에 맛보기 영상으로 나한테 맞는지 먼저 확인하세요.</p></div>
+    <div class="fit">
+      <div><span>회사 다니는 직장인</span><i data-lucide="arrow-right"></i><b>평일 저녁 강의, 주말에 만들기</b></div>
+      <div><span>공예 여러 개 해본 금손</span><i data-lucide="arrow-right"></i><b>이번엔 따라 만들기 말고 내 디자인</b></div>
+      <div><span>아이 키우는 엄마</span><i data-lucide="arrow-right"></i><b>365일 동안 쪼개 쓰는 시간으로</b></div>
+      <div><span>은퇴를 준비하는 50대</span><i data-lucide="arrow-right"></i><b>50대 후반 수강생이 40만원대 티아라 판매</b></div>
     </div>
+
+    <h3 class="h3 center mt56">"시장이 너무 좁지 않아요?"</h3>
+    <p class="desc center" style="margin-left:auto;margin-right:auto">이름은 웨딩 액세서리지만, 사실은 와이어로 만드는 커스텀 주얼리에 가까워요.</p>
+    <div class="grid c5 mt24">
+      <div class="card"><div class="ph sq"><i data-lucide="image"></i></div><h4>신부 본식 · 2부</h4></div>
+      <div class="card"><div class="ph sq"><i data-lucide="image"></i></div><h4>아이 발레 · 행사</h4></div>
+      <div class="card"><div class="ph sq"><i data-lucide="image"></i></div><h4>스냅 촬영 소품</h4></div>
+      <div class="card"><div class="ph sq"><i data-lucide="image"></i></div><h4>드레스숍</h4></div>
+      <div class="card"><div class="ph sq"><i data-lucide="image"></i></div><h4>브랜드 팝업</h4></div>
+    </div>
+
+    <h3 class="h3 center mt56">"회사 다니면서 시간이 될까요?"</h3>
+    <div class="calc mt24" id="calc">
+      <div class="calc-in">
+        <p class="calc-t">내 시간으로 계산해 보세요</p>
+        <div class="calc-row"><label for="c-wd">평일에 하루</label><select id="c-wd"><option value="0">못 해요</option><option value="0.5">30분</option><option value="1" selected>1시간</option><option value="2">2시간</option></select></div>
+        <div class="calc-row"><label for="c-dn">평일 중</label><select id="c-dn"><option value="1">1일</option><option value="2" selected>2일</option><option value="3">3일</option><option value="5">5일</option></select></div>
+        <div class="calc-row"><label for="c-we">주말에</label><select id="c-we"><option value="0">못 해요</option><option value="2">2시간</option><option value="3.5" selected>3~4시간</option><option value="6">6시간</option><option value="8">하루 종일</option></select></div>
+      </div>
+      <div class="calc-out">
+        <span class="lbl">한 주에 <b id="c-h">5.5</b>시간이면</span>
+        <p class="calc-big">약 <b id="c-w">6</b>주</p>
+        <p id="c-m">두 달 안쪽이면 내 디자인까지 갈 수 있어요</p>
+        <p class="note">대표 상담 기준(주말 3~4시간 → 약 두 달)으로 계산한 예상이에요. 손 속도에 따라 달라요. <span class="ck">[클라이언트 확인 필요: 계산 기준 시간 확인]</span></p>
+      </div>
+    </div>
+    <p class="tip">강의만 몰아 보면 2~3일이면 끝나요. 하지만 손은 만들어 본 시간만큼 늘어요.</p>
   </div>
 </section>
 
-<!-- 23. FEEDBACK DAY (사용법) -->
+<!-- 14. 후기 2 : 판매 사례 -->
 <section class="sec dark">
   <div class="wrap">
-    <div class="head">
-      <p class="eyebrow">피드백데이</p>
-      <h2 class="h2">영상으로 배우고,<br>손은 직접 봐드려요</h2>
-      <p class="desc">분기마다 소수로 모여서, 만든 작품을 직접 보고 고쳐드려요. 다른 사람 작품을 보는 것만으로도 많이 배워요.</p>
-    </div>
-    <div class="grid c4">
-      <div class="card"><div class="icon-box"><i data-lucide="calendar"></i></div><h4>분기 1회</h4><p>분기마다 3타임 운영</p></div>
-      <div class="card"><div class="icon-box"><i data-lucide="users"></i></div><h4>최대 4명</h4><p>한 타임 소수 정원</p></div>
-      <div class="card"><div class="icon-box"><i data-lucide="timer"></i></div><h4>2시간</h4><p>타임당 진행 시간</p></div>
-      <div class="card"><div class="icon-box"><i data-lucide="ticket"></i></div><h4>수강 중 무료</h4><p>수강 기간 이후 30,000원</p></div>
-    </div>
-    <div class="steps s4 mt40">
-      <div class="step" style="background:#383838;border-color:#4a4a4a"><span class="sn">STEP 01</span><h4 style="color:#fff">일정 신청</h4><p>분기마다 올라오는 공지에서 원하는 타임을 골라요</p></div>
-      <div class="step" style="background:#383838;border-color:#4a4a4a"><span class="sn">STEP 02</span><h4 style="color:#fff">작품 챙기기</h4><p>막혔던 작품이랑 궁금한 걸 들고 오세요</p></div>
-      <div class="step" style="background:#383838;border-color:#4a4a4a"><span class="sn">STEP 03</span><h4 style="color:#fff">그 자리에서 교정</h4><p>손 모양, 구조를 바로 앞에서 짚어드려요</p></div>
-      <div class="step" style="background:#383838;border-color:#4a4a4a"><span class="sn">STEP 04</span><h4 style="color:#fff">다음 숙제 정리</h4><p>뭘 다시 연습할지 정해서 돌아가요</p></div>
-    </div>
-    <p class="note mt24" style="color:#a8a8a8">장소 <span class="ck">[클라이언트 확인 필요: 피드백데이 진행 장소]</span></p>
-  </div>
-</section>
-
-<!-- 24. ROUTINE (일상 루틴) -->
-<section class="sec tone-a">
-  <div class="wrap">
     <div class="head center">
-      <p class="eyebrow">직장 다니면서</p>
-      <h2 class="h2">회사 다니면서는<br>이렇게 들어요</h2>
-      <p class="desc">주말 3~4시간 기준으로 짠 예시예요. 내 일정에 맞게 바꾸면 돼요.</p>
+      <p class="eyebrow">메종아르벨 판매 사례</p>
+      <h2 class="h2">경력 1년이 안 됐는데,<br>이 가격에 팔렸어요</h2>
+      <p class="desc">둘 다 창작 기본과정을 듣고 메종아르벨에 입점한 수강생이에요. 그전에는 하나도 못 팔아 봤어요.</p>
     </div>
-    <div class="routine">
-      <div class="card soft"><span class="when">평일 저녁</span><h4>강의 한두 개 보기</h4><p>퇴근하고 30분, 이번 주에 만들 작품 강의를 미리 봐요.</p></div>
-      <div class="card soft"><span class="when">토요일</span><h4>3~4시간 만들기</h4><p>평일에 본 걸 실제로 만들어요. 손이 기억할 때까지요.</p></div>
-      <div class="card soft"><span class="when">일요일</span><h4>사진 찍고 물어보기</h4><p>막힌 부분은 사진 찍어서 수강생 카톡방에 올려요.</p></div>
-      <div class="card soft"><span class="when">분기마다</span><h4>피드백데이</h4><p>모아둔 작품을 들고 가서 한 번에 확인받아요.</p></div>
+    <div class="anchor">
+      <div class="card"><span class="chip">50대 후반 · 은퇴 후 시작</span><p class="big" style="color:#fff">40만원<small>대</small></p><h4>직접 디자인한 티아라</h4><p>퇴직 후에 뭔가 해보고 싶어서 시작했어요. 지금 메종아르벨에서 제일 열심히 하는 작가님이에요.</p><div class="ph wide mt16"><i data-lucide="image"></i>판매된 티아라 사진</div><p class="note mt8"><span class="ck">[클라이언트 확인 필요: 수강생 동의 · 브랜드명 · 정확한 판매가 · 시점]</span></p></div>
+      <div class="card"><span class="chip">입점 수강생</span><p class="big" style="color:#fff">10만원<small>대</small></p><h4>직접 디자인한 작품</h4><p>수강하고 입점한 뒤, 메종아르벨에서 첫 판매를 했어요.</p><div class="ph wide mt16"><i data-lucide="image"></i>판매된 작품 사진</div><p class="note mt8"><span class="ck">[클라이언트 확인 필요: 수강생 동의 · 작품 정보 · 시점]</span></p></div>
     </div>
+    <div class="grid c2 mt40">
+      <div class="ph wide"><i data-lucide="image"></i>수강생 카톡방 대화 캡처 (프로필 · 이름 블러)</div>
+      <div class="ph wide"><i data-lucide="image"></i>피드백데이 현장 사진</div>
+    </div>
+    <p class="note mt16 center" style="color:#a8a8a8">사례는 사례일 뿐이에요. 판매 금액은 작품과 운영에 따라 달라서, 수익을 약속드리진 않아요.</p>
   </div>
 </section>
 
-<!-- 25. PERIOD (가격 ÷ 기간) -->
+<!-- 15. 30초 체크 -->
+<section class="sec tone-a">
+  <div class="wrap narrow">
+    <div class="head center">
+      <p class="eyebrow">30초 체크</p>
+      <h2 class="h2">지금 몇 개에<br>바로 '네'라고 할 수 있나요?</h2>
+      <p class="desc">체크 못 한 항목이 이 과정에서 채울 부분이에요.</p>
+    </div>
+    <div class="sc"><button type="button" data-qc><i data-lucide="square"></i><span>도안 없이, 헤어핀 하나를 내 디자인으로 만들 수 있다</span></button><button type="button" data-qc><i data-lucide="square"></i><span>와이어를 일정한 힘으로 꼬을 수 있다</span></button><button type="button" data-qc><i data-lucide="square"></i><span>재료 수백 가지 중에 뭘 사야 할지 안다</span></button><button type="button" data-qc><i data-lucide="square"></i><span>내 작품에서 어떤 디테일이 값을 올리는지 말할 수 있다</span></button><button type="button" data-qc><i data-lucide="square"></i><span>막혔을 때 실물을 보여주고 물어볼 사람이 있다</span></button><button type="button" data-qc><i data-lucide="square"></i><span>내가 만든 걸 팔아도 저작권 문제가 없다</span></button><button type="button" data-qc><i data-lucide="square"></i><span>작품을 올려볼 판매처가 있다</span></button><button type="button" data-qc><i data-lucide="square"></i><span>이번 주말에 뭘 만들지 정해져 있다</span></button></div>
+    <p class="turn" id="qc-msg" style="font-size:20px">8개 중 0개 체크했어요</p>
+  </div>
+</section>
+
+<!-- 16. 비용 : 기간으로 나눠 보면 -->
 <section class="sec tone-b">
   <div class="wrap narrow">
     <div class="head center">
-      <p class="eyebrow">수강 기간으로 나눠 보면</p>
-      <h2 class="h2">365일 동안 쓰는 강의로 보면,<br>한 달에 이 정도예요</h2>
+      <p class="eyebrow">비용</p>
+      <h2 class="h2">도안 하나 더 사기 전에,<br>한 번 나눠 보세요</h2>
+      <p class="desc">365일 동안 다시 보고, 수강 기간 내내 피드백데이에 올 수 있어요.</p>
     </div>
     <div class="perday">
       <div><b>820,000원</b><span>얼리버드 수강료</span></div>
       <div><b>약 68,000원</b><span>한 달 (365일 기준)</span></div>
       <div><b>약 12,000원</b><span>강의 1개 (68강 기준)</span></div>
     </div>
-    <p class="note mt16 center">재료비는 별도예요. <span class="ck">[클라이언트 확인 필요: 오픈 시점 판매가 · 할부 개월]</span></p>
+    <p class="note mt16 center">피드백데이는 수강 기간 중 무료, 이후엔 회당 30,000원이에요. 재료비는 별도예요. <span class="ck">[클라이언트 확인 필요: 할부 개월]</span></p>
   </div>
 </section>
 
-<!-- 26. ENDING CUT (피크엔드) -->
-<section class="ending">
-  <div class="ph"><i data-lucide="image"></i>내 이름 택이 붙은 첫 작품을 포장하는 손 (얼굴 없이)</div>
-  <div class="cap">
-    <h2>내 이름이 붙은 첫 작품,<br>올해 안에 만들어 봐요</h2>
-    <p>퇴근 후 두 시간이, 내 브랜드의 시작이 될 수 있어요.</p>
+<!-- 17. 결제 전 꼭 알아두세요 (리서치: 결제 직전 실망 포인트) -->
+<section class="sec tone-a">
+  <div class="wrap">
+    <div class="head center">
+      <p class="eyebrow">결제 전에 꼭 알아두세요</p>
+      <h2 class="h2">결제하고 나서 "몰랐어요" 하지 않게,<br>먼저 말씀드릴게요</h2>
+    </div>
+    <div class="check">
+      <div class="card"><span class="ck-n">CHECK 01</span><h4>수강한다고 모두 입점하는 건 아니에요</h4><p>메종아르벨에는 수료 후 기준을 통과한 작품만 올라가요. 입점해도 판매 금액은 작품과 운영에 따라 달라요.</p><p class="todo"><b>이렇게 하세요</b> — 입점 전에 피드백데이에서 작품을 먼저 봐달라고 하세요. <span class="ck">[클라이언트 확인 필요: 입점 기준 공개 범위]</span></p></div>
+      <div class="card"><span class="ck-n">CHECK 02</span><h4>재료비는 따로 들어요</h4><p>스타터 키트가 170,000원, 확장까지 다 준비하면 약 311,500원이에요.</p><p class="todo"><b>이렇게 하세요</b> — 처음엔 스타터 키트만 준비하고, 확장 재료는 필요할 때 사도 돼요.</p></div>
+      <div class="card"><span class="ck-n">CHECK 03</span><h4>강의만 봐서는 손이 안 늘어요</h4><p>강의는 몰아 보면 2~3일이지만, 만들어 보는 시간이 따로 있어야 해요.</p><p class="todo"><b>이렇게 하세요</b> — 위 계산기로 내 시간을 먼저 확인해 보세요.</p></div>
+      <div class="card"><span class="ck-n">CHECK 04</span><h4>자료를 열어보면 환불이 안 돼요</h4><p>디지털 자료(PDF 등)를 열람하면 환불이 불가해요. 그 전엔 경과율과 진도율 중 높은 비율을 빼고 환불해요.</p><p class="todo"><b>이렇게 하세요</b> — 결제 전에 아래 맛보기로 나한테 맞는지 먼저 확인하세요.</p></div>
+    </div>
   </div>
 </section>
 
-<!-- 27. APPLY -->
-<section class="sec tone-a" id="apply">
+<!-- 18. 가격 박스 -->
+<section class="sec tone-b" id="apply">
   <div class="wrap">
     <div class="head center">
       <p class="eyebrow">수강 신청</p>
-      <h2 class="h2">창작 기본과정 신청하기</h2>
+      <h2 class="h2">도안 사서 따라 만들던 시간을,<br>내 디자인 만드는 시간으로</h2>
       <p class="desc">결제는 여기서 하고, 강의는 라이브클래스에서 봐요.</p>
     </div>
     <div class="pricebox">
@@ -1018,31 +929,50 @@ body.has-bar{padding-bottom:76px}
   </div>
 </section>
 
-<!-- 28. FAQ -->
+<!-- 19. 맛보기 먼저 -->
+<section class="sec tone-a" id="preview">
+  <div class="wrap narrow">
+    <div class="head center">
+      <p class="eyebrow">맛보기</p>
+      <h2 class="h2">고민된다면,<br>강의 화면부터 보고 정하세요</h2>
+      <p class="desc">손을 얼마나 가까이 찍었는지, 설명 속도가 나한테 맞는지 직접 보세요.</p>
+    </div>
+    <div class="ph wide"><i data-lucide="play-circle"></i>맛보기 영상 (기본 스킬 모듈 중 3~5분)<br><span class="ck">[클라이언트 확인 필요: 맛보기 영상 원본]</span></div>
+    <div class="grid c3 mt24">
+      <div class="ph"><i data-lucide="image"></i>강의 화면 캡처</div>
+      <div class="ph"><i data-lucide="file-text"></i>수업 자료 PDF 미리보기</div>
+      <div class="ph"><i data-lucide="image"></i>실물 크기 도안 미리보기</div>
+    </div>
+    <div class="btn-row" style="justify-content:center"><a href="class-oneday.html" class="btn btn-secondary">매달 열리는 무료 클래스 보기</a></div>
+  </div>
+</section>
+
+<!-- 20. FAQ -->
 <section class="sec tone-b">
   <div class="wrap narrow">
-    <div class="head center"><p class="eyebrow">자주 묻는 질문</p><h2 class="h2">그래도 남은 질문이 있다면</h2></div>
+    <div class="head center"><p class="eyebrow">자주 묻는 질문</p><h2 class="h2">궁금한 거,<br>미리 답해드려요</h2></div>
     <div class="acc">
-      <div class="acc-item open"><button class="acc-q">오프라인 수업도 있나요?<i data-lucide="chevron-down"></i></button><div class="acc-a">강의는 VOD예요. 대신 분기마다 오프라인 피드백데이(한 타임 2시간, 최대 4명)를 열고, 수강 기간엔 무료로 올 수 있어요.</div></div>
+      <div class="acc-item open"><button class="acc-q">창작 기본과정은 어떤 과정인가요?<i data-lucide="chevron-down"></i></button><div class="acc-a">도안을 따라 만드는 게 아니라, 원리를 배워 내 디자인으로 웨딩 액세서리를 만드는 VOD 과정이에요. 헤어핀부터 티아라, 한복 장신구까지 12개 모듈, 68강이에요. 분기마다 피드백데이가 있고, 수료 후 기준을 통과한 작품은 메종아르벨에 입점할 수 있어요.</div></div>
+      <div class="acc-item"><button class="acc-q">오프라인 수업도 있나요?<i data-lucide="chevron-down"></i></button><div class="acc-a">강의는 VOD예요. 제대로 봐드리려면 1:1이나 1:2가 한계라서요. 대신 분기마다 오프라인 피드백데이(한 타임 2시간, 최대 4명)를 열고, 수강 기간엔 무료로 올 수 있어요.</div></div>
       <div class="acc-item"><button class="acc-q">만든 걸 어떻게 팔아요?<i data-lucide="chevron-down"></i></button><div class="acc-a">직접 디자인한 완제품은 수료 후 기준을 통과하면 메종아르벨에 입점해서 팔 수 있어요. 도안, 키트, 클래스는 직접 판매하셔야 해요.</div></div>
       <div class="acc-item"><button class="acc-q">메종아르벨에는 누구나 입점할 수 있나요?<i data-lucide="chevron-down"></i></button><div class="acc-a">수료 후 기준을 통과한 작품만 입점해요. <span class="ck">[클라이언트 확인 필요: 선별 기준 · 시점 · 수수료]</span></div></div>
       <div class="acc-item"><button class="acc-q">입점 기준을 통과하지 못하면요?<i data-lucide="chevron-down"></i></button><div class="acc-a">내 디자인 작품은 다른 곳에서 얼마든지 직접 팔 수 있어요. 피드백데이에서 어떤 부분을 더 다듬으면 좋을지 봐드려요. <span class="ck">[클라이언트 확인 필요: 재심사 가능 여부 · 시기]</span></div></div>
-      <div class="acc-item"><button class="acc-q">사진 찍는 법이나 가격 정하는 법도 배우나요?<i data-lucide="chevron-down"></i></button><div class="acc-a">디테일을 챙길수록 제값을 받는다는 기준은 강의 내내 이야기해요. <span class="ck">[클라이언트 확인 필요: 상품 사진 · 가격 책정 · 상세 작성 내용 포함 여부]</span></div></div>
       <div class="acc-item"><button class="acc-q">수강하면 얼마나 벌 수 있어요?<i data-lucide="chevron-down"></i></button><div class="acc-a">수익은 약속드리지 않아요. 지금까지 수강생이 메종아르벨에서 판 작품은 40만원대 티아라, 10만원대 작품이 있어요. 얼마나 팔리는지는 작품과 운영에 따라 달라요.</div></div>
       <div class="acc-item"><button class="acc-q">손재주가 없어도 따라갈 수 있을까요?<i data-lucide="chevron-down"></i></button><div class="acc-a">재료 고르는 법, 와이어 기본 스킬부터 시작해요. 다만 강의만 봐서는 안 늘고, 직접 만들어 보는 시간이 꼭 필요해요. 막히면 피드백데이나 수강생 카톡방에서 물어보세요.</div></div>
       <div class="acc-item"><button class="acc-q">재료비는 얼마나 드나요?<i data-lucide="chevron-down"></i></button><div class="acc-a">재료는 수강료와 별도예요. 스타터 키트는 170,000원(기본 작품 6개), 확장 파트까지 전부 준비하면 약 311,500원이에요.</div></div>
-      <div class="acc-item"><button class="acc-q">회사 다니면서 들을 수 있을까요?<i data-lucide="chevron-down"></i></button><div class="acc-a">주말에 3~4시간씩 하면 두 달쯤 걸려요. 수강 기간이 365일이라 평일엔 쉬어도 괜찮아요.</div></div>
+      <div class="acc-item"><button class="acc-q">회사 다니면서 들을 수 있을까요?<i data-lucide="chevron-down"></i></button><div class="acc-a">주말에 3~4시간씩 하면 두 달쯤 걸려요. 수강 기간이 365일이라 평일엔 쉬어도 괜찮아요. 위 계산기로 내 시간을 넣어 보세요.</div></div>
       <div class="acc-item"><button class="acc-q">수료하면 자격증이 나오나요?<i data-lucide="chevron-down"></i></button><div class="acc-a">자격증은 없어요. 대신 내 디자인 작품을 파는 데 따로 제약이 없어요.</div></div>
       <div class="acc-item"><button class="acc-q">강의 속 디자인을 그대로 팔아도 되나요?<i data-lucide="chevron-down"></i></button><div class="acc-a">안 돼요. 강의 도안과 영상은 저작권이 퀸메이커에 있어요. 원리를 배워서 직접 디자인한 작품만 팔 수 있어요.</div></div>
+      <div class="acc-item"><button class="acc-q">사진 찍는 법이나 가격 정하는 법도 배우나요?<i data-lucide="chevron-down"></i></button><div class="acc-a">디테일을 챙길수록 제값을 받는다는 기준은 강의 내내 이야기해요. <span class="ck">[클라이언트 확인 필요: 상품 사진 · 가격 책정 · 상세 작성 내용 포함 여부]</span></div></div>
+      <div class="acc-item"><button class="acc-q">모르는 건 어디에 물어봐요?<i data-lucide="chevron-down"></i></button><div class="acc-a">수강생 카톡방에서 물어보시면 돼요. <span class="ck">[클라이언트 확인 필요: 질문 답변 방식 · 답변까지 걸리는 시간]</span></div></div>
       <div class="acc-item"><button class="acc-q">환불은 어떻게 되나요?<i data-lucide="chevron-down"></i></button><div class="acc-a">경과율과 진도율 중 높은 비율을 빼고 환불해요. 디지털 자료(PDF 등)를 열람하면 환불이 안 되니, 결제 전에 맛보기 영상을 먼저 보세요.</div></div>
       <div class="acc-item"><button class="acc-q">결제하면 어디서 강의를 보나요?<i data-lucide="chevron-down"></i></button><div class="acc-a">여기서 결제하면 라이브클래스에 수강 등록을 해드리고, 보는 방법은 알림톡으로 보내드려요. <span class="ck">[클라이언트 확인 필요: 수강 등록까지 걸리는 시간]</span></div></div>
-      <div class="acc-item"><button class="acc-q">모르는 건 어디에 물어봐요?<i data-lucide="chevron-down"></i></button><div class="acc-a">수강생 카톡방에서 물어보시면 돼요. <span class="ck">[클라이언트 확인 필요: 질문 답변 방식 · 답변까지 걸리는 시간]</span></div></div>
 
     </div>
   </div>
 </section>
 
-<!-- 29. NOTICE -->
+<!-- 21. 수강 안내 -->
 <section class="sec tone-a">
   <div class="wrap narrow">
     <div class="head"><p class="eyebrow">수강 안내</p><h2 class="h2" style="font-size:28px">수강 안내 및 환불 규정</h2></div>
@@ -1055,6 +985,33 @@ body.has-bar{padding-bottom:76px}
     </div>
   </div>
 </section>
+
+<script>
+(function(){
+  // 셀프 체크
+  const sc=[...document.querySelectorAll('[data-sc]')],n=document.getElementById('sc-n'),m=document.getElementById('sc-msg');
+  sc.forEach(b=>b.addEventListener('click',()=>{b.classList.toggle('on');const k=sc.filter(x=>x.classList.contains('on')).length;n.textContent=k;
+    m.textContent=k>=3?'이 과정이 필요한 분이에요. 왜 막혔는지부터 볼까요?':(k?'조금만 더 읽어보세요':'해당하는 문장을 눌러보세요');}));
+  // 30초 체크
+  const qc=[...document.querySelectorAll('[data-qc]')],qm=document.getElementById('qc-msg');
+  qc.forEach(b=>b.addEventListener('click',()=>{b.classList.toggle('on');const k=qc.filter(x=>x.classList.contains('on')).length;
+    qm.textContent=k===qc.length?'8개 모두 체크했어요. 이미 준비가 다 되셨네요':'8개 중 '+k+'개 체크했어요. 남은 '+(qc.length-k)+'개가 이 과정에서 채울 부분이에요';}));
+  // 수강 기간 계산기
+  const BASE=30; // 주 3.5시간 × 약 8.5주 (대표 상담 기준)
+  const $=id=>document.getElementById(id);
+  function run(){
+    const wd=+$('c-wd').value, dn=+$('c-dn').value, we=+$('c-we').value;
+    $('c-dn').disabled=(wd===0);
+    const hh=(wd===0?0:wd*dn)+we; $('c-h').textContent=hh;
+    if(!hh){$('c-w').textContent='-';$('c-m').textContent='한 주에 1시간이라도 내야 시작할 수 있어요';return;}
+    const w=Math.max(1,Math.ceil(BASE/hh)); $('c-w').textContent=w;
+    const mo=w/4.3;
+    $('c-m').textContent = w>52 ? '365일 수강 기간 안에 끝내려면 시간을 조금 더 내 보세요'
+      : (mo<=2 ? '두 달 안쪽이면 내 디자인까지 갈 수 있어요' : '약 '+Math.round(mo)+'개월. 365일 수강 기간 안에 충분히 끝나요');
+  }
+  ['c-wd','c-dn','c-we'].forEach(id=>$(id).addEventListener('change',run)); run();
+})();
+</script>
 
 </main>
 
