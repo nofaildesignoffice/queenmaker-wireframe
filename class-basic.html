@@ -848,19 +848,6 @@ body.has-bar{padding-bottom:76px}
   </div>
 </section>
 
-<!-- 15. 30초 체크 -->
-<section class="sec tone-a">
-  <div class="wrap narrow">
-    <div class="head center">
-      <p class="eyebrow">30초 체크</p>
-      <h2 class="h2">지금 몇 개에<br>바로 '네'라고 할 수 있나요?</h2>
-      <p class="desc">체크 못 한 항목이 이 과정에서 채울 부분이에요.</p>
-    </div>
-    <div class="sc"><button type="button" data-qc><i data-lucide="square"></i><span>도안 없이, 헤어핀 하나를 내 디자인으로 만들 수 있다</span></button><button type="button" data-qc><i data-lucide="square"></i><span>와이어를 일정한 힘으로 꼬을 수 있다</span></button><button type="button" data-qc><i data-lucide="square"></i><span>재료 수백 가지 중에 뭘 사야 할지 안다</span></button><button type="button" data-qc><i data-lucide="square"></i><span>내 작품에서 어떤 디테일이 값을 올리는지 말할 수 있다</span></button><button type="button" data-qc><i data-lucide="square"></i><span>막혔을 때 실물을 보여주고 물어볼 사람이 있다</span></button><button type="button" data-qc><i data-lucide="square"></i><span>내가 만든 걸 팔아도 저작권 문제가 없다</span></button><button type="button" data-qc><i data-lucide="square"></i><span>작품을 올려볼 판매처가 있다</span></button><button type="button" data-qc><i data-lucide="square"></i><span>이번 주말에 뭘 만들지 정해져 있다</span></button></div>
-    <p class="turn" id="qc-msg" style="font-size:20px">8개 중 0개 체크했어요</p>
-  </div>
-</section>
-
 <!-- 16. 비용 : 기간으로 나눠 보면 -->
 <section class="sec tone-b">
   <div class="wrap narrow">
@@ -992,10 +979,6 @@ body.has-bar{padding-bottom:76px}
   const sc=[...document.querySelectorAll('[data-sc]')],n=document.getElementById('sc-n'),m=document.getElementById('sc-msg');
   sc.forEach(b=>b.addEventListener('click',()=>{b.classList.toggle('on');const k=sc.filter(x=>x.classList.contains('on')).length;n.textContent=k;
     m.textContent=k>=3?'이 과정이 필요한 분이에요. 왜 막혔는지부터 볼까요?':(k?'조금만 더 읽어보세요':'해당하는 문장을 눌러보세요');}));
-  // 30초 체크
-  const qc=[...document.querySelectorAll('[data-qc]')],qm=document.getElementById('qc-msg');
-  qc.forEach(b=>b.addEventListener('click',()=>{b.classList.toggle('on');const k=qc.filter(x=>x.classList.contains('on')).length;
-    qm.textContent=k===qc.length?'8개 모두 체크했어요. 이미 준비가 다 되셨네요':'8개 중 '+k+'개 체크했어요. 남은 '+(qc.length-k)+'개가 이 과정에서 채울 부분이에요';}));
   // 수강 기간 계산기
   const BASE=30; // 주 3.5시간 × 약 8.5주 (대표 상담 기준)
   const $=id=>document.getElementById(id);
