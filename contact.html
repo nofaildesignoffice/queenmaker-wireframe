@@ -330,7 +330,67 @@ body.has-bar{padding-bottom:76px}
 .badge-row .b{display:flex;align-items:center;gap:10px;border:1px solid var(--border-default);border-radius:var(--radius-sm);padding:12px 16px;font-size:14px;font-weight:600;color:var(--text-dark);background:#fff}
 .dark .badge-row .b{background:transparent;border-color:#555;color:#ddd}
 
+/* ---------- landing (class-basic) ---------- */
+.strike{max-width:640px;margin:0 auto;display:grid;gap:12px}
+.strike li{display:flex;align-items:center;justify-content:space-between;gap:16px;background:var(--bg-light);border-radius:var(--radius-md);padding:20px 24px;font-size:19px;font-weight:700;color:var(--text-light)}
+.strike li s{text-decoration-thickness:2px;text-decoration-color:var(--text-black)}
+.strike li i{color:var(--text-muted)}
+.turn{text-align:center;margin-top:48px;font-size:clamp(22px,2.6vw,30px);font-weight:800;color:var(--text-black);line-height:1.45;letter-spacing:-.02em}
+.honest{display:flex;gap:10px;align-items:flex-start;margin-top:28px;border:1px solid #555;border-radius:var(--radius-sm);padding:14px 18px;font-size:14.5px;color:#d6d6d6;max-width:620px}
+.honest i{flex:0 0 20px;margin-top:2px}
+.loss{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
+.loss .card{text-align:left}
+.loss .card .lt{font-size:13px;font-weight:700;color:var(--text-light);letter-spacing:.06em;display:block;margin-bottom:10px}
+.chat{max-width:720px;margin:0 auto;display:flex;flex-direction:column;gap:16px}
+.bub{max-width:78%;padding:16px 20px;border-radius:18px;font-size:16px;line-height:1.6}
+.bub small{display:block;font-size:12px;font-weight:700;color:var(--text-light);margin-bottom:4px}
+.bub.me{align-self:flex-end;background:var(--text-black);color:#fff;border-bottom-right-radius:4px}
+.bub.me small{color:#aaa}
+.bub.you{align-self:flex-start;background:#fff;border:1px solid var(--border-light);color:var(--text-dark);border-bottom-left-radius:4px}
+.tone-a .bub.you{background:var(--bg-light);border-color:transparent}
+.formula{display:grid;grid-template-columns:1fr auto 1fr auto 1fr;gap:16px;align-items:stretch}
+.formula .f{background:#383838;border:1px solid #4a4a4a;border-radius:var(--radius-md);padding:32px 24px;text-align:center}
+.formula .f .icon-box{margin:0 auto 16px}
+.formula .f b{display:block;font-size:20px;color:#fff;margin-bottom:6px}
+.formula .f p{font-size:14.5px;color:#cfcfcf}
+.formula .plus{display:grid;place-items:center;font-size:32px;font-weight:300;color:#888}
+.anchor{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.anchor .card{padding:36px}
+.anchor .big{font-size:clamp(44px,6vw,72px);font-weight:800;color:var(--text-black);letter-spacing:-.03em;line-height:1.05;margin:10px 0 14px}
+.anchor .big small{font-size:.38em;font-weight:700;margin-left:4px}
+.voices{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.voice{background:#fff;border:1px solid var(--border-light);border-radius:18px 18px 18px 4px;padding:22px}
+.voice b{display:block;font-size:13px;color:var(--text-light);margin-bottom:8px}
+.voice p{font-size:16px;color:var(--text-black);font-weight:600;line-height:1.55}
+.voice .src{margin-top:10px}
+.cmp td,.cmp th{text-align:center}
+.cmp td:first-child,.cmp th:first-child{text-align:left}
+.cmp th.us,.cmp td.us{background:var(--text-black);color:#fff;font-weight:700}
+.mk{font-size:18px;font-weight:800}
+.check{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.check .card{border:1.5px solid var(--text-black)}
+.check .ck-n{display:inline-block;font-size:12px;font-weight:800;letter-spacing:.12em;background:var(--text-black);color:#fff;border-radius:4px;padding:3px 8px;margin-bottom:14px}
+.check .todo{margin-top:14px;padding-top:14px;border-top:1px dashed var(--border-default);font-size:14.5px;color:var(--text-dark)}
+.check .todo b{color:var(--text-black)}
+.routine{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
+.routine .card .when{font-size:13px;font-weight:800;color:var(--text-light);letter-spacing:.08em}
+.perday{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;border:1.5px solid var(--text-black);border-radius:var(--radius-md);overflow:hidden;background:#fff}
+.perday div{padding:32px 24px;text-align:center;border-right:1px solid var(--border-light)}
+.perday div:last-child{border-right:0}
+.perday b{display:block;font-size:30px;font-weight:800;color:var(--text-black);letter-spacing:-.02em}
+.perday span{font-size:14px;color:var(--text-gray)}
+.ending{position:relative;background:var(--bg-black);color:#fff;text-align:center;padding:0}
+.ending .ph{border-radius:0;aspect-ratio:21/9;background:#2b2b2b;color:#777}
+.ending .cap{padding:56px 24px 72px}
+.ending .cap h2{font-size:clamp(26px,3.4vw,42px);font-weight:800;line-height:1.35;letter-spacing:-.02em;color:#fff}
+.ending .cap p{color:#bdbdbd;margin-top:14px;font-size:17px}
+.midcta{display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap;background:#fff;border:1.5px solid var(--text-black);border-radius:var(--radius-md);padding:28px 32px;margin-top:56px}
+.midcta b{font-size:20px;color:var(--text-black)}
+.midcta p{font-size:15px;color:var(--text-gray);margin-top:4px}
+
 @media (max-width:1024px){
+  .loss,.routine{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .voices{grid-template-columns:1fr}
   .gnb,.util .txt{display:none}
   .hamb{display:grid}
   .c4,.c5,.c6{grid-template-columns:repeat(2,minmax(0,1fr))}
@@ -367,6 +427,17 @@ body.has-bar{padding-bottom:76px}
   .answer{padding:28px 24px}
   .pricebox .l,.pricebox .r{padding:28px 24px}
   .quick{right:16px}.totop{right:16px}
+  .strike li{font-size:16px;padding:16px 18px}
+  .loss,.routine,.anchor,.check{grid-template-columns:1fr}
+  .formula{grid-template-columns:1fr}
+  .formula .plus{font-size:26px;line-height:1}
+  .bub{max-width:90%;font-size:15px}
+  .perday{grid-template-columns:1fr}
+  .perday div{border-right:0;border-bottom:1px solid var(--border-light)}
+  .perday div:last-child{border-bottom:0}
+  .midcta{padding:24px}
+  .midcta .btn{width:100%}
+  .ending .ph{aspect-ratio:4/3}
 }
 </style>
 </head>
