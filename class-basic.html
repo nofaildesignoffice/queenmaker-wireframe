@@ -384,6 +384,18 @@ body.has-bar{padding-bottom:76px}
 .ending .cap{padding:56px 24px 72px}
 .ending .cap h2{font-size:clamp(26px,3.4vw,42px);font-weight:800;line-height:1.35;letter-spacing:-.02em;color:#fff}
 .ending .cap p{color:#bdbdbd;margin-top:14px;font-size:17px}
+.calc{display:grid;grid-template-columns:1.2fr 1fr;background:#fff;border:1.5px solid var(--text-black);border-radius:var(--radius-md);overflow:hidden}
+.calc-in{padding:32px;display:flex;flex-direction:column;gap:14px}
+.calc-t{font-size:19px;font-weight:800;color:var(--text-black);margin-bottom:4px}
+.calc-row{display:flex;align-items:center;justify-content:space-between;gap:16px}
+.calc-row label{font-size:15.5px;font-weight:600;color:var(--text-dark)}
+.calc-row select{height:48px;min-width:160px;border:1px solid var(--border-default);border-radius:var(--radius-sm);padding:0 14px;font:inherit;font-size:15px;background:#fff;color:var(--text-black)}
+.calc-row select:disabled{opacity:.4}
+.calc-out{background:var(--bg-dark);color:#fff;padding:32px;display:flex;flex-direction:column;justify-content:center;gap:8px}
+.calc-out .lbl{font-size:14px;color:#bdbdbd}.calc-out .lbl b{color:#fff}
+.calc-big{font-size:48px;font-weight:800;letter-spacing:-.02em;line-height:1.1}
+.calc-out p{color:#d6d6d6;font-size:15px}
+.calc-out .note{color:#9a9a9a;font-size:12.5px;margin-top:6px}
 .midcta{display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap;background:#fff;border:1.5px solid var(--text-black);border-radius:var(--radius-md);padding:28px 32px;margin-top:56px}
 .midcta b{font-size:20px;color:var(--text-black)}
 .midcta p{font-size:15px;color:var(--text-gray);margin-top:4px}
@@ -436,6 +448,9 @@ body.has-bar{padding-bottom:76px}
   .perday div{border-right:0;border-bottom:1px solid var(--border-light)}
   .perday div:last-child{border-bottom:0}
   .midcta{padding:24px}
+  .calc{grid-template-columns:1fr}
+  .calc-in,.calc-out{padding:24px}
+  .calc-row select{min-width:0;flex:0 0 140px}
   .midcta .btn{width:100%}
   .ending .ph{aspect-ratio:4/3}
 }
@@ -649,7 +664,39 @@ body.has-bar{padding-bottom:76px}
       <div class="step"><span class="sn">STEP 05</span><h4>확인받기</h4><p>분기 피드백데이</p></div>
       <div class="step"><span class="sn">STEP 06</span><h4>팔아보기</h4><p>메종아르벨 선별 입점</p></div>
     </div>
-    <p class="tip"><b>기간 안내</b> — 두 달은 주말 3~4시간 기준이에요. 강의만 몰아 보면 2~3일이면 끝나지만, 손은 만들어 본 시간만큼 늘어요.</p>
+    <div class="calc mt40" id="calc">
+      <div class="calc-in">
+        <p class="calc-t">내 시간으로 계산해 보세요</p>
+        <div class="calc-row"><label for="c-wd">평일에 하루</label><select id="c-wd"><option value="0">못 해요</option><option value="0.5">30분</option><option value="1" selected>1시간</option><option value="2">2시간</option></select></div>
+        <div class="calc-row"><label for="c-dn">평일 중</label><select id="c-dn"><option value="1">1일</option><option value="2" selected>2일</option><option value="3">3일</option><option value="5">5일</option></select></div>
+        <div class="calc-row"><label for="c-we">주말에</label><select id="c-we"><option value="0">못 해요</option><option value="2">2시간</option><option value="3.5" selected>3~4시간</option><option value="6">6시간</option><option value="8">하루 종일</option></select></div>
+      </div>
+      <div class="calc-out">
+        <span class="lbl">한 주에 <b id="c-h">5.5</b>시간이면</span>
+        <p class="calc-big">약 <b id="c-w">6</b>주</p>
+        <p id="c-m">두 달 안쪽이면 STEP 04 내 디자인까지 갈 수 있어요</p>
+        <p class="note">대표 상담 기준(주말 3~4시간 → 약 두 달)으로 계산한 예상이에요. 손 속도에 따라 달라요. <span class="ck">[클라이언트 확인 필요: 계산 기준 시간 확인]</span></p>
+      </div>
+    </div>
+    <script>
+    (function(){
+      const BASE=30; // 주 3.5시간 × 약 8.5주 (대표 상담 기준)
+      const $=id=>document.getElementById(id);
+      function run(){
+        const wd=+$('c-wd').value, dn=+$('c-dn').value, we=+$('c-we').value;
+        const h=wd*dn+we; $('c-dn').disabled=(wd===0);
+        $('c-h').textContent=(wd===0?we:h);
+        const hh=wd===0?we:h;
+        if(!hh){$('c-w').textContent='-';$('c-m').textContent='한 주에 1시간이라도 내야 시작할 수 있어요';return;}
+        const w=Math.max(1,Math.ceil(BASE/hh)); $('c-w').textContent=w;
+        const m=w/4.3;
+        $('c-m').textContent = w>52 ? '365일 수강 기간 안에 끝내려면 시간을 조금 더 내 보세요'
+          : (m<=2 ? '두 달 안쪽이면 STEP 04 내 디자인까지 갈 수 있어요' : '약 '+Math.round(m)+'개월. 365일 수강 기간 안에 충분히 끝나요');
+      }
+      ['c-wd','c-dn','c-we'].forEach(id=>$(id).addEventListener('change',run)); run();
+    })();
+    </script>
+    <p class="tip"><b>기간 안내</b> — 강의만 몰아 보면 2~3일이면 끝나지만, 손은 만들어 본 시간만큼 늘어요. 다 듣고 나서도 계속 연습하는 만큼 실력이 늘어요.</p>
   </div>
 </section>
 

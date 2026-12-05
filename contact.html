@@ -384,6 +384,18 @@ body.has-bar{padding-bottom:76px}
 .ending .cap{padding:56px 24px 72px}
 .ending .cap h2{font-size:clamp(26px,3.4vw,42px);font-weight:800;line-height:1.35;letter-spacing:-.02em;color:#fff}
 .ending .cap p{color:#bdbdbd;margin-top:14px;font-size:17px}
+.calc{display:grid;grid-template-columns:1.2fr 1fr;background:#fff;border:1.5px solid var(--text-black);border-radius:var(--radius-md);overflow:hidden}
+.calc-in{padding:32px;display:flex;flex-direction:column;gap:14px}
+.calc-t{font-size:19px;font-weight:800;color:var(--text-black);margin-bottom:4px}
+.calc-row{display:flex;align-items:center;justify-content:space-between;gap:16px}
+.calc-row label{font-size:15.5px;font-weight:600;color:var(--text-dark)}
+.calc-row select{height:48px;min-width:160px;border:1px solid var(--border-default);border-radius:var(--radius-sm);padding:0 14px;font:inherit;font-size:15px;background:#fff;color:var(--text-black)}
+.calc-row select:disabled{opacity:.4}
+.calc-out{background:var(--bg-dark);color:#fff;padding:32px;display:flex;flex-direction:column;justify-content:center;gap:8px}
+.calc-out .lbl{font-size:14px;color:#bdbdbd}.calc-out .lbl b{color:#fff}
+.calc-big{font-size:48px;font-weight:800;letter-spacing:-.02em;line-height:1.1}
+.calc-out p{color:#d6d6d6;font-size:15px}
+.calc-out .note{color:#9a9a9a;font-size:12.5px;margin-top:6px}
 .midcta{display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap;background:#fff;border:1.5px solid var(--text-black);border-radius:var(--radius-md);padding:28px 32px;margin-top:56px}
 .midcta b{font-size:20px;color:var(--text-black)}
 .midcta p{font-size:15px;color:var(--text-gray);margin-top:4px}
@@ -436,6 +448,9 @@ body.has-bar{padding-bottom:76px}
   .perday div{border-right:0;border-bottom:1px solid var(--border-light)}
   .perday div:last-child{border-bottom:0}
   .midcta{padding:24px}
+  .calc{grid-template-columns:1fr}
+  .calc-in,.calc-out{padding:24px}
+  .calc-row select{min-width:0;flex:0 0 140px}
   .midcta .btn{width:100%}
   .ending .ph{aspect-ratio:4/3}
 }
