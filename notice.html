@@ -331,6 +331,16 @@ body.has-bar{padding-bottom:76px}
 .dark .badge-row .b{background:transparent;border-color:#555;color:#ddd}
 
 /* ---------- landing (class-basic) : 기존 컴포넌트 위 최소 보조 ---------- */
+.ck-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px 12px;max-width:960px;margin:0 auto}
+.ck-item{display:flex;align-items:flex-start;gap:12px;width:100%;text-align:left;padding:13px 14px;border-radius:14px;border:1px solid var(--border-light);background:var(--bg-white);color:var(--text-dark);font:inherit;font-size:15px;line-height:1.6;word-break:keep-all;cursor:pointer;transition:background .2s,border-color .2s,transform .15s}
+.ck-item:hover{border-color:var(--text-black)}
+.ck-item:active{transform:scale(.99)}
+.ck-box{flex-shrink:0;width:22px;height:22px;margin-top:2px;border-radius:50%;border:1.5px solid #c8c8c8;display:flex;align-items:center;justify-content:center;background:var(--bg-white);transition:background .2s,border-color .2s}
+.ck-box svg{width:14px;height:14px;fill:none;stroke:#fff;stroke-width:3;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:22;stroke-dashoffset:22;transition:stroke-dashoffset .25s}
+.ck-item.on{background:#EBEBEB;border-color:var(--text-black);color:var(--text-black);font-weight:600}
+.ck-item.on .ck-box{background:var(--text-black);border-color:var(--text-black)}
+.ck-item.on .ck-box svg{stroke-dashoffset:0}
+@media(max-width:768px){.ck-grid{grid-template-columns:1fr}}
 .qcard.pick{cursor:pointer;text-align:left;width:100%;font:inherit;color:inherit}
 .qcard.pick.on{border-color:var(--text-black);box-shadow:0 0 0 1px var(--text-black)}
 .qcard.pick.on .icon-box{background:var(--text-black);color:#fff}
