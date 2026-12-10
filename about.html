@@ -1,0 +1,595 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<title>브랜드 소개 | 퀸메이커 - 와이어로 만드는 웨딩 액세서리, 디자인부터 판매까지</title>
+<meta name="description" content="퀸메이커는 와이어로 웨딩 액세서리를 만드는 법을 가르치고, 내 디자인을 만들고 확인받고 팔아보는 데까지 같이 가는 브랜드예요. 대표 이야기와 퀸메이커가 하는 일.">
+<link href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" rel="stylesheet">
+<script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
+<style>
+:root{
+  --text-black:#1A1A1A; --text-dark:#333; --text-gray:#666; --text-light:#999; --text-muted:#BCBCBC;
+  --bg-white:#fff; --bg-light:#F5F5F5; --bg-dark:#2D2D2D; --bg-black:#1A1A1A;
+  --border-light:#E0E0E0; --border-default:#D0D0D0; --placeholder-bg:#E0E0E0; --placeholder-icon:#BCBCBC;
+  --radius-sm:8px; --radius-md:12px; --shadow-sm:0 1px 3px rgba(0,0,0,.08); --shadow-md:0 4px 12px rgba(0,0,0,.1);
+  --nav-h:76px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Pretendard,-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;color:var(--text-dark);background:#fff;line-height:1.65;word-break:keep-all;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+img{max-width:100%;display:block}
+button{font:inherit;cursor:pointer;border:0;background:none;color:inherit}
+ul{list-style:none}
+.wrap{max-width:1200px;margin:0 auto;padding:0 24px}
+.wrap.narrow{max-width:880px}
+i[data-lucide]{width:20px;height:20px;stroke-width:2;display:inline-block;vertical-align:middle}
+
+/* ---------- header ---------- */
+.topbar{background:var(--bg-black);color:#fff;font-size:13px;text-align:center;padding:9px 16px}
+.topbar a{text-decoration:underline;text-underline-offset:3px}
+.nav{position:sticky;top:0;z-index:50;background:#fff;border-bottom:1px solid var(--border-light);transition:height .2s}
+.nav-in{height:var(--nav-h);display:flex;align-items:center;justify-content:space-between;gap:24px;transition:height .2s}
+.nav.shrink .nav-in{height:60px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;letter-spacing:.14em;font-size:18px;color:var(--text-black)}
+.logo .mark{width:34px;height:34px;border:1.5px solid var(--text-black);border-radius:50%;display:grid;place-items:center}
+.logo .mark i{width:18px;height:18px}
+.nav.shrink .logo{font-size:16px}
+.gnb{display:flex;gap:6px;height:100%}
+.gnb>li{position:relative;display:flex;align-items:center}
+.gnb>li>a{padding:8px 16px;font-size:15.5px;font-weight:600;color:var(--text-dark);border-radius:var(--radius-sm)}
+.gnb>li>a.on,.gnb>li:hover>a{color:var(--text-black);background:var(--bg-light)}
+.gnb .sub{position:absolute;top:100%;left:50%;transform:translateX(-50%);min-width:200px;background:#fff;border:1px solid var(--border-light);border-radius:var(--radius-md);box-shadow:var(--shadow-md);padding:8px;display:none}
+.gnb>li:hover .sub{display:block}
+.gnb .sub a{display:block;padding:10px 14px;font-size:14px;border-radius:var(--radius-sm);color:var(--text-gray)}
+.gnb .sub a:hover{background:var(--bg-light);color:var(--text-black)}
+.gnb .sub a small{display:block;font-size:12px;color:var(--text-light)}
+.util{display:flex;gap:4px;align-items:center}
+.util a{font-size:13px;color:var(--text-gray);padding:6px 10px;display:flex;align-items:center;gap:4px}
+.util a:hover{color:var(--text-black)}
+.hamb{display:none;width:44px;height:44px;place-items:center}
+.mnav{display:none;position:fixed;inset:0;top:0;background:#fff;z-index:60;overflow-y:auto;padding:20px 24px 40px}
+.mnav.open{display:block}
+.mnav-head{display:flex;justify-content:space-between;align-items:center;height:48px;margin-bottom:16px}
+.mnav details{border-bottom:1px solid var(--border-light)}
+.mnav summary{list-style:none;padding:18px 0;font-weight:700;font-size:17px;display:flex;justify-content:space-between;cursor:pointer}
+.mnav summary::-webkit-details-marker{display:none}
+.mnav details a{display:block;padding:10px 12px;color:var(--text-gray);font-size:15px}
+.mnav details[open] summary i{transform:rotate(180deg)}
+.mnav .mutil{display:flex;gap:8px;margin-top:24px}
+.mnav .mutil a{flex:1;text-align:center;border:1px solid var(--border-default);border-radius:var(--radius-sm);padding:12px;font-size:14px}
+
+/* ---------- common section ---------- */
+.sec{padding:110px 0}
+.tone-a{background:var(--bg-white)}
+.tone-b{background:var(--bg-light)}
+.dark{background:var(--bg-dark);color:#fff}
+.dark .h2,.dark h3,.dark h4{color:#fff}
+.dark .desc,.dark p{color:#CFCFCF}
+.eyebrow{font-size:13px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--text-light);margin-bottom:14px}
+.dark .eyebrow{color:#A8A8A8}
+.h2{font-size:clamp(26px,3.2vw,40px);line-height:1.32;font-weight:800;color:var(--text-black);letter-spacing:-.02em}
+.h3{font-size:22px;font-weight:700;color:var(--text-black);line-height:1.4}
+.desc{font-size:17px;color:var(--text-gray);margin-top:16px;max-width:760px}
+.head{margin-bottom:56px}
+.head.center{text-align:center}
+.head.center .desc{margin-left:auto;margin-right:auto}
+.head.split{display:flex;justify-content:space-between;align-items:flex-end;gap:24px}
+.ck{display:inline-block;font-size:12.5px;font-weight:600;color:var(--text-gray);background:#fff;border:1px dashed var(--border-default);border-radius:6px;padding:2px 8px;margin:2px 0;line-height:1.5}
+.dark .ck{background:transparent;color:#CFCFCF;border-color:#777}
+.src{font-size:12.5px;color:var(--text-light);margin-top:8px}
+.dark .src{color:#9a9a9a}
+.note{font-size:13px;color:var(--text-light)}
+
+/* placeholders */
+.ph{background:var(--placeholder-bg);border-radius:var(--radius-md);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;color:#8f8f8f;font-size:13px;text-align:center;padding:16px;aspect-ratio:4/3;width:100%}
+.ph i{width:32px;height:32px;color:var(--placeholder-icon)}
+.ph.sq{aspect-ratio:1/1}.ph.wide{aspect-ratio:16/9}.ph.tall{aspect-ratio:3/4}.ph.portrait{aspect-ratio:4/5}
+.dark .ph{background:#444;color:#aaa}.dark .ph i{color:#777}
+
+/* grid & cards */
+.grid{display:grid;gap:24px}
+.c2{grid-template-columns:repeat(2,minmax(0,1fr))}.c3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.c4{grid-template-columns:repeat(4,minmax(0,1fr))}.c5{grid-template-columns:repeat(5,minmax(0,1fr))}
+.c6{grid-template-columns:repeat(6,minmax(0,1fr))}
+.card{background:#fff;border:1px solid var(--border-light);border-radius:var(--radius-md);padding:28px}
+.tone-a .card.soft{background:var(--bg-light);border-color:transparent}
+.card h3,.card h4{font-size:19px;font-weight:700;color:var(--text-black);margin-bottom:8px;line-height:1.45}
+.card p{font-size:15px;color:var(--text-gray)}
+.card .num{font-size:13px;font-weight:800;letter-spacing:.1em;color:var(--text-light);margin-bottom:14px;display:block}
+.card .ph{margin-bottom:20px}
+.dark .card{background:#383838;border-color:#4a4a4a}
+.dark .card h3,.dark .card h4{color:#fff}
+.icon-box{width:48px;height:48px;border-radius:var(--radius-sm);background:var(--bg-light);display:grid;place-items:center;margin-bottom:18px;color:var(--text-black)}
+.tone-b .icon-box{background:#fff}
+.dark .icon-box{background:#444;color:#fff}
+.price{font-size:20px;font-weight:800;color:var(--text-black);margin-top:14px}
+.price del{font-size:14px;font-weight:500;color:var(--text-light);margin-right:6px}
+.chip{display:inline-flex;align-items:center;gap:4px;font-size:12.5px;font-weight:600;padding:4px 10px;border-radius:999px;background:var(--bg-light);color:var(--text-gray);margin:0 6px 6px 0}
+.tone-b .chip{background:#fff}
+.chip.on{background:var(--text-black);color:#fff}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;height:52px;padding:0 26px;border-radius:var(--radius-sm);font-weight:700;font-size:15.5px;transition:background .15s}
+.btn-primary{background:var(--text-black);color:#fff}
+.btn-primary:hover{background:#000}
+.btn-secondary{background:#fff;color:var(--text-black);border:1.5px solid var(--text-black)}
+.dark .btn-primary{background:#fff;color:var(--text-black)}
+.dark .btn-secondary{background:transparent;color:#fff;border-color:#fff}
+.btn-row{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
+.cta-item{display:flex;flex-direction:column;gap:8px}
+.micro{font-size:13px;color:var(--text-light)}
+.dark .micro{color:#a8a8a8}
+.more{display:inline-flex;align-items:center;gap:6px;font-weight:700;font-size:15px;color:var(--text-black);border-bottom:1.5px solid var(--text-black);padding-bottom:2px;margin-top:18px}
+.dark .more{color:#fff;border-color:#fff}
+
+/* hero slider */
+.hero{position:relative;height:min(86vh,760px);min-height:560px;background:var(--bg-dark);color:#fff;overflow:hidden}
+.hero .slide{position:absolute;inset:0;display:flex;align-items:center;padding-bottom:68px;opacity:0;visibility:hidden;transition:opacity .6s}
+.hero .slide.active{opacity:1;visibility:visible}
+.hero .slide .bgph{position:absolute;inset:0;display:flex;align-items:flex-start;justify-content:flex-end;gap:8px;padding:20px 24px;color:#6b6b6b;font-size:13px}
+.hero .slide .bgph svg{width:16px;height:16px;color:#555}
+.hero .slide-content{position:relative;padding:0 24px;max-width:1200px;width:100%;margin:0 auto}
+.hero .slide-eyebrow{font-size:14px;letter-spacing:.2em;text-transform:uppercase;color:#bdbdbd;margin-bottom:16px;font-weight:600}
+.hero .slide-title{font-size:clamp(34px,5vw,60px);font-weight:800;line-height:1.22;letter-spacing:-.02em}
+.hero .slide-sub{font-size:clamp(16px,1.6vw,20px);color:#d6d6d6;margin-top:18px}
+.hero .btn{margin-top:32px;background:#fff;color:var(--text-black)}
+.hero-tabs{position:absolute;left:0;right:0;bottom:0;border-top:1px solid #4a4a4a}
+.hero-tabs .wrap{display:grid;grid-template-columns:repeat(3,1fr)}
+.hero-tabs button{color:#9a9a9a;text-align:left;padding:22px 0 24px;font-size:15px;font-weight:600;position:relative;display:flex;gap:12px}
+.hero-tabs button b{color:#6f6f6f;font-weight:700}
+.hero-tabs button.active{color:#fff}
+.hero-tabs button.active::before{content:"";position:absolute;left:0;right:12px;top:-1px;height:2px;background:#fff}
+.slider-prev,.slider-next{position:absolute;top:44%;width:52px;height:52px;border-radius:50%;border:1px solid #666;color:#fff;display:grid;place-items:center;z-index:3}
+.slider-prev{left:24px}.slider-next{right:24px}
+
+/* sub hero */
+.subhero{background:var(--bg-dark);color:#fff;padding:110px 0 90px}
+.subhero .grid{align-items:center}
+.subhero h1{font-size:clamp(32px,4.4vw,54px);line-height:1.25;font-weight:800;letter-spacing:-.02em;color:#fff}
+.subhero .lead{font-size:18px;color:#d0d0d0;margin-top:22px;max-width:620px}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin-top:56px;border-top:1px solid #4d4d4d}
+.stats div{padding:24px 0 0}
+.stats b{display:block;font-size:30px;font-weight:800;color:#fff;letter-spacing:-.02em}
+.stats span{font-size:14px;color:#a8a8a8}
+.pagehead{padding:90px 0 60px;background:var(--bg-light);text-align:center}
+.pagehead h1{font-size:clamp(30px,3.6vw,44px);font-weight:800;color:var(--text-black);letter-spacing:-.02em}
+.pagehead p{color:var(--text-gray);margin-top:12px;font-size:17px}
+.crumb{font-size:13px;color:var(--text-light);margin-bottom:16px}
+
+/* problem quotes */
+.qcard{background:#fff;border:1px solid var(--border-light);border-radius:var(--radius-md);padding:28px;display:flex;gap:16px}
+.qcard .icon-box{flex:0 0 48px;margin:0}
+.qcard b{display:block;font-size:18px;color:var(--text-black);margin-bottom:6px}
+.qcard p{font-size:15px;color:var(--text-gray)}
+
+/* split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}
+.split.r .media{order:2}
+blockquote.q{font-size:22px;font-weight:700;line-height:1.55;color:var(--text-black);border-left:3px solid var(--text-black);padding-left:22px;margin:28px 0}
+blockquote.q cite{display:block;font-size:14px;font-weight:500;color:var(--text-light);font-style:normal;margin-top:10px}
+.story p{font-size:16.5px;color:var(--text-gray);margin-top:14px}
+.story p strong{color:var(--text-black)}
+
+/* answer box */
+.answer{background:var(--bg-dark);color:#fff;border-radius:var(--radius-md);padding:36px 40px;margin-top:40px;display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap}
+.answer p{color:#d0d0d0;font-size:15px}
+.answer .axis{display:flex;gap:10px;flex-wrap:wrap}
+.answer .axis span{border:1px solid #666;border-radius:999px;padding:8px 16px;font-size:14px;font-weight:600}
+
+/* steps */
+.steps{display:grid;gap:20px;counter-reset:s}
+.steps.s4{grid-template-columns:repeat(4,1fr)}.steps.s5{grid-template-columns:repeat(5,1fr)}.steps.s6{grid-template-columns:repeat(6,1fr)}
+.step{position:relative;background:#fff;border:1px solid var(--border-light);border-radius:var(--radius-md);padding:24px 20px}
+.tone-a .step{background:var(--bg-light);border-color:transparent}
+.step .sn{font-size:12px;font-weight:800;letter-spacing:.12em;color:var(--text-light)}
+.step h4{font-size:17px;font-weight:700;color:var(--text-black);margin:8px 0 6px;line-height:1.4}
+.step p{font-size:14px;color:var(--text-gray)}
+.step:not(:last-child)::after{content:"";position:absolute;right:-14px;top:50%;width:8px;height:8px;border-top:2px solid var(--text-muted);border-right:2px solid var(--text-muted);transform:translateY(-50%) rotate(45deg)}
+.tip{margin-top:24px;background:#fff;border:1px dashed var(--border-default);border-radius:var(--radius-md);padding:18px 22px;font-size:14.5px;color:var(--text-gray)}
+.tone-b .tip{background:#fff}
+.tip b{color:var(--text-black)}
+
+/* accordion */
+.acc{border-top:1px solid var(--text-black)}
+.acc-item{border-bottom:1px solid var(--border-light)}
+.acc-q{width:100%;text-align:left;padding:22px 4px;display:flex;justify-content:space-between;align-items:center;gap:16px;font-size:17px;font-weight:700;color:var(--text-black)}
+.acc-q .tag{font-size:13px;font-weight:800;color:var(--text-light);margin-right:14px;letter-spacing:.06em}
+.acc-q i{transition:transform .2s;flex:0 0 auto}
+.acc-item.open .acc-q i{transform:rotate(180deg)}
+.acc-a{display:none;padding:0 4px 24px;font-size:15.5px;color:var(--text-gray)}
+.acc-item.open .acc-a{display:block}
+.acc-a ul{margin-top:10px}
+.acc-a li{padding:6px 0 6px 18px;position:relative;font-size:15px}
+.acc-a li::before{content:"";position:absolute;left:4px;top:15px;width:5px;height:5px;border-radius:50%;background:var(--text-muted)}
+
+/* tabs */
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:36px}
+.tabs button{height:44px;padding:0 20px;border-radius:999px;border:1px solid var(--border-default);font-size:14.5px;font-weight:600;color:var(--text-gray);background:#fff}
+.tabs button.on{background:var(--text-black);color:#fff;border-color:var(--text-black)}
+.panel{display:none}.panel.on{display:block}
+
+/* carousel */
+.car-wrap{position:relative}
+.car{display:flex;gap:24px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:12px;scrollbar-width:thin}
+.car>*{flex:0 0 340px;scroll-snap-align:start}
+.car-nav{display:flex;gap:8px}
+.car-nav button{width:44px;height:44px;border-radius:50%;border:1px solid var(--border-default);display:grid;place-items:center;background:#fff}
+.review{background:#fff;border:1px solid var(--border-light);border-radius:var(--radius-md);padding:24px;display:flex;flex-direction:column;gap:14px}
+.tone-a .review{background:var(--bg-light);border-color:transparent}
+.review .stars{display:flex;gap:2px;color:var(--text-black)}
+.review .stars i{width:16px;height:16px}
+.review h4{font-size:17px;color:var(--text-black);line-height:1.45}
+.review p{font-size:14.5px;color:var(--text-gray)}
+.review .who{font-size:13px;color:var(--text-light)}
+.reply{border-top:1px dashed var(--border-default);padding-top:12px;font-size:13.5px;color:var(--text-gray)}
+.reply b{color:var(--text-black)}
+
+/* table */
+.tbl{overflow-x:auto;border:1px solid var(--border-light);border-radius:var(--radius-md);background:#fff}
+table{width:100%;border-collapse:collapse;min-width:640px;font-size:15px}
+th,td{padding:16px 20px;border-bottom:1px solid var(--border-light);text-align:left;vertical-align:top}
+th{background:var(--bg-light);font-size:14px;color:var(--text-gray);font-weight:700}
+tr:last-child td{border-bottom:0}
+td.hl{font-weight:700;color:var(--text-black)}
+
+/* price box */
+.pricebox{display:grid;grid-template-columns:1.1fr .9fr;gap:0;background:#fff;border:1.5px solid var(--text-black);border-radius:var(--radius-md);overflow:hidden}
+.pricebox .l{padding:40px}
+.pricebox .r{padding:40px;background:var(--bg-light);display:flex;flex-direction:column;gap:14px;justify-content:center}
+.pricebox .big{font-size:44px;font-weight:800;color:var(--text-black);letter-spacing:-.02em;line-height:1.1}
+.pricebox .big small{font-size:18px;font-weight:600}
+.pricebox del{color:var(--text-light);font-size:17px}
+.incl li{display:flex;gap:10px;align-items:flex-start;padding:7px 0;font-size:15px;color:var(--text-dark)}
+.incl li i{width:18px;height:18px;margin-top:3px;flex:0 0 18px}
+.opt{display:flex;justify-content:space-between;align-items:center;border:1px solid var(--border-default);background:#fff;border-radius:var(--radius-sm);padding:14px 16px;font-size:15px}
+.opt input{margin-right:10px;accent-color:#111}
+
+/* store products */
+.prod .ph{margin-bottom:14px}
+.prod h4{font-size:15.5px;font-weight:600;color:var(--text-dark);line-height:1.45}
+.prod .p{font-weight:800;color:var(--text-black);margin-top:6px}
+.prod .badge{display:inline-block;font-size:11.5px;font-weight:700;border:1px solid var(--text-black);border-radius:4px;padding:1px 6px;margin-bottom:6px}
+
+/* board */
+.board{border-top:1.5px solid var(--text-black)}
+.board a{display:grid;grid-template-columns:80px 1fr 120px;gap:16px;padding:20px 8px;border-bottom:1px solid var(--border-light);font-size:15.5px;align-items:center}
+.board a:hover{background:var(--bg-light)}
+.board .n{color:var(--text-light);font-size:14px;text-align:center}
+.board .d{color:var(--text-light);font-size:14px;text-align:right}
+.board .pin{font-size:12px;font-weight:700;border:1px solid var(--text-black);border-radius:4px;padding:2px 8px;justify-self:center}
+.pager{display:flex;justify-content:center;gap:6px;margin-top:40px}
+.pager a{width:38px;height:38px;display:grid;place-items:center;border-radius:var(--radius-sm);font-size:14px;color:var(--text-gray)}
+.pager a.on{background:var(--text-black);color:#fff}
+
+/* form */
+.form{display:grid;gap:20px}
+.field label{display:block;font-size:14.5px;font-weight:700;color:var(--text-black);margin-bottom:8px}
+.field label em{font-style:normal;color:var(--text-light);font-weight:500;font-size:13px;margin-left:4px}
+.field input,.field select,.field textarea{width:100%;height:52px;border:1px solid var(--border-default);border-radius:var(--radius-sm);padding:0 16px;font:inherit;font-size:15px;background:#fff;color:var(--text-dark)}
+.field textarea{height:140px;padding:14px 16px;resize:vertical}
+.radios{display:flex;flex-wrap:wrap;gap:8px}
+.radios label{display:flex;align-items:center;gap:6px;border:1px solid var(--border-default);border-radius:999px;padding:9px 16px;font-size:14px;font-weight:600;color:var(--text-gray);margin:0}
+.agree{display:flex;gap:8px;align-items:flex-start;font-size:14px;color:var(--text-gray)}
+
+/* contact us band */
+.contact-us{background:var(--bg-dark);color:#fff;padding:96px 0;text-align:center}
+.contact-us h2{font-size:clamp(26px,3vw,38px);font-weight:800;color:#fff;letter-spacing:-.02em;line-height:1.35}
+.contact-us p{color:#cfcfcf;margin-top:14px;font-size:17px}
+.contact-us .btn-row{justify-content:center}
+
+/* footer */
+footer.ft{background:var(--bg-black);color:#a8a8a8;padding:72px 0 40px;font-size:14px}
+.ft-top{display:grid;grid-template-columns:1.4fr repeat(5,1fr);gap:32px;padding-bottom:48px;border-bottom:1px solid #333}
+.ft .logo{color:#fff}.ft .logo .mark{border-color:#fff}
+.ft-top p{margin-top:16px;line-height:1.7}
+.ft h5{color:#fff;font-size:14px;margin-bottom:14px}
+.ft-top li a{display:block;padding:4px 0;color:#a8a8a8}
+.ft-top li a:hover{color:#fff}
+.ft-legal{display:flex;flex-wrap:wrap;gap:6px 20px;padding:28px 0 18px;font-size:13.5px}
+.ft-legal a{color:#ddd;font-weight:600}
+.ft-info{display:flex;flex-wrap:wrap;gap:4px 18px;font-size:13px;line-height:1.9}
+.ft-info span b{color:#ddd;font-weight:600;margin-right:6px}
+.ft .ck{background:transparent;border-color:#555;color:#bbb}
+.ft-bottom{display:flex;justify-content:space-between;align-items:center;margin-top:28px;font-size:13px}
+.sns{display:flex;gap:8px}
+.sns a{width:40px;height:40px;border:1px solid #444;border-radius:50%;display:grid;place-items:center;color:#ddd}
+.sns a i{width:18px;height:18px}
+
+/* floating */
+.quick{position:fixed;right:24px;bottom:96px;z-index:40;display:flex;flex-direction:column;gap:8px}
+.quick a{width:56px;height:56px;border-radius:50%;background:#fff;border:1px solid var(--border-default);box-shadow:var(--shadow-md);display:flex;flex-direction:column;align-items:center;justify-content:center;font-size:10.5px;font-weight:700;color:var(--text-black);gap:1px}
+.quick a i{width:18px;height:18px}
+.totop{position:fixed;right:24px;bottom:28px;z-index:40;width:56px;height:56px;border-radius:50%;background:var(--text-black);color:#fff;font-size:12px;font-weight:800;display:none;place-items:center;box-shadow:var(--shadow-md)}
+.totop.show{display:grid}
+body.has-bar .quick{bottom:170px}
+body.has-bar .totop{bottom:100px}
+
+/* sticky buy bar */
+.buybar{position:fixed;left:0;right:0;bottom:0;z-index:45;background:#fff;border-top:1px solid var(--border-default);box-shadow:0 -4px 12px rgba(0,0,0,.06)}
+.buybar .wrap{height:76px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.buybar .t{font-weight:700;color:var(--text-black)}
+.buybar .t small{display:block;font-size:13px;color:var(--text-light);font-weight:500}
+.buybar .r{display:flex;align-items:center;gap:20px}
+.buybar .pp{font-size:22px;font-weight:800;color:var(--text-black)}
+.buybar .pp del{font-size:14px;color:var(--text-light);font-weight:500;margin-right:6px}
+body.has-bar{padding-bottom:76px}
+
+/* misc */
+.list-check li{display:flex;gap:10px;padding:8px 0;font-size:16px;color:var(--text-dark)}
+.list-check li i{flex:0 0 20px;margin-top:3px}
+.dark .list-check li{color:#e6e6e6}
+.vsbox{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.divider-t{border-top:1px solid var(--border-light);margin-top:28px;padding-top:28px}
+.center{text-align:center}
+.mt8{margin-top:8px}.mt16{margin-top:16px}.mt24{margin-top:24px}.mt40{margin-top:40px}.mt56{margin-top:56px}
+.media-row{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.badge-row{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.badge-row .b{display:flex;align-items:center;gap:10px;border:1px solid var(--border-default);border-radius:var(--radius-sm);padding:12px 16px;font-size:14px;font-weight:600;color:var(--text-dark);background:#fff}
+.dark .badge-row .b{background:transparent;border-color:#555;color:#ddd}
+
+/* ---------- landing (class-basic) : 기존 컴포넌트 위 최소 보조 ---------- */
+.qcard.pick{cursor:pointer;text-align:left;width:100%;font:inherit;color:inherit}
+.qcard.pick.on{border-color:var(--text-black);box-shadow:0 0 0 1px var(--text-black)}
+.qcard.pick.on .icon-box{background:var(--text-black);color:#fff}
+.pricebox .field{margin:0}
+.pricebox .field select{height:48px}
+
+/* ---------- store banner (home) ---------- */
+.storebanner{position:relative;background:#1f1f1f;padding:96px 0;overflow:hidden}
+.storebanner .bgph{position:absolute;inset:0;display:flex;align-items:flex-end;justify-content:flex-end;gap:6px;padding:16px 24px;font-size:12.5px;color:rgba(255,255,255,.35)}
+.storebanner .bgph svg{width:16px;height:16px}
+.storebanner::before{content:"";position:absolute;inset:0;background:rgba(0,0,0,.5);pointer-events:none}
+.storebanner .inner{position:relative;z-index:1;display:flex;align-items:center;justify-content:space-between;gap:32px}
+.storebanner .label{font-size:15px;font-weight:600;letter-spacing:.04em;color:rgba(255,255,255,.75);margin-bottom:12px}
+.storebanner h3{font-size:30px;font-weight:800;color:#fff;letter-spacing:-.02em;margin-bottom:10px;word-break:keep-all}
+.storebanner p{font-size:15.5px;color:rgba(255,255,255,.85);line-height:1.6;word-break:keep-all}
+.storebanner .inner>a{flex-shrink:0;display:flex;align-items:center;justify-content:center;width:280px;height:56px;background:#fff;border:1px solid #fff;color:var(--text-black);font-size:15px;font-weight:700;transition:background .3s,color .3s}
+.storebanner .inner>a:hover{background:transparent;color:#fff}
+@media (max-width:1024px){
+  .gnb,.util .txt{display:none}
+  .hamb{display:grid}
+  .c4,.c5,.c6{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .ft-top{grid-template-columns:1fr 1fr}
+  .steps.s5,.steps.s6{grid-template-columns:repeat(3,1fr)}
+  .steps .step::after{display:none}
+}
+@media (max-width:768px){
+  .storebanner{padding:64px 0}.storebanner .inner{flex-direction:column;align-items:flex-start;gap:24px}.storebanner h3{font-size:22px}.storebanner .label{font-size:13px}.storebanner p{font-size:14.5px}.storebanner .inner>a{width:100%;height:52px}
+  .sec{padding:72px 0}
+  .wrap{padding:0 20px}
+  .nav-in{gap:8px}.util a{padding:6px}.logo{font-size:16px;letter-spacing:.1em}
+  .c2,.c3,.c4{grid-template-columns:1fr}
+  .c5,.c6{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .split,.vsbox,.pricebox{grid-template-columns:1fr;gap:32px}
+  .split.r .media{order:0}
+  .pricebox{gap:0}
+  .steps.s4,.steps.s5,.steps.s6{grid-template-columns:1fr}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .head{margin-bottom:36px}
+  .head.split{flex-direction:column;align-items:flex-start}
+  .hero{height:auto;min-height:640px}
+  .hero .slide{padding-bottom:52px}
+  .hero-tabs button{font-size:12.5px;padding:16px 0}
+  .hero-tabs button span{display:none}
+  .slider-prev,.slider-next{display:none}
+  .car>*{flex-basis:82%}
+  .board a{grid-template-columns:48px 1fr;}
+  .board .d{display:none}
+  .ft-top{grid-template-columns:1fr}
+  .ft-bottom{flex-direction:column;gap:16px;align-items:flex-start}
+  .media-row{grid-template-columns:1fr}
+  .buybar .t small,.buybar .pp del{display:none}
+  .buybar .btn{padding:0 18px}
+  .answer{padding:28px 24px}
+  .pricebox .l,.pricebox .r{padding:28px 24px}
+  .quick{right:16px}.totop{right:16px}
+}
+</style>
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap nav-in">
+    <a href="index.html" class="logo"><span class="mark"><i data-lucide="crown"></i></span>QUEENMAKER</a>
+    <ul class="gnb"><li><a role="button" tabindex="0" aria-haspopup="true" class="on" style="cursor:default">브랜드</a><div class="sub"><a href="about.html">브랜드 소개</a></div></li><li><a href="class-basic.html">클래스</a><div class="sub"><a href="class-basic.html">창작 기본과정</a><a href="class-rivet.html">리벳 티아라 창작과정</a><a href="class-oneday.html">원데이 · 무료 클래스</a></div></li><li><a role="button" tabindex="0" aria-haspopup="true" style="cursor:default">Store</a><div class="sub"><a href="store-kit.html">강의 재료 키트</a><a href="store-materials.html">전문가 재료</a></div></li><li><a href="maison.html">메종아르벨</a><div class="sub"><a href="maison.html">입점 프로그램</a><a href="https://maisonarbel.com" target="_blank" rel="noopener">메종아르벨 바로가기</a></div></li><li><a href="notice.html">고객센터</a><div class="sub"><a href="notice.html">공지사항</a><a href="faq.html">자주 묻는 질문</a><a href="contact.html">1:1 상담</a></div></li></ul>
+    <div class="util">
+      <a href="#"><i data-lucide="user"></i><span class="txt">Login</span></a>
+      <a href="#" class="txt">Join</a>
+      <a href="#"><i data-lucide="shopping-bag"></i><span class="txt">Cart</span></a>
+      <button class="hamb" data-mnav aria-label="메뉴 열기"><i data-lucide="menu"></i></button>
+    </div>
+  </div>
+</header>
+<nav class="mnav" aria-label="모바일 메뉴">
+  <div class="mnav-head"><a href="index.html" class="logo"><span class="mark"><i data-lucide="crown"></i></span>QUEENMAKER</a><button data-mnav aria-label="메뉴 닫기"><i data-lucide="x"></i></button></div>
+  <a href="index.html" style="display:block;padding:18px 0;font-weight:700;font-size:17px;border-bottom:1px solid var(--border-light)">홈</a>
+  <details open><summary>브랜드<i data-lucide="chevron-down"></i></summary><a href="about.html">브랜드 소개</a></details><details><summary>클래스<i data-lucide="chevron-down"></i></summary><a href="class-basic.html">창작 기본과정</a><a href="class-rivet.html">리벳 티아라 창작과정</a><a href="class-oneday.html">원데이 · 무료 클래스</a></details><details><summary>Store<i data-lucide="chevron-down"></i></summary><a href="store-kit.html">강의 재료 키트</a><a href="store-materials.html">전문가 재료</a></details><details><summary>메종아르벨<i data-lucide="chevron-down"></i></summary><a href="maison.html">입점 프로그램</a><a href="https://maisonarbel.com">메종아르벨 바로가기</a></details><details><summary>고객센터<i data-lucide="chevron-down"></i></summary><a href="notice.html">공지사항</a><a href="faq.html">자주 묻는 질문</a><a href="contact.html">1:1 상담</a></details>
+  <div class="mutil"><a href="#">Login</a><a href="#">Join</a><a href="#">Cart</a></div>
+</nav>
+<main>
+
+<section class="pagehead">
+  <div class="wrap">
+    <p class="crumb">홈 › 브랜드 소개</p>
+    <h1>움츠러들어 있던 사람이,<br>자기 삶을 다시 찾도록</h1>
+    <p>퀸메이커라는 이름에 담은 마음이에요.</p>
+  </div>
+</section>
+
+<!-- 1. 대표 이야기 -->
+<section class="sec tone-a">
+  <div class="wrap split">
+    <div class="media"><div class="ph portrait"><i data-lucide="image"></i>구효은 대표 작업 컷 (손 · 작업대 중심)</div></div>
+    <div class="story">
+      <p class="eyebrow">대표 이야기</p>
+      <h2 class="h2">내 손으로 만들어서<br>팔 수 있는 걸 찾아다녔어요</h2>
+      <p>20대 때 다닌 회사는 야근이 일상이었어요. 이 일을 평생은 못 하겠다 싶어서, 회사를 다니면서도 계속 뭔가를 배웠어요. 블로그, 애드센스 같은 건 손에 안 잡혔고요. <strong>내 손으로 만들어서 팔 수 있는 게 없을까</strong>, 그것만 찾아다녔어요.</p>
+      <p>와이어 공예는 미국에 있을 때 알고리즘에 뜬 영상으로 처음 봤어요. 한국에 들어와서 배웠고, 아이가 생후 100일쯤 됐을 때 충동적으로 4평짜리 공방을 계약했죠. 여기까지 오는 데 5년이 넘게 걸렸어요.</p>
+      <p>지금 상담하러 오시는 분들도 그때의 저랑 비슷해요. 다들 제일 먼저 "이거 만들어서 어떻게 팔아요?"를 물어보세요. 그래서 퀸메이커는 만드는 법만 알려주고 끝내지 않아요. <strong>내 디자인을 만들고, 직접 확인받고, 실제로 팔아보는 데까지</strong> 같이 가요.</p>
+      <blockquote class="q">"만드는 건 당연히 잘해야 하는 거고,<br>파는 건 또 다른 이야기예요."<cite>— 퀸메이커 대표 구효은</cite></blockquote>
+    </div>
+  </div>
+</section>
+
+<!-- 2. 퀸메이커가 하는 일 -->
+<section class="sec tone-b">
+  <div class="wrap">
+    <div class="head center">
+      <p class="eyebrow">퀸메이커가 하는 일</p>
+      <h2 class="h2">배우고, 만나고,<br>팔고, 재료까지</h2>
+      <p class="desc">예쁘게 만들고 서랍에 넣는 걸로 끝나지 않게, 네 가지를 같이 운영해요.</p>
+    </div>
+    <div class="grid c4">
+      <a href="class-basic.html" class="card"><span class="num">01 · 강의</span><div class="icon-box"><i data-lucide="play-circle"></i></div><h3>온라인 강의</h3><p>원데이 클래스부터 창작 기본과정까지. 매달 새 디자인을 하나씩 공개하고, 수강생은 재료를 사면 그 강의와 도안을 무료로 받아요.</p><span class="more">클래스 보기 <i data-lucide="arrow-right"></i></span></a>
+      <div class="card"><span class="num">02 · 커피챗</span><div class="icon-box"><i data-lucide="coffee"></i></div><h3>피드백데이</h3><p>분기마다 오프라인에서 만나요. 한 타임 2시간, 최대 4명. 작품을 들고 와도, 작업만 해도, 구경만 해도 돼요.</p><p class="note mt8">정규 과정 수강생 대상</p></div>
+      <a href="maison.html" class="card"><span class="num">03 · 플랫폼</span><div class="icon-box"><i data-lucide="store"></i></div><h3>메종아르벨</h3><p>퀸메이커가 운영하는 웨딩 액세서리 편집숍. 기준을 통과한 수강생 작품이 내 브랜드로 입점하고, 웨딩 촬영 협찬도 연결해요.</p><span class="more">입점 프로그램 보기 <i data-lucide="arrow-right"></i></span></a>
+      <a href="store-kit.html" class="card"><span class="num">04 · 재료샵</span><div class="icon-box"><i data-lucide="shopping-bag"></i></div><h3>재료 스토어</h3><p>강의 작품을 만드는 재료 키트와, 내 디자인에 맞춰 낱개로 고르는 전문가 재료.</p><span class="more">재료 보기 <i data-lucide="arrow-right"></i></span></a>
+    </div>
+  </div>
+</section>
+
+<!-- 3. 지키는 것 -->
+<section class="sec tone-a">
+  <div class="wrap">
+    <div class="head center">
+      <p class="eyebrow">퀸메이커가 지키는 것</p>
+      <h2 class="h2">따뜻하게,<br>하지만 할 말은 다 해요</h2>
+    </div>
+    <div class="grid c2">
+      <div class="qcard"><div class="icon-box"><i data-lucide="pen-tool"></i></div><div><b>따라 만들기 말고, 내 디자인</b><p>강의 내내 "도안만 보지 말고 직접 놓아 보고 만들어 보라"고 해요. 기술을 가르치고, 디자인은 내 몫으로 남겨요.</p></div></div>
+      <div class="qcard"><div class="icon-box"><i data-lucide="gem"></i></div><div><b>돈값 하는 디자인</b><p>7천원 백반과 7만원 한식의 차이는 담는 디테일이에요. 같은 시간을 들일 거면, 디테일을 챙겨 제값을 받아요.</p></div></div>
+      <div class="qcard"><div class="icon-box"><i data-lucide="calendar"></i></div><div><b>매달 새 디자인</b><p>2년 동안 매달 하나씩, 새 디자인을 공개해 왔어요. 지금까지 20개예요.</p></div></div>
+      <div class="qcard"><div class="icon-box"><i data-lucide="message-square"></i></div><div><b>과장하지 않아요</b><p>"이것만 배우면 다 할 수 있어요"라고 말하지 않아요. 배워도 해야 할 일은 남아요. 대신 그 일을 혼자 하지 않게 옆에 있어요.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- 4. 걸어온 길 -->
+<section class="sec tone-b">
+  <div class="wrap">
+    <div class="head center">
+      <p class="eyebrow">걸어온 길</p>
+      <h2 class="h2">4평 공방에서<br>편집숍까지</h2>
+    </div>
+    <div class="steps s6">
+      <div class="step"><span class="sn">시작</span><h4>영상으로 처음 만난 와이어 공예</h4><p>미국에서 알고리즘에 뜬 영상으로</p></div>
+      <div class="step"><span class="sn">공방</span><h4>4평 공방 계약</h4><p>아이 생후 100일쯤, 한국에서 배운 뒤</p></div>
+      <div class="step"><span class="sn">디자인</span><h4>매달 새 디자인 공개</h4><p>2년간 20개</p></div>
+      <div class="step"><span class="sn">편집숍</span><h4>메종아르벨 오픈</h4><p>수강생 작품을 파는 웨딩 편집숍</p></div>
+      <div class="step"><span class="sn">2025</span><h4>SBS 생방송투데이</h4><p>'별난주부전' 출연</p></div>
+      <div class="step"><span class="sn">2026</span><h4>게임 팝업 티아라 제작</h4><p>라이엇게임즈 와일드리프트 판교 팝업</p></div>
+    </div>
+    <p class="note mt16 center"><span class="ck">[클라이언트 확인 필요: 공방 오픈 · 메종아르벨 오픈 연도, 방송 · 협업 대외 표기 가능 여부]</span></p>
+  </div>
+</section>
+
+<!-- 5. 운영 채널 -->
+<section class="sec tone-a">
+  <div class="wrap">
+    <div class="head center">
+      <p class="eyebrow">퀸메이커가 운영하는 곳</p>
+      <h2 class="h2">재료 · 강의 · 완제품</h2>
+    </div>
+    <div class="grid c3">
+      <div class="card soft"><div class="icon-box"><i data-lucide="shopping-bag"></i></div><h4>재료 스토어</h4><p>강의 재료 키트 · 전문가 재료 · 종이 도안</p><p class="note mt8">queenmaker.store</p></div>
+      <div class="card soft"><div class="icon-box"><i data-lucide="play-circle"></i></div><h4>온라인 강의</h4><p>무료 체험 · 원데이 클래스 · 창작 기본과정 · 리벳 티아라 창작과정</p><p class="note mt8">queenmaker.liveklass.com</p></div>
+      <div class="card soft"><div class="icon-box"><i data-lucide="crown"></i></div><h4>메종아르벨</h4><p>퀸메이커 포함 여러 브랜드의 웨딩 액세서리 완제품 · 주문제작</p><p class="note mt8">maisonarbel.com</p></div>
+    </div>
+    <div class="btn-row" style="justify-content:center">
+      <a href="https://www.instagram.com/queenmaker_official/" target="_blank" rel="noopener" class="btn btn-secondary"><i data-lucide="instagram"></i>인스타그램</a>
+      <a href="https://www.youtube.com/@%ED%80%B8%EB%A9%94%EC%9D%B4%EC%BB%A4_%ED%8B%B0%EC%95%84%EB%9D%BC%EA%B3%B5%EB%B0%A9" target="_blank" rel="noopener" class="btn btn-secondary"><i data-lucide="youtube"></i>유튜브</a>
+      <a href="https://blog.naver.com/queenmaker_official" target="_blank" rel="noopener" class="btn btn-secondary"><i data-lucide="book-open"></i>블로그</a>
+    </div>
+  </div>
+</section>
+
+
+<section class="contact-us">
+  <div class="wrap">
+    <h2>퀸메이커가 궁금하다면,<br>편하게 물어보세요</h2>
+    <p>지금 어디까지 해봤는지 알려주시면, 맞는 과정을 같이 골라 드릴게요.</p>
+    <div class="btn-row"><div class="cta-item"><a href="contact.html" class="btn btn-primary">1:1 상담 신청하기</a><span class="micro">카카오톡 채널로도 편하게 물어보실 수 있어요</span></div></div>
+  </div>
+</section>
+
+</main>
+
+<footer class="ft">
+  <div class="wrap">
+    <div class="ft-top">
+      <div>
+        <a href="index.html" class="logo"><span class="mark"><i data-lucide="crown"></i></span>QUEENMAKER</a>
+        <p>와이어로 만드는 웨딩 액세서리,<br>디자인부터 판매까지 배우는 곳</p>
+      </div>
+      <div><h5>브랜드</h5><ul><li><a href="about.html">브랜드 소개</a></li></ul></div>
+      <div><h5>클래스</h5><ul><li><a href="class-basic.html">창작 기본과정</a></li><li><a href="class-rivet.html">리벳 티아라 창작과정</a></li><li><a href="class-oneday.html">원데이 · 무료 클래스</a></li></ul></div>
+      <div><h5>Store</h5><ul><li><a href="store-kit.html">강의 재료 키트</a></li><li><a href="store-materials.html">전문가 재료</a></li></ul></div>
+      <div><h5>메종아르벨</h5><ul><li><a href="maison.html">입점 프로그램</a></li><li><a href="https://maisonarbel.com" target="_blank" rel="noopener">메종아르벨 바로가기</a></li></ul></div>
+      <div><h5>고객센터</h5><ul><li><a href="notice.html">공지사항</a></li><li><a href="faq.html">자주 묻는 질문</a></li><li><a href="contact.html">1:1 상담</a></li><li><span class="ck">[클라이언트 확인 필요: 상담 운영 시간]</span></li></ul></div>
+    </div>
+    <div class="ft-legal"><a href="#">이용약관</a><a href="#">개인정보처리방침</a><a href="#">환불 및 취소 규정</a><a href="#">이메일 무단수집거부</a></div>
+    <div class="ft-info">
+      <span><b>상호</b>퀸메이커(QUEENMAKER)</span>
+      <span><b>대표</b>구효은</span>
+      <span><b>사업자등록번호</b>473-56-00734</span>
+      <span><b>통신판매업신고</b>2023-서울종로-1586 <span class="ck">[클라이언트 확인 필요: 광진구 이전에 따른 변경신고 여부]</span></span>
+      <span><b>주소</b>서울특별시 광진구 동일로38길 15, 1층(군자동)</span>
+      <span><b>전화</b><span class="ck">[클라이언트 확인 필요: 대표번호]</span></span>
+      <span><b>이메일</b><span class="ck">[클라이언트 확인 필요: 문의 이메일]</span></span>
+      <span><b>개인정보관리책임자</b><span class="ck">[클라이언트 확인 필요: 책임자명]</span></span>
+    </div>
+    <div class="ft-bottom">
+      <span>Copyright © 2026 QUEENMAKER. All Rights Reserved.</span>
+      <div class="sns">
+        <a href="https://www.instagram.com/queenmaker_official/" target="_blank" rel="noopener" aria-label="Instagram"><i data-lucide="instagram"></i></a>
+        <a href="#" aria-label="YouTube"><i data-lucide="youtube"></i></a>
+        <a href="#" aria-label="카카오 채널"><i data-lucide="message-circle"></i></a>
+        <a href="#" aria-label="블로그"><i data-lucide="pen-line"></i></a>
+      </div>
+    </div>
+  </div>
+</footer>
+<div class="quick">
+  <a href="contact.html"><i data-lucide="headphones"></i>상담</a>
+  <a href="#" aria-label="카카오 채널"><i data-lucide="message-circle"></i>카톡</a>
+  <a href="https://www.instagram.com/queenmaker_official/" target="_blank" rel="noopener" aria-label="인스타그램"><i data-lucide="instagram"></i>인스타</a>
+  <a href="https://www.youtube.com/@%ED%80%B8%EB%A9%94%EC%9D%B4%EC%BB%A4_%ED%8B%B0%EC%95%84%EB%9D%BC%EA%B3%B5%EB%B0%A9" target="_blank" rel="noopener" aria-label="유튜브"><i data-lucide="youtube"></i>유튜브</a>
+</div>
+<button class="totop" aria-label="맨 위로">TOP</button>
+
+<script>
+lucide.createIcons();
+// header shrink + top button
+const nav=document.querySelector('.nav'),top_=document.querySelector('.totop');
+addEventListener('scroll',()=>{const y=scrollY;nav&&nav.classList.toggle('shrink',y>40);top_&&top_.classList.toggle('show',y>600)});
+top_&&top_.addEventListener('click',()=>scrollTo({top:0,behavior:'smooth'}));
+// mobile nav
+document.querySelectorAll('[data-mnav]').forEach(b=>b.addEventListener('click',()=>document.querySelector('.mnav').classList.toggle('open')));
+// hero slider
+document.querySelectorAll('.hero').forEach(h=>{
+  const s=[...h.querySelectorAll('.slide')],t=[...h.querySelectorAll('.hero-tabs button')];let i=0,timer;
+  const go=n=>{i=(n+s.length)%s.length;s.forEach((e,k)=>e.classList.toggle('active',k===i));t.forEach((e,k)=>e.classList.toggle('active',k===i));};
+  const auto=()=>{clearInterval(timer);timer=setInterval(()=>go(i+1),5000)};
+  t.forEach((b,k)=>b.addEventListener('click',()=>{go(k);auto()}));
+  h.querySelector('.slider-prev')?.addEventListener('click',()=>{go(i-1);auto()});
+  h.querySelector('.slider-next')?.addEventListener('click',()=>{go(i+1);auto()});
+  go(0);auto();
+});
+// accordion
+document.querySelectorAll('.acc-q').forEach(q=>q.addEventListener('click',()=>q.parentElement.classList.toggle('open')));
+// tabs
+document.querySelectorAll('[data-tabs]').forEach(g=>{
+  const btns=[...g.querySelectorAll('.tabs button')],ps=[...g.querySelectorAll('.panel')];
+  btns.forEach((b,k)=>b.addEventListener('click',()=>{btns.forEach(x=>x.classList.remove('on'));b.classList.add('on');
+    if(ps.length>1){ps.forEach(x=>x.classList.remove('on'));(ps[k]||ps[0]).classList.add('on')}}));
+});
+// carousel
+document.querySelectorAll('.car-wrap').forEach(w=>{const c=w.querySelector('.car');
+  w.querySelector('[data-prev]')?.addEventListener('click',()=>c.scrollBy({left:-364,behavior:'smooth'}));
+  w.querySelector('[data-next]')?.addEventListener('click',()=>c.scrollBy({left:364,behavior:'smooth'}));});
+</script>
+</body>
+</html>
