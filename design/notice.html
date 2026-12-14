@@ -717,6 +717,36 @@ body.fw .buybar .btn-primary{background:var(--fw-taupe)}
   body.fw .fw-column .head:not(.center),body.fw .fw-review .head:not(.center){flex-direction:column;align-items:flex-start}
   body.fw footer.ft{padding-top:220px}
 }
+/* ================= 레퍼런스 이미지 임시 배치 ================= */
+body.fw .ph.has-img{background-color:#cfc8be;background-size:cover;background-position:center;color:transparent;font-size:0}
+body.fw .ph.has-img>*{display:none}
+body.fw .fw-main .slide .bgph.has-img{background-size:cover;background-position:center;font-size:0;color:transparent}
+body.fw .fw-main .slide .bgph.has-img>*{display:none}
+body.fw .fw-main .slide::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.25),rgba(0,0,0,.1) 40%,rgba(0,0,0,.45));pointer-events:none}
+body.fw .fw-main .slide-content{z-index:2}
+body.fw .fw-subvisual[data-ref],body.fw .fw-pagehead[data-ref]{background-size:cover;background-position:center}
+body.fw .fw-subvisual[data-ref]::before{display:none}
+body.fw .fw-bgnote{display:none!important}
+body.fw .fw-banner .wrap[data-ref]{background-size:cover;background-position:center}
+body.fw .tone-b,body.fw .fw-cards,body.fw .fw-steps,body.fw .fw-column{background:url('img/marble.jpg') center/cover,#f7f6f4}
+body.fw .fw-pills.tone-a,body.fw .fw-list.tone-a,body.fw .fw-txbox.tone-a{background:#fff}
+body.fw .fw-boxes{background:url('img/beige.jpg') center/cover,#b2a89b}
+body.fw .fw-doc{background:url('img/taupe.jpg') center/cover,#7a705f}
+body.fw .fw-review{background:url('img/leaf.jpg') right top/auto 100% no-repeat,#fff}
+body.fw .fw-split{background:url('img/splitbg.jpg') right center/50% 100% no-repeat,url('img/marble.jpg') left center/cover,#fbfaf9}
+body.fw .fw-banner{background:url('img/marble.jpg') center/cover,#f7f6f4}
+body.fw .fw-last{background:url('img/marble.jpg') center/cover,#f3f1ee}
+body.fw .mnav{background:url('img/gnb.jpg') center/cover,#5d5449}
+body.fw footer.ft{position:relative;background:#0b0b0a;padding-top:330px;overflow:hidden}
+body.fw footer.ft>.wrap{position:relative;z-index:1}
+body.fw .fw-ftvideo{position:absolute;left:0;right:0;top:0;height:560px;z-index:0;pointer-events:none}
+body.fw .fw-ftvideo video{width:100%;height:100%;object-fit:cover;display:block}
+body.fw .fw-ftvideo::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 45%,#0b0b0a 96%)}
+@media (max-width:768px){
+  body.fw .fw-split{background:url('img/marble.jpg') center/cover,#fbfaf9}
+  body.fw footer.ft{padding-top:200px}
+  body.fw .fw-ftvideo{height:360px}
+}
 </style></head>
 <body class="fw">
 <header class="nav">
@@ -738,7 +768,7 @@ body.fw .buybar .btn-primary{background:var(--fw-taupe)}
 <div class="mutil"><a href="#">Login</a><a href="#">Join</a><a href="#">Cart</a></div>
 </nav>
 <main>
-<section class="pagehead fw-pagehead" data-fw="notice_event/02_sub_bg_wrap" data-i="0"><div class="wrap"><p class="crumb">홈 › 고객센터 › 공지사항</p><h1>공지사항</h1><p>피드백데이 일정, 무료 강의, 배송 소식을 여기에 올려요</p></div></section>
+<section class="pagehead fw-pagehead" data-fw="notice_event/02_sub_bg_wrap" data-i="0" data-ref="sub03" style="background-image:linear-gradient(180deg,rgba(0,0,0,.12),rgba(0,0,0,.28)),url('img/sub03.jpg')"><div class="wrap"><p class="crumb">홈 › 고객센터 › 공지사항</p><h1>공지사항</h1><p>피드백데이 일정, 무료 강의, 배송 소식을 여기에 올려요</p></div></section>
 <section class="sec tone-a fw-board" data-fw="notice_event/04_bo_gall" data-i="1" style="padding-top:64px">
 <div class="wrap narrow" data-tabs="">
 <div class="tabs"><button class="on">전체</button><button>클래스</button><button>피드백데이</button><button>스토어</button><button>메종아르벨</button></div>
@@ -751,7 +781,7 @@ body.fw .buybar .btn-primary{background:var(--fw-taupe)}
 </div>
 </section>
 </main>
-<footer class="ft">
+<footer class="ft"><div aria-hidden="true" class="fw-ftvideo"><video autoplay="" loop="" muted="" playsinline="" preload="auto" src="img/ft_video.mp4"></video></div>
 <div class="wrap">
 <div class="ft-top">
 <div>
