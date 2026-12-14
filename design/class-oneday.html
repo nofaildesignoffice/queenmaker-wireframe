@@ -1,940 +1,1137 @@
+<!-- 원본: https://forwardclinic.co.kr/acne.php | 캡처: 2026-12-14T08:18:15.756Z | 소스 HTML(애니메이션/JS 동작 포함) -->
 <!DOCTYPE html>
 
 <html lang="ko">
 <head>
+<meta content="022cf8e027df1859162f47285a5f26dee0594926" name="naver-site-verification"/>
 <meta charset="utf-8"/>
-<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<meta content="noindex, nofollow" name="robots"/>
-<title>[디자인] 원데이 · 무료 클래스 | 퀸메이커 - 본식 티아라 · 미니티아라 · 혼주 헤어콤</title>
-<meta content="별꽃 헤어피스 무료 체험 클래스와 본식 티아라·미니티아라·혼주 헤어콤 원데이 클래스. 와이어 공예를 한 작품으로 먼저 경험해 보세요." name="description"/>
-<link href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" rel="stylesheet"/>
-<script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
-<style>
-:root{
-  --text-black:#1A1A1A; --text-dark:#333; --text-gray:#666; --text-light:#999; --text-muted:#BCBCBC;
-  --bg-white:#fff; --bg-light:#F5F5F5; --bg-dark:#2D2D2D; --bg-black:#1A1A1A;
-  --border-light:#E0E0E0; --border-default:#D0D0D0; --placeholder-bg:#E0E0E0; --placeholder-icon:#BCBCBC;
-  --radius-sm:8px; --radius-md:12px; --shadow-sm:0 1px 3px rgba(0,0,0,.08); --shadow-md:0 4px 12px rgba(0,0,0,.1);
-  --nav-h:76px;
-}
-*{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
-body{font-family:Pretendard,-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;color:var(--text-dark);background:#fff;line-height:1.65;word-break:keep-all;-webkit-font-smoothing:antialiased}
-a{color:inherit;text-decoration:none}
-img{max-width:100%;display:block}
-button{font:inherit;cursor:pointer;border:0;background:none;color:inherit}
-ul{list-style:none}
-.wrap{max-width:1200px;margin:0 auto;padding:0 24px}
-.wrap.narrow{max-width:880px}
-i[data-lucide]{width:20px;height:20px;stroke-width:2;display:inline-block;vertical-align:middle}
+<meta content="width=device-width, user-scalable=no, initial-scale=1, shrink-to-fit=no" name="viewport"/>
+<meta content="no" http-equiv="imagetoolbar"/>
+<meta content="IE=edge" http-equiv="X-UA-Compatible"/>
+<title>원데이 · 무료 클래스 | 퀸메이커 - 본식 티아라 · 미니티아라 · 혼주 헤어콤</title>
+<link href="https://forwardclinic.co.kr/theme/forward/css/default.css?ver=2303229" rel="stylesheet"/>
+<link href="assets/js/font-awesome/css/font-awesome.min.css" rel="stylesheet"/>
+<!--[if lte IE 8]>
+<script src="assets/js/html5.js"></script>
+<![endif]-->
+<script>
+// 자바스크립트에서 사용하는 전역변수 선언
+var g5_url       = "https://forwardclinic.co.kr";
+var g5_bbs_url   = "https://forwardclinic.co.kr/bbs";
+var g5_is_member = "";
+var g5_is_admin  = "";
+var g5_is_mobile = "";
+var g5_bo_table  = "";
+var g5_sca       = "";
+var g5_editor    = "";
+var g5_cookie_domain = "";
 
-/* ---------- header ---------- */
-.topbar{background:var(--bg-black);color:#fff;font-size:13px;text-align:center;padding:9px 16px}
-.topbar a{text-decoration:underline;text-underline-offset:3px}
-.nav{position:sticky;top:0;z-index:50;background:#fff;border-bottom:1px solid var(--border-light);transition:height .2s}
-.nav-in{height:var(--nav-h);display:flex;align-items:center;justify-content:space-between;gap:24px;transition:height .2s}
-.nav.shrink .nav-in{height:60px}
-.logo{display:flex;align-items:center;gap:10px;font-weight:800;letter-spacing:.14em;font-size:18px;color:var(--text-black)}
-.logo .mark{width:34px;height:34px;border:1.5px solid var(--text-black);border-radius:50%;display:grid;place-items:center}
-.logo .mark i{width:18px;height:18px}
-.nav.shrink .logo{font-size:16px}
-.gnb{display:flex;gap:6px;height:100%}
-.gnb>li{position:relative;display:flex;align-items:center}
-.gnb>li>a{padding:8px 16px;font-size:15.5px;font-weight:600;color:var(--text-dark);border-radius:var(--radius-sm)}
-.gnb>li>a.on,.gnb>li:hover>a{color:var(--text-black);background:var(--bg-light)}
-.gnb .sub{position:absolute;top:100%;left:50%;transform:translateX(-50%);min-width:200px;background:#fff;border:1px solid var(--border-light);border-radius:var(--radius-md);box-shadow:var(--shadow-md);padding:8px;display:none}
-.gnb>li:hover .sub{display:block}
-.gnb .sub a{display:block;padding:10px 14px;font-size:14px;border-radius:var(--radius-sm);color:var(--text-gray)}
-.gnb .sub a:hover{background:var(--bg-light);color:var(--text-black)}
-.gnb .sub a small{display:block;font-size:12px;color:var(--text-light)}
-.util{display:flex;gap:4px;align-items:center}
-.util a{font-size:13px;color:var(--text-gray);padding:6px 10px;display:flex;align-items:center;gap:4px}
-.util a:hover{color:var(--text-black)}
-.hamb{display:none;width:44px;height:44px;place-items:center}
-.mnav{display:none;position:fixed;inset:0;top:0;background:#fff;z-index:60;overflow-y:auto;padding:20px 24px 40px}
-.mnav.open{display:block}
-.mnav-head{display:flex;justify-content:space-between;align-items:center;height:48px;margin-bottom:16px}
-.mnav details{border-bottom:1px solid var(--border-light)}
-.mnav summary{list-style:none;padding:18px 0;font-weight:700;font-size:17px;display:flex;justify-content:space-between;cursor:pointer}
-.mnav summary::-webkit-details-marker{display:none}
-.mnav details a{display:block;padding:10px 12px;color:var(--text-gray);font-size:15px}
-.mnav details[open] summary i{transform:rotate(180deg)}
-.mnav .mutil{display:flex;gap:8px;margin-top:24px}
-.mnav .mutil a{flex:1;text-align:center;border:1px solid var(--border-default);border-radius:var(--radius-sm);padding:12px;font-size:14px}
+</script>
+<!--  오픈그래프  -->
+<link href="" rel="canonical"/>
+<meta content="청담포워드피부과" name="keywords"/>
+<meta content="피부 본연의 아름다움을 지킬 수 있도록 전문적인 진료를 약속 드립니다. 피부과 전문의 1:1 맞춤 진료 " name="description"/>
+<meta content="https://forwardclinic.co.kr/theme/forward" property="og:url"/>
+<meta content="website" property="og:type"/>
+<meta content="청담포워드피부과" id="ogtitle" itemprop="name" property="og:title"/>
+<meta content="피부 본연의 아름다움을 지킬 수 있도록 전문적인 진료를 약속 드립니다. 피부과 전문의 1:1 맞춤 진료 " id="ogdesc" property="og:description"/>
+<meta content="assets/theme/forward/img/favicon/ogimg.jpg" id="ogimg" property="og:image"/>
+<meta content="1200" property="og:image:width"/>
+<meta content="600" property="og:image:height"/>
+<meta content="청담포워드피부과" name="twitter:title"/>
+<meta content="피부 본연의 아름다움을 지킬 수 있도록 전문적인 진료를 약속 드립니다. 피부과 전문의 1:1 맞춤 진료 " name="twitter:description"/>
+<meta content="https://forwardclinic.co.kr/theme/forward" name="twitter:domain"/>
+<meta content="https://forwardclinic.co.kr/theme/forward" name="twitter:url"/>
+<meta content="assets/theme/forward/img/favicon/ogimg.jpg" name="twitter:image"/>
+<meta content="1200" name="twitter:image:width"/>
+<meta content="600" name="twitter:image:height"/>
+<meta content="summary" name="twitter:card"/>
+<meta content="청담포워드피부과" name="apple-mobile-web-app-title"/>
+<meta content="telephone=no" name="format-detection"/>
+<meta content="청담포워드피부과" name="apple-mobile-web-app-title"/>
+<meta content="yes" name="apple-mobile-web-app-capable"/><!-- 주소줄 없애기(애플) -->
+<!--<meta name="apple-mobile-web-app-capable" content="yes" />--><!-- 주소줄 없애기(애플) -->
+<!--<meta name="mobile-web-app-capable" content="yes" />--><!-- 주소줄 없애기(안드로이드) -->
+<!--  //오픈그래프  -->
+<!-- favicon -->
+<link href="assets/theme/forward/img/favicon/apple-icon-57x57.png" rel="apple-touch-icon" sizes="57x57"/>
+<link href="assets/theme/forward/img/favicon/apple-icon-60x60.png" rel="apple-touch-icon" sizes="60x60"/>
+<link href="assets/theme/forward/img/favicon/apple-icon-72x72.png" rel="apple-touch-icon" sizes="72x72"/>
+<link href="assets/theme/forward/img/favicon/apple-icon-76x76.png" rel="apple-touch-icon" sizes="76x76"/>
+<link href="assets/theme/forward/img/favicon/apple-icon-114x114.png" rel="apple-touch-icon" sizes="114x114"/>
+<link href="assets/theme/forward/img/favicon/apple-icon-120x120.png" rel="apple-touch-icon" sizes="120x120"/>
+<link href="assets/theme/forward/img/favicon/apple-icon-144x144.png" rel="apple-touch-icon" sizes="144x144"/>
+<link href="assets/theme/forward/img/favicon/apple-icon-152x152.png" rel="apple-touch-icon" sizes="152x152"/>
+<link href="assets/theme/forward/img/favicon/apple-icon-180x180.png" rel="apple-touch-icon" sizes="180x180"/>
+<link href="assets/theme/forward/img/favicon/android-icon-192x192.png" rel="icon" sizes="192x192" type="image/png"/>
+<link href="assets/theme/forward/img/favicon/favicon-32x32.png" rel="icon" sizes="32x32" type="image/png"/>
+<link href="assets/theme/forward/img/favicon/favicon-96x96.png" rel="icon" sizes="96x96" type="image/png"/>
+<link href="assets/theme/forward/img/favicon/favicon-16x16.png" rel="icon" sizes="16x16" type="image/png"/>
+<link href="assets/theme/forward/img/favicon/manifest.json" rel="manifest"/>
+<meta content="#ffffff" name="msapplication-TileColor"/>
+<meta content="https://forwardclinic.co.kr/theme/forward/img/favicon/ms-icon-144x144.png" name="msapplication-TileImage"/>
+<meta content="#ffffff" name="theme-color"/>
+<!-- //favicon -->
+<!-- Google Font -->
+<link href="https://fonts.gstatic.com/" rel="preconnect"/>
+<link href="assets/_ext/fonts.googleapis.com/css2.css" rel="stylesheet"/>
+<!-- Plugin CSS -->
+<link href="assets/_ext/unpkg.com/aos@next/dist/aos.css" rel="stylesheet"/>
+<link href="assets/theme/forward/plugins/swiper/swiper-bundle.min.css" rel="stylesheet"/>
+<link href="assets/_ext/unpkg.com/lenis@1.2.3/dist/lenis.css" rel="stylesheet"/>
+<script src="assets/_ext/cdnjs.cloudflare.com/ajax/libs/gsap/3.9.0/gsap.min.js"></script>
+<link href="assets/_ext/cdn.jsdelivr.net/gh/sun-typeface/SUIT@2/fonts/static/woff2/SUIT.css" rel="stylesheet"/>
+<!-- <link href="assets/theme/forward/plugins/locomotive/locomotive-scroll.css" rel="stylesheet"> -->
+<!-- Custom CSS -->
+<link href="assets/theme/forward/css/hong.css" rel="stylesheet"/>
+<link href="assets/theme/forward/css/common.css" rel="stylesheet"/>
+<link href="assets/theme/forward/css/sub.css" rel="stylesheet"/><link href="assets/theme/forward/skin/board/notice2/common.css" rel="stylesheet"/><link href="assets/theme/forward/skin/board/notice2/style.css" rel="stylesheet"/>
+<link href="assets/theme/forward/css/responsive.css" rel="stylesheet"/>
+<link href="assets/theme/forward/css/header.css" rel="stylesheet"/>
+<script src="assets/js/jquery-1.12.4.min.js"></script>
+<script src="assets/js/jquery-migrate-1.4.1.min.js"></script>
+<script src="assets/js/jquery.menu.js"></script>
+<script src="assets/js/common.js"></script>
+<script src="assets/js/wrest.js"></script>
+<script src="assets/js/placeholders.min.js"></script>
+</head>
+<body>
+<header class="main-header header" id="header">
+<a class="header_tel tel_btn mo_cont_768" href="contact.html">
+<img alt="" class="header_tel off" src="assets/theme/forward/img/icon_header_tel_on.png"/>
+<img alt="" class="header_tel on" src="assets/theme/forward/img/icon_header_tel.png"/>
+</a>
+<div class="header_leftCont">
+<div class="header_lang02">
+<div class="language02 open-on-hover">
+<div class="select-lang-btn02 open-on-hover-btn">
+<img alt="" class="off" src="assets/theme/forward/img/wlrn.png"/>
+<img alt="" class="on" src="assets/theme/forward/img/wlrn_on.png"/>
+</div>
+<ul class="select-lang lang-select-list lang-select-list02 open-on-hover-list">
+<li><a class="onn" href="javascript:;">Login</a></li>
+<li><a href="javascript:;">Join</a></li>
+<li><a href="javascript:;">Cart</a></li>
 
-/* ---------- common section ---------- */
-.sec{padding:110px 0}
-.tone-a{background:var(--bg-white)}
-.tone-b{background:var(--bg-light)}
-.dark{background:var(--bg-dark);color:#fff}
-.dark .h2,.dark h3,.dark h4{color:#fff}
-.dark .desc,.dark p{color:#CFCFCF}
-.eyebrow{font-size:13px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--text-light);margin-bottom:14px}
-.dark .eyebrow{color:#A8A8A8}
-.h2{font-size:clamp(26px,3.2vw,40px);line-height:1.32;font-weight:800;color:var(--text-black);letter-spacing:-.02em}
-.h3{font-size:22px;font-weight:700;color:var(--text-black);line-height:1.4}
-.desc{font-size:17px;color:var(--text-gray);margin-top:16px;max-width:760px}
-.head{margin-bottom:56px}
-.head.center{text-align:center}
-.head.center .desc{margin-left:auto;margin-right:auto}
-.head.split{display:flex;justify-content:space-between;align-items:flex-end;gap:24px}
-.ck{display:inline-block;font-size:12.5px;font-weight:600;color:var(--text-gray);background:#fff;border:1px dashed var(--border-default);border-radius:6px;padding:2px 8px;margin:2px 0;line-height:1.5}
-.dark .ck{background:transparent;color:#CFCFCF;border-color:#777}
-.src{font-size:12.5px;color:var(--text-light);margin-top:8px}
-.dark .src{color:#9a9a9a}
-.note{font-size:13px;color:var(--text-light)}
+</ul>
+</div>
+</div>
+</div>
+<div class="header_centerCont">
+<h1 class="header_logo">
+<a class="header_main_link" href="index.html">
+<img alt="" class="header_logoImg off" src="assets/theme/forward/img/top_logo.png"/>
+<img alt="" class="header_logoImg on" src="assets/theme/forward/img/top_logo_on.png"/>
+</a>
+</h1>
+</div>
+<div class="header_rightCont">
+<div class="header_location location pc_flex_768">
+<img alt="" class="off icon_point" src="assets/theme/forward/img/icon_point.png"/>
+<img alt="" class="on icon_point" src="assets/theme/forward/img/icon_point_on.png"/>
+<p class="location_text">서울 광진구 동일로38길 15</p>
+</div>
+<div class="header_hamburgerBtn toggle">
+<div class="bars" id="bar1"></div>
+<div class="bars" id="bar2"></div>
+<div class="bars" id="bar3"></div>
+</div>
+</div>
+<!-- gnb-menu -->
+<div class="gnb-outer" id="gnb2">
+<div class="gnb-inner">
+<div class="gnb-menu-list-wrap">
+<div class="gnb-menu-list pc_cont_768" data-lenis-prevent="">
+<div class="gnb-menu-depth1 gnb-menu-depth1-1">
+<p class="gnb-menu-txt bold ls_2 fz_25 lh_16">
+<span class="sortsmillgoudy"><em class="pinyon-script-regular">브</em>랜드</span>
+</p>
+<div class="gnb_inner_d suit">
 
-/* placeholders */
-.ph{background:var(--placeholder-bg);border-radius:var(--radius-md);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;color:#8f8f8f;font-size:13px;text-align:center;padding:16px;aspect-ratio:4/3;width:100%}
-.ph i{width:32px;height:32px;color:var(--placeholder-icon)}
-.ph.sq{aspect-ratio:1/1}.ph.wide{aspect-ratio:16/9}.ph.tall{aspect-ratio:3/4}.ph.portrait{aspect-ratio:4/5}
-.dark .ph{background:#444;color:#aaa}.dark .ph i{color:#777}
+<ul class="gnb_li">
 
-/* grid & cards */
-.grid{display:grid;gap:24px}
-.c2{grid-template-columns:repeat(2,minmax(0,1fr))}.c3{grid-template-columns:repeat(3,minmax(0,1fr))}
-.c4{grid-template-columns:repeat(4,minmax(0,1fr))}.c5{grid-template-columns:repeat(5,minmax(0,1fr))}
-.c6{grid-template-columns:repeat(6,minmax(0,1fr))}
-.card{background:#fff;border:1px solid var(--border-light);border-radius:var(--radius-md);padding:28px}
-.tone-a .card.soft{background:var(--bg-light);border-color:transparent}
-.card h3,.card h4{font-size:19px;font-weight:700;color:var(--text-black);margin-bottom:8px;line-height:1.45}
-.card p{font-size:15px;color:var(--text-gray)}
-.card .num{font-size:13px;font-weight:800;letter-spacing:.1em;color:var(--text-light);margin-bottom:14px;display:block}
-.card .ph{margin-bottom:20px}
-.dark .card{background:#383838;border-color:#4a4a4a}
-.dark .card h3,.dark .card h4{color:#fff}
-.icon-box{width:48px;height:48px;border-radius:var(--radius-sm);background:var(--bg-light);display:grid;place-items:center;margin-bottom:18px;color:var(--text-black)}
-.tone-b .icon-box{background:#fff}
-.dark .icon-box{background:#444;color:#fff}
-.price{font-size:20px;font-weight:800;color:var(--text-black);margin-top:14px}
-.price del{font-size:14px;font-weight:500;color:var(--text-light);margin-right:6px}
-.chip{display:inline-flex;align-items:center;gap:4px;font-size:12.5px;font-weight:600;padding:4px 10px;border-radius:999px;background:var(--bg-light);color:var(--text-gray);margin:0 6px 6px 0}
-.tone-b .chip{background:#fff}
-.chip.on{background:var(--text-black);color:#fff}
 
-/* buttons */
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;height:52px;padding:0 26px;border-radius:var(--radius-sm);font-weight:700;font-size:15.5px;transition:background .15s}
-.btn-primary{background:var(--text-black);color:#fff}
-.btn-primary:hover{background:#000}
-.btn-secondary{background:#fff;color:var(--text-black);border:1.5px solid var(--text-black)}
-.dark .btn-primary{background:#fff;color:var(--text-black)}
-.dark .btn-secondary{background:transparent;color:#fff;border-color:#fff}
-.btn-row{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
-.cta-item{display:flex;flex-direction:column;gap:8px}
-.micro{font-size:13px;color:var(--text-light)}
-.dark .micro{color:#a8a8a8}
-.more{display:inline-flex;align-items:center;gap:6px;font-weight:700;font-size:15px;color:var(--text-black);border-bottom:1.5px solid var(--text-black);padding-bottom:2px;margin-top:18px}
-.dark .more{color:#fff;border-color:#fff}
 
-/* hero slider */
-.hero{position:relative;height:min(86vh,760px);min-height:560px;background:var(--bg-dark);color:#fff;overflow:hidden}
-.hero .slide{position:absolute;inset:0;display:flex;align-items:center;padding-bottom:68px;opacity:0;visibility:hidden;transition:opacity .6s}
-.hero .slide.active{opacity:1;visibility:visible}
-.hero .slide .bgph{position:absolute;inset:0;display:flex;align-items:flex-start;justify-content:flex-end;gap:8px;padding:20px 24px;color:#6b6b6b;font-size:13px}
-.hero .slide .bgph svg{width:16px;height:16px;color:#555}
-.hero .slide-content{position:relative;padding:0 24px;max-width:1200px;width:100%;margin:0 auto}
-.hero .slide-eyebrow{font-size:14px;letter-spacing:.2em;text-transform:uppercase;color:#bdbdbd;margin-bottom:16px;font-weight:600}
-.hero .slide-title{font-size:clamp(34px,5vw,60px);font-weight:800;line-height:1.22;letter-spacing:-.02em}
-.hero .slide-sub{font-size:clamp(16px,1.6vw,20px);color:#d6d6d6;margin-top:18px}
-.hero .btn{margin-top:32px;background:#fff;color:var(--text-black)}
-.hero-tabs{position:absolute;left:0;right:0;bottom:0;border-top:1px solid #4a4a4a}
-.hero-tabs .wrap{display:grid;grid-template-columns:repeat(3,1fr)}
-.hero-tabs button{color:#9a9a9a;text-align:left;padding:22px 0 24px;font-size:15px;font-weight:600;position:relative;display:flex;gap:12px}
-.hero-tabs button b{color:#6f6f6f;font-weight:700}
-.hero-tabs button.active{color:#fff}
-.hero-tabs button.active::before{content:"";position:absolute;left:0;right:12px;top:-1px;height:2px;background:#fff}
-.slider-prev,.slider-next{position:absolute;top:44%;width:52px;height:52px;border-radius:50%;border:1px solid #666;color:#fff;display:grid;place-items:center;z-index:3}
-.slider-prev{left:24px}.slider-next{right:24px}
 
-/* sub hero */
-.subhero{background:var(--bg-dark);color:#fff;padding:110px 0 90px}
-.subhero .grid{align-items:center}
-.subhero h1{font-size:clamp(32px,4.4vw,54px);line-height:1.25;font-weight:800;letter-spacing:-.02em;color:#fff}
-.subhero .lead{font-size:18px;color:#d0d0d0;margin-top:22px;max-width:620px}
-.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin-top:56px;border-top:1px solid #4d4d4d}
-.stats div{padding:24px 0 0}
-.stats b{display:block;font-size:30px;font-weight:800;color:#fff;letter-spacing:-.02em}
-.stats span{font-size:14px;color:#a8a8a8}
-.pagehead{padding:90px 0 60px;background:var(--bg-light);text-align:center}
-.pagehead h1{font-size:clamp(30px,3.6vw,44px);font-weight:800;color:var(--text-black);letter-spacing:-.02em}
-.pagehead p{color:var(--text-gray);margin-top:12px;font-size:17px}
-.crumb{font-size:13px;color:var(--text-light);margin-bottom:16px}
 
-/* problem quotes */
-.qcard{background:#fff;border:1px solid var(--border-light);border-radius:var(--radius-md);padding:28px;display:flex;gap:16px}
-.qcard .icon-box{flex:0 0 48px;margin:0}
-.qcard b{display:block;font-size:18px;color:var(--text-black);margin-bottom:6px}
-.qcard p{font-size:15px;color:var(--text-gray)}
 
-/* split */
-.split{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}
-.split.r .media{order:2}
-blockquote.q{font-size:22px;font-weight:700;line-height:1.55;color:var(--text-black);border-left:3px solid var(--text-black);padding-left:22px;margin:28px 0}
-blockquote.q cite{display:block;font-size:14px;font-weight:500;color:var(--text-light);font-style:normal;margin-top:10px}
-.story p{font-size:16.5px;color:var(--text-gray);margin-top:14px}
-.story p strong{color:var(--text-black)}
 
-/* answer box */
-.answer{background:var(--bg-dark);color:#fff;border-radius:var(--radius-md);padding:36px 40px;margin-top:40px;display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap}
-.answer p{color:#d0d0d0;font-size:15px}
-.answer .axis{display:flex;gap:10px;flex-wrap:wrap}
-.answer .axis span{border:1px solid #666;border-radius:999px;padding:8px 16px;font-size:14px;font-weight:600}
+<li class="hd_title"><a href="about.html"><h3>브랜드</h3></a></li><li>
+<a href="about.html">
+<p class="fz_16 ls_p2 lh_16 medium">브랜드 소개</p>
+</a>
+</li></ul></div>
+</div>
+<div class="gnb-menu-depth1 gnb-menu-depth1-2">
+<p class="gnb-menu-txt bold ls_2 fz_25 lh_16">
+<span class="sortsmillgoudy"><em class="pinyon-script-regular">클</em>래스 · Store</span>
+</p>
+<div class="gnb_inner_d suit">
 
-/* steps */
-.steps{display:grid;gap:20px;counter-reset:s}
-.steps.s4{grid-template-columns:repeat(4,1fr)}.steps.s5{grid-template-columns:repeat(5,1fr)}.steps.s6{grid-template-columns:repeat(6,1fr)}
-.step{position:relative;background:#fff;border:1px solid var(--border-light);border-radius:var(--radius-md);padding:24px 20px}
-.tone-a .step{background:var(--bg-light);border-color:transparent}
-.step .sn{font-size:12px;font-weight:800;letter-spacing:.12em;color:var(--text-light)}
-.step h4{font-size:17px;font-weight:700;color:var(--text-black);margin:8px 0 6px;line-height:1.4}
-.step p{font-size:14px;color:var(--text-gray)}
-.step:not(:last-child)::after{content:"";position:absolute;right:-14px;top:50%;width:8px;height:8px;border-top:2px solid var(--text-muted);border-right:2px solid var(--text-muted);transform:translateY(-50%) rotate(45deg)}
-.tip{margin-top:24px;background:#fff;border:1px dashed var(--border-default);border-radius:var(--radius-md);padding:18px 22px;font-size:14.5px;color:var(--text-gray)}
-.tone-b .tip{background:#fff}
-.tip b{color:var(--text-black)}
 
-/* accordion */
-.acc{border-top:1px solid var(--text-black)}
-.acc-item{border-bottom:1px solid var(--border-light)}
-.acc-q{width:100%;text-align:left;padding:22px 4px;display:flex;justify-content:space-between;align-items:center;gap:16px;font-size:17px;font-weight:700;color:var(--text-black)}
-.acc-q .tag{font-size:13px;font-weight:800;color:var(--text-light);margin-right:14px;letter-spacing:.06em}
-.acc-q i{transition:transform .2s;flex:0 0 auto}
-.acc-item.open .acc-q i{transform:rotate(180deg)}
-.acc-a{display:none;padding:0 4px 24px;font-size:15.5px;color:var(--text-gray)}
-.acc-item.open .acc-a{display:block}
-.acc-a ul{margin-top:10px}
-.acc-a li{padding:6px 0 6px 18px;position:relative;font-size:15px}
-.acc-a li::before{content:"";position:absolute;left:4px;top:15px;width:5px;height:5px;border-radius:50%;background:var(--text-muted)}
 
-/* tabs */
-.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:36px}
-.tabs button{height:44px;padding:0 20px;border-radius:999px;border:1px solid var(--border-default);font-size:14.5px;font-weight:600;color:var(--text-gray);background:#fff}
-.tabs button.on{background:var(--text-black);color:#fff;border-color:var(--text-black)}
-.panel{display:none}.panel.on{display:block}
 
-/* carousel */
-.car-wrap{position:relative}
-.car{display:flex;gap:24px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:12px;scrollbar-width:thin}
-.car>*{flex:0 0 340px;scroll-snap-align:start}
-.car-nav{display:flex;gap:8px}
-.car-nav button{width:44px;height:44px;border-radius:50%;border:1px solid var(--border-default);display:grid;place-items:center;background:#fff}
-.review{background:#fff;border:1px solid var(--border-light);border-radius:var(--radius-md);padding:24px;display:flex;flex-direction:column;gap:14px}
-.tone-a .review{background:var(--bg-light);border-color:transparent}
-.review .stars{display:flex;gap:2px;color:var(--text-black)}
-.review .stars i{width:16px;height:16px}
-.review h4{font-size:17px;color:var(--text-black);line-height:1.45}
-.review p{font-size:14.5px;color:var(--text-gray)}
-.review .who{font-size:13px;color:var(--text-light)}
-.reply{border-top:1px dashed var(--border-default);padding-top:12px;font-size:13.5px;color:var(--text-gray)}
-.reply b{color:var(--text-black)}
+<ul class="">
 
-/* table */
-.tbl{overflow-x:auto;border:1px solid var(--border-light);border-radius:var(--radius-md);background:#fff}
-table{width:100%;border-collapse:collapse;min-width:640px;font-size:15px}
-th,td{padding:16px 20px;border-bottom:1px solid var(--border-light);text-align:left;vertical-align:top}
-th{background:var(--bg-light);font-size:14px;color:var(--text-gray);font-weight:700}
-tr:last-child td{border-bottom:0}
-td.hl{font-weight:700;color:var(--text-black)}
 
-/* price box */
-.pricebox{display:grid;grid-template-columns:1.1fr .9fr;gap:0;background:#fff;border:1.5px solid var(--text-black);border-radius:var(--radius-md);overflow:hidden}
-.pricebox .l{padding:40px}
-.pricebox .r{padding:40px;background:var(--bg-light);display:flex;flex-direction:column;gap:14px;justify-content:center}
-.pricebox .big{font-size:44px;font-weight:800;color:var(--text-black);letter-spacing:-.02em;line-height:1.1}
-.pricebox .big small{font-size:18px;font-weight:600}
-.pricebox del{color:var(--text-light);font-size:17px}
-.incl li{display:flex;gap:10px;align-items:flex-start;padding:7px 0;font-size:15px;color:var(--text-dark)}
-.incl li i{width:18px;height:18px;margin-top:3px;flex:0 0 18px}
-.opt{display:flex;justify-content:space-between;align-items:center;border:1px solid var(--border-default);background:#fff;border-radius:var(--radius-sm);padding:14px 16px;font-size:15px}
-.opt input{margin-right:10px;accent-color:#111}
 
-/* store products */
-.prod .ph{margin-bottom:14px}
-.prod h4{font-size:15.5px;font-weight:600;color:var(--text-dark);line-height:1.45}
-.prod .p{font-weight:800;color:var(--text-black);margin-top:6px}
-.prod .badge{display:inline-block;font-size:11.5px;font-weight:700;border:1px solid var(--text-black);border-radius:4px;padding:1px 6px;margin-bottom:6px}
 
-/* board */
-.board{border-top:1.5px solid var(--text-black)}
-.board a{display:grid;grid-template-columns:80px 1fr 120px;gap:16px;padding:20px 8px;border-bottom:1px solid var(--border-light);font-size:15.5px;align-items:center}
-.board a:hover{background:var(--bg-light)}
-.board .n{color:var(--text-light);font-size:14px;text-align:center}
-.board .d{color:var(--text-light);font-size:14px;text-align:right}
-.board .pin{font-size:12px;font-weight:700;border:1px solid var(--text-black);border-radius:4px;padding:2px 8px;justify-self:center}
-.pager{display:flex;justify-content:center;gap:6px;margin-top:40px}
-.pager a{width:38px;height:38px;display:grid;place-items:center;border-radius:var(--radius-sm);font-size:14px;color:var(--text-gray)}
-.pager a.on{background:var(--text-black);color:#fff}
 
-/* form */
-.form{display:grid;gap:20px}
-.field label{display:block;font-size:14.5px;font-weight:700;color:var(--text-black);margin-bottom:8px}
-.field label em{font-style:normal;color:var(--text-light);font-weight:500;font-size:13px;margin-left:4px}
-.field input,.field select,.field textarea{width:100%;height:52px;border:1px solid var(--border-default);border-radius:var(--radius-sm);padding:0 16px;font:inherit;font-size:15px;background:#fff;color:var(--text-dark)}
-.field textarea{height:140px;padding:14px 16px;resize:vertical}
-.radios{display:flex;flex-wrap:wrap;gap:8px}
-.radios label{display:flex;align-items:center;gap:6px;border:1px solid var(--border-default);border-radius:999px;padding:9px 16px;font-size:14px;font-weight:600;color:var(--text-gray);margin:0}
-.agree{display:flex;gap:8px;align-items:flex-start;font-size:14px;color:var(--text-gray)}
 
-/* contact us band */
-.contact-us{background:var(--bg-dark);color:#fff;padding:96px 0;text-align:center}
-.contact-us h2{font-size:clamp(26px,3vw,38px);font-weight:800;color:#fff;letter-spacing:-.02em;line-height:1.35}
-.contact-us p{color:#cfcfcf;margin-top:14px;font-size:17px}
-.contact-us .btn-row{justify-content:center}
 
-/* footer */
-footer.ft{background:var(--bg-black);color:#a8a8a8;padding:72px 0 40px;font-size:14px}
-.ft-top{display:grid;grid-template-columns:1.4fr repeat(5,1fr);gap:32px;padding-bottom:48px;border-bottom:1px solid #333}
-.ft .logo{color:#fff}.ft .logo .mark{border-color:#fff}
-.ft-top p{margin-top:16px;line-height:1.7}
-.ft h5{color:#fff;font-size:14px;margin-bottom:14px}
-.ft-top li a{display:block;padding:4px 0;color:#a8a8a8}
-.ft-top li a:hover{color:#fff}
-.ft-legal{display:flex;flex-wrap:wrap;gap:6px 20px;padding:28px 0 18px;font-size:13.5px}
-.ft-legal a{color:#ddd;font-weight:600}
-.ft-info{display:flex;flex-wrap:wrap;gap:4px 18px;font-size:13px;line-height:1.9}
-.ft-info span b{color:#ddd;font-weight:600;margin-right:6px}
-.ft .ck{background:transparent;border-color:#555;color:#bbb}
-.ft-bottom{display:flex;justify-content:space-between;align-items:center;margin-top:28px;font-size:13px}
-.sns{display:flex;gap:8px}
-.sns a{width:40px;height:40px;border:1px solid #444;border-radius:50%;display:grid;place-items:center;color:#ddd}
-.sns a i{width:18px;height:18px}
+<li class="hd_title">
+<a href="class-basic.html"><h3>클래스</h3></a>
+</li><li>
+<a href="class-basic.html">
+<p class="fz_16 ls_p2 lh_16 medium">창작 기본과정</p>
+</a>
+</li><li>
+<a href="class-rivet.html">
+<p class="fz_16 ls_p2 lh_16 medium">리벳 티아라 창작과정</p>
+</a>
+</li><li>
+<a href="class-oneday.html">
+<p class="fz_16 ls_p2 lh_16 medium">원데이 · 무료 클래스</p>
+</a>
+</li></ul><ul class="">
 
-/* floating */
-.quick{position:fixed;right:24px;bottom:96px;z-index:40;display:flex;flex-direction:column;gap:8px}
-.quick a{width:56px;height:56px;border-radius:50%;background:#fff;border:1px solid var(--border-default);box-shadow:var(--shadow-md);display:flex;flex-direction:column;align-items:center;justify-content:center;font-size:10.5px;font-weight:700;color:var(--text-black);gap:1px}
-.quick a i{width:18px;height:18px}
-.totop{position:fixed;right:24px;bottom:28px;z-index:40;width:56px;height:56px;border-radius:50%;background:var(--text-black);color:#fff;font-size:12px;font-weight:800;display:none;place-items:center;box-shadow:var(--shadow-md)}
-.totop.show{display:grid}
-body.has-bar .quick{bottom:170px}
-body.has-bar .totop{bottom:100px}
 
-/* sticky buy bar */
-.buybar{position:fixed;left:0;right:0;bottom:0;z-index:45;background:#fff;border-top:1px solid var(--border-default);box-shadow:0 -4px 12px rgba(0,0,0,.06)}
-.buybar .wrap{height:76px;display:flex;align-items:center;justify-content:space-between;gap:16px}
-.buybar .t{font-weight:700;color:var(--text-black)}
-.buybar .t small{display:block;font-size:13px;color:var(--text-light);font-weight:500}
-.buybar .r{display:flex;align-items:center;gap:20px}
-.buybar .pp{font-size:22px;font-weight:800;color:var(--text-black)}
-.buybar .pp del{font-size:14px;color:var(--text-light);font-weight:500;margin-right:6px}
-body.has-bar{padding-bottom:76px}
 
-/* misc */
-.list-check li{display:flex;gap:10px;padding:8px 0;font-size:16px;color:var(--text-dark)}
-.list-check li i{flex:0 0 20px;margin-top:3px}
-.dark .list-check li{color:#e6e6e6}
-.vsbox{display:grid;grid-template-columns:1fr 1fr;gap:24px}
-.divider-t{border-top:1px solid var(--border-light);margin-top:28px;padding-top:28px}
-.center{text-align:center}
-.mt8{margin-top:8px}.mt16{margin-top:16px}.mt24{margin-top:24px}.mt40{margin-top:40px}.mt56{margin-top:56px}
-.media-row{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
-.badge-row{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
-.badge-row .b{display:flex;align-items:center;gap:10px;border:1px solid var(--border-default);border-radius:var(--radius-sm);padding:12px 16px;font-size:14px;font-weight:600;color:var(--text-dark);background:#fff}
-.dark .badge-row .b{background:transparent;border-color:#555;color:#ddd}
 
-/* ---------- landing (class-basic) : 기존 컴포넌트 위 최소 보조 ---------- */
-.ck-grid{display:grid;grid-template-columns:1fr 1fr;grid-auto-rows:1fr;gap:8px 12px;max-width:960px;margin:0 auto}
-.ck-item{display:flex;align-items:center;height:100%;gap:12px;width:100%;text-align:left;padding:13px 14px;border-radius:14px;border:1px solid var(--border-light);background:var(--bg-white);color:var(--text-dark);font:inherit;font-size:15px;line-height:1.6;word-break:keep-all;cursor:pointer;transition:background .2s,border-color .2s,transform .15s}
-.ck-item:hover{border-color:var(--text-black)}
-.ck-item:active{transform:scale(.99)}
-.ck-box{flex-shrink:0;width:22px;height:22px;border-radius:50%;border:1.5px solid #c8c8c8;display:flex;align-items:center;justify-content:center;background:var(--bg-white);transition:background .2s,border-color .2s}
-.ck-box svg{width:14px;height:14px;fill:none;stroke:#fff;stroke-width:3;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:22;stroke-dashoffset:22;transition:stroke-dashoffset .25s}
-.ck-item.on{background:#EBEBEB;border-color:var(--text-black);color:var(--text-black);font-weight:600}
-.ck-item.on .ck-box{background:var(--text-black);border-color:var(--text-black)}
-.ck-item.on .ck-box svg{stroke-dashoffset:0}
-@media(max-width:768px){.ck-grid{grid-template-columns:1fr}}
-.qcard.pick{cursor:pointer;text-align:left;width:100%;font:inherit;color:inherit}
-.qcard.pick.on{border-color:var(--text-black);box-shadow:0 0 0 1px var(--text-black)}
-.qcard.pick.on .icon-box{background:var(--text-black);color:#fff}
-.pricebox .field{margin:0}
-.pricebox .field select{height:48px}
 
-/* ---------- store banner (home) ---------- */
-.storebanner{position:relative;background:#1f1f1f;padding:96px 0;overflow:hidden}
-.storebanner .bgph{position:absolute;inset:0;display:flex;align-items:flex-end;justify-content:flex-end;gap:6px;padding:16px 24px;font-size:12.5px;color:rgba(255,255,255,.35)}
-.storebanner .bgph svg{width:16px;height:16px}
-.storebanner::before{content:"";position:absolute;inset:0;background:rgba(0,0,0,.5);pointer-events:none}
-.storebanner .inner{position:relative;z-index:1;display:flex;align-items:center;justify-content:space-between;gap:32px}
-.storebanner .label{font-size:15px;font-weight:600;letter-spacing:.04em;color:rgba(255,255,255,.75);margin-bottom:12px}
-.storebanner h3{font-size:30px;font-weight:800;color:#fff;letter-spacing:-.02em;margin-bottom:10px;word-break:keep-all}
-.storebanner p{font-size:15.5px;color:rgba(255,255,255,.85);line-height:1.6;word-break:keep-all}
-.storebanner .inner>a{flex-shrink:0;display:flex;align-items:center;justify-content:center;width:280px;height:56px;background:#fff;border:1px solid #fff;color:var(--text-black);font-size:15px;font-weight:700;transition:background .3s,color .3s}
-.storebanner .inner>a:hover{background:transparent;color:#fff}
-@media (max-width:1024px){
-  .gnb,.util .txt{display:none}
-  .hamb{display:grid}
-  .c4,.c5,.c6{grid-template-columns:repeat(2,minmax(0,1fr))}
-  .ft-top{grid-template-columns:1fr 1fr}
-  .steps.s5,.steps.s6{grid-template-columns:repeat(3,1fr)}
-  .steps .step::after{display:none}
-}
-@media (max-width:768px){
-  .storebanner{padding:64px 0}.storebanner .inner{flex-direction:column;align-items:flex-start;gap:24px}.storebanner h3{font-size:22px}.storebanner .label{font-size:13px}.storebanner p{font-size:14.5px}.storebanner .inner>a{width:100%;height:52px}
-  .sec{padding:72px 0}
-  .wrap{padding:0 20px}
-  .nav-in{gap:8px}.util a{padding:6px}.logo{font-size:16px;letter-spacing:.1em}
-  .c2,.c3,.c4{grid-template-columns:1fr}
-  .c5,.c6{grid-template-columns:repeat(2,minmax(0,1fr))}
-  .split,.vsbox,.pricebox{grid-template-columns:1fr;gap:32px}
-  .split.r .media{order:0}
-  .pricebox{gap:0}
-  .steps.s4,.steps.s5,.steps.s6{grid-template-columns:1fr}
-  .stats{grid-template-columns:repeat(2,1fr)}
-  .head{margin-bottom:36px}
-  .head.split{flex-direction:column;align-items:flex-start}
-  .hero{height:auto;min-height:640px}
-  .hero .slide{padding-bottom:52px}
-  .hero-tabs button{font-size:12.5px;padding:16px 0}
-  .hero-tabs button span{display:none}
-  .slider-prev,.slider-next{display:none}
-  .car>*{flex-basis:82%}
-  .board a{grid-template-columns:48px 1fr;}
-  .board .d{display:none}
-  .ft-top{grid-template-columns:1fr}
-  .ft-bottom{flex-direction:column;gap:16px;align-items:flex-start}
-  .media-row{grid-template-columns:1fr}
-  .buybar .t small,.buybar .pp del{display:none}
-  .buybar .btn{padding:0 18px}
-  .answer{padding:28px 24px}
-  .pricebox .l,.pricebox .r{padding:28px 24px}
-  .quick{right:16px}.totop{right:16px}
-}
-</style>
 
-<link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
-<link href="https://cdn.jsdelivr.net/gh/sun-typeface/SUIT@2/fonts/static/woff2/SUIT.css" rel="stylesheet"/>
-<link href="https://fonts.googleapis.com/css2?family=Sorts+Mill+Goudy:ital@0;1&amp;family=Noto+Serif+KR:wght@300;400;500;600&amp;display=swap" rel="stylesheet"/>
-<style>
-/* ================= forward design layer ================= */
-body.fw{
-  --fw-taupe:#b2a89b; --fw-taupe-d:#9c9285; --fw-brown:#685646; --fw-ink:#3f3f3f; --fw-ink2:#2a251d;
-  --fw-sub:#827a6f; --fw-line:#d5d0c9; --fw-beige:#f4f3f1; --fw-beige2:#f2efec; --fw-pill:#ece7e0;
-  --fw-marble:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='900' height='900'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='0.0028 0.0075' numOctaves='5' seed='7'/><feColorMatrix values='0 0 0 0 0.52  0 0 0 0 0.5  0 0 0 0 0.47  0 0 0 -1.6 0.95'/></filter><rect width='100%' height='100%' filter='url(%23n)' opacity='.16'/></svg>");
-  font-family:'SUIT',Pretendard,-apple-system,'Apple SD Gothic Neo','Malgun Gothic',sans-serif;
-  color:var(--fw-ink);background:#fff;letter-spacing:-.01em;
-}
-body.fw .serif{font-family:'Sorts Mill Goudy','Noto Serif KR',serif}
-body.fw .ck{background:rgba(255,255,255,.7);border-color:#c9c1b6;color:var(--fw-sub);font-weight:500}
 
-/* ---------- header (forward: 투명 헤더 · 가운데 로고 · 햄버거) ---------- */
-body.fw .nav{position:fixed;left:0;right:0;top:0;background:transparent;border-bottom:1px solid transparent;transition:background .3s,border-color .3s}
-body.fw .nav-in{max-width:none;padding:0 32px;display:grid;grid-template-columns:1fr auto 1fr;height:90px}
-body.fw .nav .logo{grid-column:2;color:#fff;font-family:'Sorts Mill Goudy',serif;font-weight:400;letter-spacing:.18em;font-size:21px}
-body.fw .nav .logo .mark{border-color:rgba(255,255,255,.8);width:30px;height:30px}
-body.fw .gnb{display:none}
-body.fw .util{grid-column:3;justify-self:end}
-body.fw .util a{color:rgba(255,255,255,.85);font-size:12.5px;letter-spacing:.04em}
-body.fw .hamb{display:grid;color:#fff}
-body.fw .hamb i{width:26px;height:26px;stroke-width:1.4}
-body.fw .nav.shrink{background:rgba(255,255,255,.94);backdrop-filter:blur(8px);border-color:var(--fw-line)}
-body.fw .nav.shrink .nav-in{height:68px}
-body.fw .nav.shrink .logo,body.fw .nav.shrink .hamb{color:var(--fw-ink)}
-body.fw .nav.shrink .logo .mark{border-color:var(--fw-ink)}
-body.fw .nav.shrink .util a{color:var(--fw-sub)}
-/* 전체 메뉴 (forward hd_gnb) */
-body.fw .mnav{background:linear-gradient(160deg,#8a8073,#5d5449 60%,#3a332b);color:#fff;padding:28px 8vw 60px}
-body.fw .mnav .mnav-head .logo{color:#fff;font-family:'Sorts Mill Goudy',serif;font-weight:400;letter-spacing:.18em}
-body.fw .mnav .mnav-head .logo .mark{border-color:#fff}
-body.fw .mnav .mnav-head button{color:#fff}
-body.fw .mnav>a{border-color:rgba(255,255,255,.2)!important;font-family:'Noto Serif KR',serif;font-weight:500!important;font-size:20px!important}
-body.fw .mnav details{border-color:rgba(255,255,255,.2)}
-body.fw .mnav summary{font-family:'Noto Serif KR',serif;font-weight:500;font-size:20px;padding:22px 0}
-body.fw .mnav details a{color:rgba(255,255,255,.72);font-size:15px}
-body.fw .mnav details a:hover{color:#fff}
-body.fw .mnav .mutil a{border-color:rgba(255,255,255,.4);border-radius:999px;color:#fff}
+<li class="hd_title">
+<a href="store-kit.html"><h3>Store</h3></a>
+</li><li>
+<a href="store-kit.html">
+<p class="fz_16 ls_p2 lh_16 medium">강의 재료 키트</p>
+</a>
+</li><li>
+<a href="store-basic.html">
+<p class="fz_16 ls_p2 lh_16 medium">기본 재료</p>
+</a>
+</li><li>
+<a href="store-materials.html">
+<p class="fz_16 ls_p2 lh_16 medium">전문가 재료</p>
+</a>
+</li></ul></div>
+</div>
+<div class="gnb-menu-depth1 gnb-menu-depth1-3">
+<p class="gnb-menu-txt bold ls_2 fz_25 lh_16">
+<span class="sortsmillgoudy"><em class="pinyon-script-regular">메</em>종아르벨 · 고객센터</span>
+</p>
+<div class="gnb_inner_d suit">
 
-/* ---------- 공통 타이포 · 버튼 ---------- */
-body.fw .sec{padding:130px 0;position:relative}
-body.fw .tone-a{background:#fff}
-body.fw .tone-b{background:var(--fw-marble),linear-gradient(180deg,#f8f7f5,#f1efec)}
-body.fw .eyebrow{font-family:'Noto Serif KR','Sorts Mill Goudy',serif;font-weight:400;font-size:15px;letter-spacing:.02em;text-transform:none;color:var(--fw-sub);margin-bottom:14px}
-body.fw .h2{font-weight:600;font-size:clamp(23px,2.3vw,30px);line-height:1.45;color:var(--fw-ink);letter-spacing:-.025em}
-body.fw .h3{font-weight:600;color:var(--fw-ink)}
-body.fw .desc{font-size:15.5px;color:#666;line-height:1.85}
-body.fw .head{margin-bottom:60px}
-body.fw .head.center{text-align:center}
-body.fw .note{color:#9a9389}
-body.fw .src{color:#a49c95}
-body.fw .btn{height:46px;padding:0 30px;border-radius:999px;font-weight:600;font-size:14.5px;letter-spacing:-.01em}
-body.fw .btn-primary{background:var(--fw-taupe);color:#fff;border:0}
-body.fw .btn-primary:hover{background:var(--fw-taupe-d)}
-body.fw .btn-secondary{background:transparent;color:var(--fw-ink);border:1px solid var(--fw-taupe)}
-body.fw .btn-secondary:hover{background:var(--fw-beige)}
-body.fw .more{border:1px solid var(--fw-line);border-radius:999px;padding:9px 18px;font-weight:500;font-size:13.5px;color:var(--fw-ink);gap:8px;background:#fff}
-body.fw .more i{width:15px;height:15px}
-body.fw .chip{background:var(--fw-pill);color:var(--fw-brown);font-weight:500;border-radius:999px}
-body.fw .chip.on{background:var(--fw-taupe);color:#fff}
-body.fw .price{font-weight:600;color:var(--fw-ink)}
-body.fw .icon-box{background:transparent!important;color:var(--fw-brown);width:auto;height:auto;margin-bottom:14px}
-body.fw .icon-box i{width:34px;height:34px;stroke-width:1.3}
-body.fw .list-check li i{color:var(--fw-taupe)}
-body.fw .tip{background:rgba(255,255,255,.75);border:1px solid var(--fw-line);border-radius:14px}
-/* 이미지 자리 (forward 사진 톤: 웜그레이) */
-body.fw .ph{background:linear-gradient(135deg,#d9d3ca,#c7bfb3 55%,#b9b0a3);color:rgba(255,255,255,.92);border-radius:14px;font-size:12.5px}
-body.fw .ph i{color:rgba(255,255,255,.75)}
-body.fw .ph svg{color:rgba(255,255,255,.75)}
-/* 탭 (forward pill 탭바) */
-body.fw .tabs{display:flex;justify-content:center;gap:4px;border:1px solid var(--fw-line);border-radius:999px;padding:6px;width:fit-content;max-width:100%;margin:0 auto 48px;background:#fff}
-body.fw .tabs button{border:0;background:transparent;height:40px;padding:0 22px;font-weight:500;color:#777;border-radius:999px}
-body.fw .tabs button.on{background:var(--fw-taupe);color:#fff}
-/* 표 (forward 게시판) */
-body.fw .tbl{border:0;border-radius:0;background:transparent;border-top:2px solid var(--fw-sub)}
-body.fw table th{background:var(--fw-beige);color:var(--fw-ink);font-weight:500;text-align:center}
-body.fw table td{border-color:#e4e0da;color:#555}
-body.fw td.hl{color:var(--fw-brown);font-weight:600}
-/* 아코디언 */
-body.fw .acc{border-top:2px solid var(--fw-sub)}
-body.fw .acc-item{border-color:#e4e0da}
-body.fw .acc-q{font-weight:500;font-size:16.5px;color:var(--fw-ink);padding:24px 8px}
-body.fw .acc-q .tag{font-family:'Sorts Mill Goudy',serif;font-size:17px;font-weight:400;color:var(--fw-taupe);letter-spacing:0}
-body.fw .acc-item.open{background:var(--fw-beige)}
-body.fw .acc-a{padding:0 8px 26px;color:#666}
 
-/* ================= 섹션 템플릿 ================= */
+<ul class="">
 
-/* main : home/02_startContent — 풀스크린 이미지 · 대형 세리프 · pill 버튼 */
-body.fw .fw-main{height:100vh;min-height:640px;max-height:none;background:#231d18}
-body.fw .fw-main .slide{align-items:flex-end;padding-bottom:120px}
-body.fw .fw-main .slide .bgph{background:radial-gradient(90% 70% at 62% 58%,rgba(214,204,190,.55),transparent 55%),radial-gradient(120% 90% at 30% 20%,#6b5a4a,#2e261f 60%,#17120e);color:rgba(255,255,255,.45);align-items:flex-end;padding:0 32px 28px}
-body.fw .fw-main .slide-content{text-align:center;max-width:none}
-body.fw .fw-main .slide-eyebrow{font-family:'Noto Serif KR',serif;letter-spacing:.06em;text-transform:none;color:rgba(255,255,255,.7);font-weight:400;font-size:15px}
-body.fw .fw-main .slide-title{font-family:'Noto Serif KR',serif;font-weight:300;font-size:clamp(38px,6vw,84px);line-height:1.18;letter-spacing:-.03em;color:#fff}
-body.fw .fw-main .slide-sub{color:rgba(255,255,255,.82);font-size:16px;margin-top:26px}
-body.fw .fw-main .btn{background:var(--fw-taupe);color:#fff;border-radius:999px;height:46px;margin-top:30px}
-body.fw .fw-main .slider-prev,body.fw .fw-main .slider-next{border-color:rgba(255,255,255,.35);width:48px;height:48px}
 
-/* subvisual : acne/02_sub_bg_wrap — 배경 이미지 · 가운데 타이틀 · 하단 설명 */
-body.fw .fw-subvisual{position:relative;min-height:700px;padding:190px 0 90px;background:linear-gradient(118deg,#5b3d2b 0%,#9c6b49 34%,#d3ab86 50%,#a3714d 64%,#5a3a28 100%);text-align:center;overflow:hidden}
-body.fw .fw-subvisual::before{content:"";position:absolute;inset:0;background:radial-gradient(60% 40% at 30% 30%,rgba(255,255,255,.18),transparent 70%),linear-gradient(180deg,rgba(0,0,0,.08),rgba(0,0,0,.28))}
-body.fw .fw-subvisual .wrap{position:relative;z-index:1}
-body.fw .fw-subvisual .grid,body.fw .fw-subvisual .split{display:block}
-body.fw .fw-subvisual .wrap{position:static}
-body.fw .fw-subvisual .wrap>*:not(.media){position:relative;z-index:1}
-body.fw .fw-subvisual .eyebrow{color:rgba(255,255,255,.85);font-size:17px;margin-bottom:18px}
-body.fw .fw-subvisual h1{font-family:'Noto Serif KR',serif;font-weight:400;font-size:clamp(32px,4vw,52px);line-height:1.3;letter-spacing:-.03em}
-body.fw .fw-subvisual .lead{margin:150px auto 0;color:rgba(255,255,255,.9);font-size:16px;line-height:1.9;max-width:720px}
-body.fw .fw-subvisual .note{color:rgba(255,255,255,.75)}
-body.fw .fw-subvisual .btn-row{justify-content:center}
-body.fw .fw-subvisual .btn-primary{background:var(--fw-taupe)}
-body.fw .fw-subvisual .btn-secondary{border-color:rgba(255,255,255,.7);color:#fff}
-body.fw .fw-subvisual .media.fw-bg{position:absolute;inset:0;z-index:1;margin:0;pointer-events:none}
-body.fw .fw-subvisual .media.fw-bg .ph{width:100%;height:100%;aspect-ratio:auto;border-radius:0;background:transparent;justify-content:flex-end;align-items:flex-end;padding:0 32px 28px;color:rgba(255,255,255,.55)}
-body.fw .fw-subvisual .stats{border-color:rgba(255,255,255,.3)}
+<li class="hd_title"><a href="maison.html"><h3>메종아르벨</h3></a></li><li>
+<a href="maison.html">
+<p class="fz_16 ls_p2 lh_16 medium">입점 프로그램</p>
+</a>
+</li><li>
+<a href="https://maisonarbel.com" target="_blank">
+<p class="fz_16 ls_p2 lh_16 medium">메종아르벨 바로가기</p>
+</a>
+</li></ul><ul class="">
 
-/* pagehead : notice_event/02_sub_bg_wrap — 밝은 배경 · 작은 국문 + 큰 타이틀 */
-body.fw .fw-pagehead{min-height:560px;display:flex;align-items:center;padding:150px 0 90px;background:radial-gradient(80% 90% at 75% 60%,rgba(255,255,255,.45),transparent 60%),repeating-radial-gradient(circle at 85% 110%,rgba(255,255,255,.0) 0 18px,rgba(255,255,255,.18) 19px 20px),linear-gradient(135deg,#cfc8bd,#bdb5a8 55%,#d8d2c9)}
-body.fw .fw-pagehead .wrap{width:100%}
-body.fw .fw-pagehead .crumb{color:#fff;font-weight:600;font-size:14px;margin-bottom:22px}
-body.fw .fw-pagehead h1{font-family:'Noto Serif KR',serif;font-weight:400;color:#fff;font-size:clamp(34px,4.4vw,56px);letter-spacing:-.03em}
-body.fw .fw-pagehead p{color:rgba(255,255,255,.92);font-size:16px;margin-top:20px}
-body.fw .fw-pagehead .ck{background:rgba(255,255,255,.25);color:#fff;border-color:rgba(255,255,255,.6)}
 
-/* split : acne/04_acne01 — 좌 텍스트(마블) · 우 베이지 패널 + 이미지 */
-body.fw .fw-split{background:linear-gradient(90deg,transparent 50%,var(--fw-beige2) 50%),var(--fw-marble),#fbfaf9;padding:140px 0}
-body.fw .fw-split .wrap.split{gap:80px;grid-template-columns:1fr 1fr}
-body.fw .fw-split .media{order:2}
-body.fw .fw-split .media .ph{border-radius:0;box-shadow:0 30px 60px -30px rgba(60,45,30,.35)}
-body.fw .fw-split .h2{font-family:'Noto Serif KR',serif;font-weight:400;font-size:clamp(25px,2.6vw,36px);color:#4a443d}
-body.fw .fw-split .desc,body.fw .fw-split .story p{font-size:15.5px;line-height:1.95;color:#555}
-body.fw .fw-split.dark{color:var(--fw-ink)}
+<li class="hd_title"><a href="notice.html"><h3>고객센터</h3></a></li><li>
+<a href="notice.html">
+<p class="fz_16 ls_p2 lh_16 medium">공지사항</p>
+</a>
+</li><li>
+<a href="faq.html">
+<p class="fz_16 ls_p2 lh_16 medium">자주 묻는 질문</p>
+</a>
+</li><li>
+<a href="contact.html">
+<p class="fz_16 ls_p2 lh_16 medium">1:1 상담</p>
+</a>
+</li></ul></div>
+</div>
+</div>
+<div class="gnb_logo m_cont_768">
+<a href="index.html">
+<img alt="" class="logo_b" src="assets/theme/forward/img/hd_logo_m.png"/>
+</a>
+</div>
+<ul class="gnb-menu-list m_cont_768" data-lenis-prevent="">
 
-/* doc : about/05_doc_01 — 토프 배경 · 좌 인물 사진 · 우 이름/약력 */
-body.fw .fw-doc{background:radial-gradient(90% 80% at 20% 30%,#9d927f,transparent 60%),linear-gradient(160deg,#8b8170,#756b5b 60%,#6a604f);color:#fff;padding:140px 0}
-body.fw .fw-doc .wrap.split{grid-template-columns:.85fr 1.15fr;gap:72px;border-top:1px solid rgba(255,255,255,.3);border-bottom:1px solid rgba(255,255,255,.3);padding-top:56px;padding-bottom:56px}
-body.fw .fw-doc .media{order:0}
-body.fw .fw-doc .media .ph{border-radius:16px;background:linear-gradient(160deg,#6d665d,#4a443d);color:rgba(255,255,255,.6)}
-body.fw .fw-doc .eyebrow{display:inline-block;background:transparent;border:1px solid rgba(255,255,255,.75);color:#fff;border-radius:999px;padding:4px 16px;font-family:'SUIT',sans-serif;font-size:13px}
-body.fw .fw-doc .h2{color:#fff;font-family:'Noto Serif KR',serif;font-weight:400}
-body.fw .fw-doc .story p,body.fw .fw-doc p{color:rgba(255,255,255,.88)}
-body.fw .fw-doc .story p strong,body.fw .fw-doc strong,body.fw .fw-doc b{color:#fff}
-body.fw .fw-doc blockquote.q{color:#fff;border-color:rgba(255,255,255,.7);font-family:'Noto Serif KR',serif;font-weight:400}
-body.fw .fw-doc blockquote.q cite{color:rgba(255,255,255,.7)}
-body.fw .fw-doc .ck{background:transparent;color:#fff;border-color:rgba(255,255,255,.5)}
-body.fw .fw-doc .mt16{color:#fff!important}
 
-/* banner : home/05_rection03 — 둥근 다크 이미지 카드 · 좌 타이틀 · 우 설명 · 아래 pill 버튼 */
-body.fw .fw-banner{background:var(--fw-marble),#f7f6f4;padding:120px 0;color:#fff}
-body.fw .fw-banner>.wrap{position:relative;max-width:1240px;width:calc(100% - 64px);margin:0 auto;border-radius:44px;overflow:hidden;padding:110px 80px;background:radial-gradient(60% 70% at 55% 40%,rgba(255,214,160,.38),transparent 60%),radial-gradient(120% 120% at 80% 100%,#3b3027,#17140f 70%)}
-body.fw .fw-banner .split{gap:56px}
-body.fw .fw-banner .eyebrow{color:rgba(255,255,255,.65)}
-body.fw .fw-banner .h2,body.fw .fw-banner h3{font-family:'Noto Serif KR',serif;font-weight:400;color:#fff;font-size:clamp(24px,2.6vw,36px);line-height:1.45}
-body.fw .fw-banner .desc,body.fw .fw-banner p{color:rgba(255,255,255,.8)}
-body.fw .fw-banner .media .ph{border-radius:28px;background:linear-gradient(150deg,rgba(255,255,255,.16),rgba(255,255,255,.04));border:1px solid rgba(255,255,255,.15);color:rgba(255,255,255,.6)}
-body.fw .fw-banner .btn-primary{background:var(--fw-taupe);color:#fff}
-body.fw .fw-banner .btn-secondary{border-color:rgba(255,255,255,.55);color:#fff;background:transparent}
-body.fw .storebanner.fw-banner::before{display:none}
-body.fw .storebanner.fw-banner .bgph{position:absolute;inset:auto 0 0 auto;z-index:1;padding:0 44px 26px;color:rgba(255,255,255,.45)}
-body.fw .storebanner.fw-banner .inner{z-index:2}
-body.fw .storebanner.fw-banner .label{font-family:'Sorts Mill Goudy',serif;font-style:italic;font-size:20px;letter-spacing:0;color:rgba(255,255,255,.7)}
-body.fw .storebanner.fw-banner .inner>a{width:auto;padding:0 32px;height:46px;border-radius:999px;background:var(--fw-taupe);border-color:var(--fw-taupe);color:#fff;font-weight:600}
 
-/* cards : home/03_rection01 — 흰 카드 · 제목/구분선/설명 · 하단 이미지 */
-body.fw .fw-cards{background:var(--fw-marble),linear-gradient(180deg,#fbfaf9,#f3f1ee)}
-body.fw .fw-cards .card{display:flex;flex-direction:column;padding:0;border:1px solid #ebe7e1;border-radius:0;background:#fff;text-align:center;overflow:hidden;transition:transform .3s,box-shadow .3s}
-body.fw .fw-cards a.card:hover{transform:translateY(-6px);box-shadow:0 24px 40px -24px rgba(60,45,30,.35)}
-body.fw .fw-cards .fw-cbody{padding:30px 26px 34px;flex:1}
-body.fw .fw-cards .card h3,body.fw .fw-cards .card h4{font-size:19px;font-weight:500;color:var(--fw-ink);padding-bottom:16px;margin-bottom:16px;border-bottom:1px solid #ece8e2}
-body.fw .fw-cards .card p{font-size:14.5px;color:#555}
-body.fw .fw-cards .card .num{font-family:'Sorts Mill Goudy',serif;font-size:16px;letter-spacing:0;color:var(--fw-taupe);font-weight:400}
-body.fw .fw-cards .card .ph{margin:0;border-radius:0;aspect-ratio:16/8}
-body.fw .fw-cards .card .more{margin-top:20px}
 
-/* overlay : pigment/03_sub_top02 — 이미지 카드 위 텍스트 */
-body.fw .fw-overlay .grid>.ph{aspect-ratio:3/4;border-radius:4px;background:linear-gradient(180deg,#bdb4a8,#7f7468);box-shadow:0 18px 30px -18px rgba(0,0,0,.4);font-family:'Noto Serif KR',serif;font-size:15px;justify-content:flex-end;padding:28px 18px}
 
-/* boxes : acne PTT의 특별함 — 토프 배경 · 흰 둥근 박스 · 아이콘 가운데 */
-body.fw .fw-boxes{background:radial-gradient(70% 60% at 85% 10%,rgba(255,255,255,.18),transparent 60%),linear-gradient(170deg,#bdb4a8,#aea495 60%,#a59b8c)}
-body.fw .fw-boxes .head .h2,body.fw .fw-boxes .head .eyebrow,body.fw .fw-boxes .head .desc{color:#fff}
-body.fw .fw-boxes .head .desc{opacity:.92}
-body.fw .fw-boxes .card{background:#f7f5f1;border:0;border-radius:16px;text-align:center;padding:38px 26px;display:flex;flex-direction:column;align-items:center}
-body.fw .fw-boxes .card h3,body.fw .fw-boxes .card h4{font-weight:500;font-size:17.5px;color:#4a443d}
-body.fw .fw-boxes .card p{font-size:14px;color:#6b645b;line-height:1.75}
-body.fw .fw-boxes .card .num{font-family:'Sorts Mill Goudy',serif;font-size:15px;letter-spacing:0;color:var(--fw-taupe-d)}
-body.fw .fw-boxes .card .price{color:var(--fw-brown)}
-body.fw .fw-boxes .note,body.fw .fw-boxes>.wrap>.note{color:rgba(255,255,255,.85)}
-body.fw .fw-boxes .card .note{color:#9a9389}
-body.fw .fw-boxes .ck{background:rgba(255,255,255,.6)}
-body.fw .fw-boxes .btn{margin-top:auto}
-body.fw .fw-boxes .card .btn{margin-top:20px}
 
-/* pills : redness_vessel/04_cont01_cont — 베이지 pill 목록 */
-body.fw .fw-pills .qcard{border:0;border-radius:999px;background:var(--fw-pill);padding:18px 30px;align-items:center;gap:18px}
-body.fw .fw-pills .grid{gap:12px}
-body.fw .fw-pills .qcard .icon-box{margin:0;flex:0 0 auto}
-body.fw .fw-pills .qcard .icon-box i{width:24px;height:24px}
-body.fw .fw-pills .qcard b{font-weight:600;font-size:16px;color:#4a443d;margin-bottom:2px}
-body.fw .fw-pills .qcard p{font-size:14px;color:#6b645b}
-body.fw .fw-pills .ck-item{border:0;border-radius:999px;background:var(--fw-pill);padding:14px 22px;color:#4a443d}
-body.fw .fw-pills .ck-item:hover{background:#e4ddd3}
-body.fw .fw-pills .ck-item.on{background:var(--fw-taupe);color:#fff;border:0}
-body.fw .fw-pills .ck-item.on .ck-box{background:#fff;border-color:#fff}
-body.fw .fw-pills .ck-item.on .ck-box svg{stroke:var(--fw-taupe-d)}
-body.fw .fw-pills .ck-box{border-color:#b9b0a4}
-body.fw .answer{background:linear-gradient(160deg,#8b8170,#6a604f);border-radius:20px}
-body.fw .answer .axis span{border-color:rgba(255,255,255,.5)}
-body.fw .answer .btn,body.fw .answer a.btn{background:#fff;color:var(--fw-brown);border-radius:999px}
 
-/* steps : special_disease 치료 과정 — 그라데이션 박스 + 화살표 원 */
-body.fw .fw-steps .steps{gap:44px}
-body.fw .fw-steps .step{border:0;border-radius:16px;color:#fff;text-align:center;padding:30px 22px;box-shadow:0 14px 24px -14px rgba(40,30,20,.45);background:#a89c88}
-body.fw .fw-steps .step:nth-child(2){background:#8f816d}
-body.fw .fw-steps .step:nth-child(3){background:#766653}
-body.fw .fw-steps .step:nth-child(4){background:#5c4e3e}
-body.fw .fw-steps .step:nth-child(5){background:#43382c}
-body.fw .fw-steps .step:nth-child(6){background:#2a251d}
-body.fw .fw-steps .step .sn{color:rgba(255,255,255,.75);font-family:'Sorts Mill Goudy',serif;font-weight:400;font-size:15px;letter-spacing:.02em}
-body.fw .fw-steps .step h4{color:#fff;font-weight:600;font-size:16px}
-body.fw .fw-steps .step p{color:rgba(255,255,255,.85);font-size:13.5px;line-height:1.7}
-body.fw .fw-steps .step .ck{background:rgba(255,255,255,.15);color:#fff;border-color:rgba(255,255,255,.4)}
-body.fw .fw-steps .step:not(:last-child)::after{right:-36px;width:28px;height:28px;border:1px solid #6b645b;border-radius:50%;transform:translateY(-50%);background:#fff url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%236b645b' stroke-width='1.6'><path d='M5 12h14M13 6l6 6-6 6'/></svg>") center/14px no-repeat}
-body.fw .fw-steps .tip{background:rgba(255,255,255,.75)}
-
-/* txbox : acne/05_tx_bx — 베이지 박스 + 게시판형 표 */
-body.fw .fw-txbox .head{background:var(--fw-beige2);padding:46px 40px;margin-left:auto;margin-right:auto;max-width:1040px}
-body.fw .fw-txbox .head .h2{font-size:clamp(21px,2vw,26px)}
-body.fw .fw-txbox.tone-b .head{background:rgba(255,255,255,.78)}
-
-/* column : acne/06_common_blog_sect — 좌 세리프 제목 · 우 pill · 정사각 이미지 카드 */
-body.fw .fw-column .head:not(.center),body.fw .fw-review .head:not(.center){display:flex;justify-content:space-between;align-items:flex-end}
-body.fw .fw-column .head .h2,body.fw .fw-review .head .h2{font-family:'Noto Serif KR',serif;font-weight:400}
-body.fw .fw-column .prod{border-bottom:1px solid #e4e0da;padding-bottom:18px}
-body.fw .fw-column .prod .ph{border-radius:0;aspect-ratio:1/1}
-body.fw .fw-column .prod .badge{border:0;background:transparent;color:#5aa469;font-size:13px;padding:0;font-weight:600}
-body.fw .fw-column .prod h4{font-weight:500;color:#333;font-size:15px;padding:0 4px}
-body.fw .fw-column .prod .p{font-weight:600;color:var(--fw-brown);padding:0 4px}
-body.fw .fw-column .head h3,body.fw .fw-column h3.h3{font-family:'Noto Serif KR',serif;font-weight:400}
-
-/* review : home/07_rection05 — 둥근 흰 카드 슬라이드 · pill 칩 */
-body.fw .fw-review{background:linear-gradient(120deg,#fff 55%,#f1efec)}
-body.fw .fw-review .review{background:#fff;border:1px solid #e6e2dc;border-radius:22px;padding:28px}
-body.fw .fw-review .review .ph{border-radius:14px}
-body.fw .fw-review .review .stars{color:var(--fw-taupe)}
-body.fw .fw-review .review h4{font-weight:500;font-size:17px}
-body.fw .fw-review .review .who{display:inline-flex;align-self:flex-start;border:1px solid #e0dbd4;border-radius:999px;padding:4px 12px;font-size:12.5px;color:#777}
-body.fw .fw-review .car-nav button{border-color:var(--fw-line)}
-body.fw .fw-review .car{scrollbar-color:var(--fw-taupe) #e8e4de}
-
-/* list / board : notice_event/04_bo_gall */
-body.fw .fw-list .acc{max-width:1040px;margin:0 auto}
-body.fw .fw-board .board{border-top:2px solid var(--fw-sub)}
-body.fw .fw-board .board a{padding:26px 12px;border-color:#e4e0da}
-body.fw .fw-board .board a:hover{background:var(--fw-beige)}
-body.fw .fw-board .board .pin{border:0;background:var(--fw-taupe);color:#fff;border-radius:999px;padding:3px 12px}
-body.fw .pager a.on{background:var(--fw-taupe);border-radius:999px}
-
-/* contact : about/09_map_cont */
-body.fw .fw-contact .field label{font-weight:500;color:var(--fw-ink)}
-body.fw .fw-contact .field input,body.fw .fw-contact .field select,body.fw .fw-contact .field textarea{border:0;border-bottom:1px solid #cfc8be;border-radius:0;background:transparent;padding:0 4px}
-body.fw .fw-contact .field textarea{border:1px solid #cfc8be;border-radius:12px;padding:14px}
-body.fw .fw-contact .radios input{width:auto;height:auto;border:0;padding:0;accent-color:var(--fw-taupe)}
-body.fw .fw-contact .radios label{border-color:var(--fw-line);font-weight:500}
-body.fw .fw-contact .radios label:has(input:checked){background:var(--fw-taupe);color:#fff;border-color:var(--fw-taupe)}
-body.fw .fw-contact .card{background:var(--fw-beige2);border:0;border-radius:16px}
-
-/* last : acne/09_about_last — 큰 회색 문장 + pill 버튼 */
-body.fw .fw-last{background:linear-gradient(180deg,#f3f1ee,#fff 70%);color:var(--fw-ink);text-align:center;padding:150px 0}
-body.fw .contact-us.fw-last h2{color:#a9a39b;font-weight:600;font-size:clamp(22px,2.4vw,30px);line-height:1.55}
-body.fw .contact-us.fw-last p{color:#8a847b;font-size:15.5px}
-body.fw .contact-us.fw-last .btn-primary{background:var(--fw-taupe);color:#fff;height:50px;padding:0 34px}
-body.fw .contact-us.fw-last .micro{color:#a49c95}
-body.fw .fw-last .pricebox{border:0;border-radius:20px;box-shadow:0 30px 60px -36px rgba(60,45,30,.35);text-align:left}
-body.fw .fw-last .pricebox .r{background:var(--fw-beige2)}
-body.fw .fw-last .pricebox .big{font-weight:600;color:var(--fw-ink)}
-body.fw .fw-last .opt{border-color:var(--fw-line);border-radius:999px;padding:12px 20px}
-body.fw .fw-last .opt input{accent-color:var(--fw-taupe)}
-body.fw .fw-last .btn-row{justify-content:center}
-body.fw .fw-last .head{text-align:center}
-
-/* ---------- footer (forward: 다크 · 파도 질감 상단) ---------- */
-body.fw footer.ft{background:linear-gradient(180deg,#ece9e4 0,#cfcac2 40px,#6f6a63 100px,#1a1917 170px,#0b0b0a 230px);padding-top:210px;color:#9b968f}
-body.fw .ft .logo{font-family:'Sorts Mill Goudy',serif;font-weight:400;letter-spacing:.18em}
-body.fw .ft-top{border-color:#2c2a27}
-body.fw .ft h5{font-weight:500;color:#fff}
-body.fw .ft h5::before{content:"✳ ";color:#bdb5aa}
-body.fw .sns a{border-color:#3a3733}
-
-/* ---------- quick (forward: 토프 원형 버튼 + 위 화살표) ---------- */
-body.fw .quick a{background:#7a7268;border:0;color:#fff;box-shadow:0 8px 18px -8px rgba(0,0,0,.45)}
-body.fw .totop{background:transparent;color:#555;box-shadow:none;font-weight:500;font-size:0}
-body.fw .totop::before{content:"↑";font-size:22px}
-body.fw .buybar .btn-primary{background:var(--fw-taupe)}
-
-@media (max-width:1024px){
-  body.fw .fw-steps .step::after{display:none}
-  body.fw .fw-steps .steps{gap:16px}
-}
-@media (max-width:768px){
-  body.fw .nav-in{padding:0 16px;height:72px}
-  body.fw .util .txt{display:none}
-  body.fw .sec{padding:84px 0}
-  body.fw .fw-subvisual{min-height:560px;padding:140px 0 70px}
-  body.fw .fw-subvisual .lead{margin-top:80px}
-  body.fw .fw-split{background:var(--fw-marble),#fbfaf9}
-  body.fw .fw-split .wrap.split,body.fw .fw-doc .wrap.split{grid-template-columns:1fr;gap:36px}
-  body.fw .fw-split .media{order:0}
-  body.fw .fw-banner>.wrap{border-radius:28px;padding:64px 24px;margin:0 16px}
-  body.fw .fw-pills .qcard{border-radius:22px}
-  body.fw .fw-txbox .head{padding:32px 22px}
-  body.fw .fw-column .head:not(.center),body.fw .fw-review .head:not(.center){flex-direction:column;align-items:flex-start}
-  body.fw footer.ft{padding-top:220px}
-}
-/* ================= 레퍼런스 이미지 임시 배치 ================= */
-body.fw .ph.has-img{background-color:#cfc8be;background-size:cover;background-position:center;color:transparent;font-size:0}
-body.fw .ph.has-img>*{display:none}
-body.fw .fw-main .slide .bgph.has-img{background-size:cover;background-position:center;font-size:0;color:transparent}
-body.fw .fw-main .slide .bgph.has-img>*{display:none}
-body.fw .fw-main .slide::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.25),rgba(0,0,0,.1) 40%,rgba(0,0,0,.45));pointer-events:none}
-body.fw .fw-main .slide-content{z-index:2}
-body.fw .fw-subvisual[data-ref],body.fw .fw-pagehead[data-ref]{background-size:cover;background-position:center}
-body.fw .fw-subvisual[data-ref]::before{display:none}
-body.fw .fw-bgnote{display:none!important}
-body.fw .fw-banner .wrap[data-ref]{background-size:cover;background-position:center}
-body.fw .tone-b,body.fw .fw-cards,body.fw .fw-steps,body.fw .fw-column{background:url('img/marble.jpg') center/cover,#f7f6f4}
-body.fw .fw-pills.tone-a,body.fw .fw-list.tone-a,body.fw .fw-txbox.tone-a{background:#fff}
-body.fw .fw-boxes{background:url('img/beige.jpg') center/cover,#b2a89b}
-body.fw .fw-doc{background:url('img/taupe.jpg') center/cover,#7a705f}
-body.fw .fw-review{background:url('img/leaf.jpg') right top/auto 100% no-repeat,#fff}
-body.fw .fw-split{background:url('img/splitbg.jpg') right center/50% 100% no-repeat,url('img/marble.jpg') left center/cover,#fbfaf9}
-body.fw .fw-banner{background:url('img/marble.jpg') center/cover,#f7f6f4}
-body.fw .fw-last{background:url('img/marble.jpg') center/cover,#f3f1ee}
-body.fw .mnav{background:url('img/gnb.jpg') center/cover,#5d5449}
-body.fw footer.ft{position:relative;background:#0b0b0a;padding-top:330px;overflow:hidden}
-body.fw footer.ft>.wrap{position:relative;z-index:1}
-body.fw .fw-ftvideo{position:absolute;left:0;right:0;top:0;height:560px;z-index:0;pointer-events:none}
-body.fw .fw-ftvideo video{width:100%;height:100%;object-fit:cover;display:block}
-body.fw .fw-ftvideo::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 45%,#0b0b0a 96%)}
-@media (max-width:768px){
-  body.fw .fw-split{background:url('img/marble.jpg') center/cover,#fbfaf9}
-  body.fw footer.ft{padding-top:200px}
-  body.fw .fw-ftvideo{height:360px}
-}
-</style></head>
-<body class="fw">
-<header class="nav">
-<div class="wrap nav-in">
-<a class="logo" href="index.html"><span class="mark"><i data-lucide="crown"></i></span>QUEENMAKER</a>
-<ul class="gnb"><li><a aria-haspopup="true" role="button" style="cursor:default" tabindex="0">브랜드</a><div class="sub"><a href="about.html">브랜드 소개</a></div></li><li><a class="on" href="class-basic.html">클래스</a><div class="sub"><a href="class-basic.html">창작 기본과정</a><a href="class-rivet.html">리벳 티아라 창작과정</a><a href="class-oneday.html">원데이 · 무료 클래스</a></div></li><li><a aria-haspopup="true" role="button" style="cursor:default" tabindex="0">Store</a><div class="sub"><a href="store-kit.html">강의 재료 키트</a><a href="store-basic.html">기본 재료</a><a href="store-materials.html">전문가 재료</a></div></li><li><a href="maison.html">메종아르벨</a><div class="sub"><a href="maison.html">입점 프로그램</a><a href="https://maisonarbel.com" rel="noopener" target="_blank">메종아르벨 바로가기</a></div></li><li><a href="notice.html">고객센터</a><div class="sub"><a href="notice.html">공지사항</a><a href="faq.html">자주 묻는 질문</a><a href="contact.html">1:1 상담</a></div></li></ul>
-<div class="util">
-<a href="#"><i data-lucide="user"></i><span class="txt">Login</span></a>
-<a class="txt" href="#">Join</a>
-<a href="#"><i data-lucide="shopping-bag"></i><span class="txt">Cart</span></a>
-<button aria-label="메뉴 열기" class="hamb" data-mnav=""><i data-lucide="menu"></i></button>
+<li class="gnb-menu-depth1 gnb-menu-depth1-1 on">
+<p class="gnb-menu-txt bold ls_2 fz_25 lh_16"><img alt="" src="assets/theme/forward/img/hd_star.png"/> 브랜드</p>
+<ul class="gnb-menu-depth2"><li>
+<a href="about.html">
+<p class="fz_16 ls_p2 lh_16 medium">브랜드 소개</p>
+</a>
+</li></ul>
+</li><li class="gnb-menu-depth1 gnb-menu-depth1-2">
+<p class="gnb-menu-txt bold ls_2 fz_25 lh_16"><img alt="" src="assets/theme/forward/img/hd_star.png"/> 클래스</p>
+<ul class="gnb-menu-depth2"><li>
+<a href="class-basic.html">
+<p class="fz_16 ls_p2 lh_16 medium">창작 기본과정</p>
+</a>
+</li><li>
+<a href="class-rivet.html">
+<p class="fz_16 ls_p2 lh_16 medium">리벳 티아라 창작과정</p>
+</a>
+</li><li>
+<a href="class-oneday.html">
+<p class="fz_16 ls_p2 lh_16 medium">원데이 · 무료 클래스</p>
+</a>
+</li></ul>
+</li><li class="gnb-menu-depth1 gnb-menu-depth1-3">
+<p class="gnb-menu-txt bold ls_2 fz_25 lh_16"><img alt="" src="assets/theme/forward/img/hd_star.png"/> Store</p>
+<ul class="gnb-menu-depth2"><li>
+<a href="store-kit.html">
+<p class="fz_16 ls_p2 lh_16 medium">강의 재료 키트</p>
+</a>
+</li><li>
+<a href="store-basic.html">
+<p class="fz_16 ls_p2 lh_16 medium">기본 재료</p>
+</a>
+</li><li>
+<a href="store-materials.html">
+<p class="fz_16 ls_p2 lh_16 medium">전문가 재료</p>
+</a>
+</li></ul>
+</li><li class="gnb-menu-depth1 gnb-menu-depth1-4">
+<p class="gnb-menu-txt bold ls_2 fz_25 lh_16"><img alt="" src="assets/theme/forward/img/hd_star.png"/> 메종아르벨</p>
+<ul class="gnb-menu-depth2"><li>
+<a href="maison.html">
+<p class="fz_16 ls_p2 lh_16 medium">입점 프로그램</p>
+</a>
+</li><li>
+<a href="https://maisonarbel.com">
+<p class="fz_16 ls_p2 lh_16 medium">메종아르벨 바로가기</p>
+</a>
+</li></ul>
+</li><li class="gnb-menu-depth1 gnb-menu-depth1-5">
+<p class="gnb-menu-txt bold ls_2 fz_25 lh_16"><img alt="" src="assets/theme/forward/img/hd_star.png"/> 고객센터</p>
+<ul class="gnb-menu-depth2"><li>
+<a href="notice.html">
+<p class="fz_16 ls_p2 lh_16 medium">공지사항</p>
+</a>
+</li><li>
+<a href="faq.html">
+<p class="fz_16 ls_p2 lh_16 medium">자주 묻는 질문</p>
+</a>
+</li><li>
+<a href="contact.html">
+<p class="fz_16 ls_p2 lh_16 medium">1:1 상담</p>
+</a>
+</li></ul>
+</li></ul>
+<div class="gnb_number_wrap">
+<div class="login_wrap">
+<div class="login_menu flex_row jc_fe center">
+<a class="login_menu_item fz_13 light" href="javascript:;">Login</a>
+<span>|</span>
+<a class="login_menu_item fz_13 light" href="javascript:;">Join</a>
+</div>
+</div>
+</div>
+</div>
+<h1 class="hd_gnb_bg_t">
+<img alt="" class="pc_cont_480" src="assets/theme/forward/img/hd_gnb_logo_b.png"/>
+<img alt="" class="m_cont_480" src="assets/theme/forward/img/hd_gnb_logo_b_m.png"/>
+</h1>
+<!-- <div class="gnb_logo_bg"></div> -->
 </div>
 </div>
 </header>
-<nav aria-label="모바일 메뉴" class="mnav">
-<div class="mnav-head"><a class="logo" href="index.html"><span class="mark"><i data-lucide="crown"></i></span>QUEENMAKER</a><button aria-label="메뉴 닫기" data-mnav=""><i data-lucide="x"></i></button></div>
-<a href="index.html" style="display:block;padding:18px 0;font-weight:700;font-size:17px;border-bottom:1px solid var(--border-light)">홈</a>
-<details><summary>브랜드<i data-lucide="chevron-down"></i></summary><a href="about.html">브랜드 소개</a></details><details open=""><summary>클래스<i data-lucide="chevron-down"></i></summary><a href="class-basic.html">창작 기본과정</a><a href="class-rivet.html">리벳 티아라 창작과정</a><a href="class-oneday.html">원데이 · 무료 클래스</a></details><details><summary>Store<i data-lucide="chevron-down"></i></summary><a href="store-kit.html">강의 재료 키트</a><a href="store-basic.html">기본 재료</a><a href="store-materials.html">전문가 재료</a></details><details><summary>메종아르벨<i data-lucide="chevron-down"></i></summary><a href="maison.html">입점 프로그램</a><a href="https://maisonarbel.com">메종아르벨 바로가기</a></details><details><summary>고객센터<i data-lucide="chevron-down"></i></summary><a href="notice.html">공지사항</a><a href="faq.html">자주 묻는 질문</a><a href="contact.html">1:1 상담</a></details>
-<div class="mutil"><a href="#">Login</a><a href="#">Join</a><a href="#">Cart</a></div>
-</nav>
-<main>
-<section class="subhero fw-subvisual" data-fw="acne/02_sub_bg_wrap" data-i="0" data-ref="sub09" style="background-image:linear-gradient(180deg,rgba(0,0,0,.12),rgba(0,0,0,.28)),url('img/sub09.jpg')">
-<div class="wrap">
-<p class="eyebrow">One-day &amp; Free Class</p>
-<h1>처음이라면,<br/>작품 하나부터 만들어 봐요</h1>
-<p class="lead">와이어 공예가 나랑 맞는지, 큰돈 쓰기 전에 작은 작품으로 먼저 해보세요.</p>
-<div class="btn-row"><a class="btn btn-primary" href="#free">무료 체험 클래스</a><a class="btn btn-secondary" href="#oneday">원데이 클래스 보기</a></div>
+<script>
+$(function () {
+	// 헤드 내 언어선택 language 호버시 열리는 효과
+	const openBtns = Array.from(document.getElementsByClassName('open-on-hover'));
+	openBtns.forEach((button)=>{
+	  button.addEventListener('mouseenter',(e)=>{
+		const list = button.getElementsByClassName('open-on-hover-list')[0];
+		gsap.fromTo(list,{y:-20,autoAlpha:0},{y:0,autoAlpha:1});
+	  });
+	  button.addEventListener('mouseleave',(e)=>{
+		const list = button.getElementsByClassName('open-on-hover-list')[0];
+		gsap.fromTo(list,{y:0,autoAlpha:1},{y:-20,autoAlpha:0});
+	  });
+	});
+});
+
+
+</script>
+<!-- main -->
+<div class="smooth-scroll all_wrap" id="content">
+<style>
+.youtu_wr .swiper-slide { position: relative; }
+.yt-video { pointer-events: none; }              /* 기본: 드래그 잘 되게 막기 */
+.youtu_wr .swiper-slide.iframe-active .yt-video { pointer-events: auto; } /* 탭 시 허용 */
+
+</style>
+<div class="acne_wrap"><div class="sub_bg_wrap">
+<div class="sub_top_view_bg sub_bg06"></div>
+<div class="sub_top_text">
+<div>
+<h1 class="sub_text_ani sortsmillgoudy">One-day &amp; Free Class</h1>
 </div>
-</section>
-<section class="sec tone-a fw-boxes" data-fw="acne/04_acne01 · PTT의 특별함" data-i="1" id="free">
-<div class="wrap">
-<div class="head center">
-<div><p class="eyebrow">무료 체험 클래스</p><h2 class="h2">별꽃 헤어피스 하나로,<br/>와이어 공예를 무료로 시작해요</h2><p class="desc">기초 강의 3개와 별꽃 헤어피스 만들기 6개, 동영상 9개(총 1시간 33분)를 무료로 볼 수 있어요. 재료만 따로 사면 돼요.</p></div>
+<div>
+<h2 class="sub_text_ani">처음이라면,<br/>작품 하나부터 만들어 봐요</h2>
 </div>
-<div class="grid c2">
-<div class="ph wide has-img" data-label="별꽃 헤어피스 완성 이미지" data-ref="p01" style="background-image:url('img/p01.jpg')" title="별꽃 헤어피스 완성 이미지"><i data-lucide="image"></i>별꽃 헤어피스 완성 이미지</div>
-<div class="card">
-<span class="chip on">무료</span>
-<h3>무료 체험 클래스) 별꽃 헤어피스</h3>
-<ul class="list-check mt16">
-<li><i data-lucide="play-circle"></i>동영상 9개 · 총 1시간 33분</li>
-<li><i data-lucide="calendar"></i>상시 신청 · 수강 기간 무제한</li>
-<li><i data-lucide="package"></i>재료 35,500원 (화이트 / 골드)</li>
-<li><i data-lucide="truck"></i>배송비 3,000원 · 10만원 이상 무료</li>
+<div class="sub_t_p">
+<p class="sub_text_ani">와이어 공예가 나랑 맞는지, 큰돈 쓰기 전에 작은 작품으로 먼저 해보세요.</p>
+<a class="sub_btn" href="#free">무료 체험 클래스</a><a class="sub_btn" href="#oneday">원데이 클래스 보기</a></div>
+</div>
+</div></div><div class="acne_wrap"><div class="acne01 con_inner"><div class="section section02" id="section02"><div class="cont02_w">
+<div class="cont03_cont cont03_cont02">
+<div class="tx_bx"><p>무료 체험 클래스</p><h1>별꽃 헤어피스 하나로,<br/>와이어 공예를 무료로 시작해요</h1><p>기초 강의 3개와 별꽃 헤어피스 만들기 6개, 동영상 9개(총 1시간 33분)를 무료로 볼 수 있어요. 재료만 따로 사면 돼요.</p></div>
+<ul class="step_content pc_cont_480">
+<li>
+<span>무료</span>
+<h1>무료 체험 클래스) 별꽃 헤어피스</h1>
+<p>· 동영상 9개 · 총 1시간 33분<br/>· 상시 신청 · 수강 기간 무제한<br/>· 재료 35,500원 (화이트 / 골드)<br/>· 배송비 3,000원 · 10만원 이상 무료<br/><a href="#">지금 무료로 체험하기 →</a><br/><a href="store-kit.html">재료 보기 →</a></p>
+</li>
+
+
+
+
 </ul>
-<div class="btn-row"><a class="btn btn-primary" href="#">지금 무료로 체험하기</a><a class="btn btn-secondary" href="store-kit.html">재료 보기</a></div>
-</div>
-</div>
-<div class="tbl mt40"><table>
-<thead><tr><th>강의</th><th>내용</th><th>길이</th></tr></thead>
-<tbody>
-<tr><td rowspan="3">웨딩 액세서리 공예를 위한 기초 강의</td><td>1. 기본 재료 소개</td><td>3분</td></tr>
-<tr><td>2. 스톤가지 만들기</td><td>4분</td></tr>
-<tr><td>3. 유료 강의에서만 알려드렸던 디테일 팁 5가지</td><td>5분</td></tr>
-<tr><td rowspan="6">별꽃 헤어피스 만들기</td><td>0. 강의 안내</td><td>1분 미만</td></tr>
-<tr><td>1. 헤어피스 틀 만들기</td><td>8분</td></tr>
-<tr><td>2. 꽃가지 만들기</td><td>42분</td></tr>
-<tr><td>3. 틀에 꽃가지 연결하기</td><td>18분</td></tr>
-<tr><td>4. 스톤 붙이기</td><td>7분</td></tr>
-<tr><td>5. 마무리 및 본드 마감</td><td>6분</td></tr>
-</tbody>
-</table></div>
-<div class="tbl mt24"><table>
-<thead><tr><th>처음이라 도구가 없다면 (추가 구성)</th><th>가격</th></tr></thead>
-<tbody>
-<tr><td>기본 재료 세트 (카파와이어 은색 / 금색)</td><td>45,000원</td></tr>
-<tr><td>스톤 세트 (프레시오사 일반형 · 고급형 +14,000원 · 오스트리아산 정품 +35,000원)</td><td>28,000원부터</td></tr>
-<tr><td>카파와이어 (실버 / 골드)</td><td>11,000원</td></tr>
-</tbody>
-</table></div>
-</div>
-</section>
-<section class="sec tone-b fw-cards" data-fw="home/03_rection01" data-i="2" id="oneday">
-<div class="wrap">
-<div class="head center center"><p class="eyebrow">원데이 클래스</p><h2 class="h2">결혼 준비 중이라면,<br/>직접 만든 선물 하나 어때요?</h2><p class="desc">내 본식, 친구 결혼 선물, 양가 어머님 선물까지. 작품 하나로 끝나는 원데이 클래스예요.</p></div>
-<div class="grid c3">
-<div class="card"><div class="fw-cbody"><h3>본식 티아라</h3><p>내 본식에 쓰거나, 친구 결혼 선물로 만들어요</p><p class="price">50,000원</p><a class="more" href="#">자세히 보기 <i data-lucide="arrow-right"></i></a></div><div class="ph has-img" data-label="본식 티아라" data-ref="tex3" style="background-image:url('img/tex3.jpg')" title="본식 티아라"><i data-lucide="image"></i>본식 티아라</div></div>
-<div class="card"><div class="fw-cbody"><h3>미니티아라</h3><p>와이어 공예가 처음이라면 가볍게 이것부터</p><p class="price">10,000원</p><a class="more" href="#">자세히 보기 <i data-lucide="arrow-right"></i></a></div><div class="ph has-img" data-label="미니티아라" data-ref="tex4" style="background-image:url('img/tex4.jpg')" title="미니티아라"><i data-lucide="image"></i>미니티아라</div></div>
-<div class="card"><div class="fw-cbody"><h3>혼주 헤어콤</h3><p>상견례나 본식 날, 양가 어머님께 드리는 선물</p><p class="price">10,000원</p><a class="more" href="#">자세히 보기 <i data-lucide="arrow-right"></i></a></div><div class="ph has-img" data-label="혼주 헤어콤" data-ref="tex1" style="background-image:url('img/tex1.jpg')" title="혼주 헤어콤"><i data-lucide="image"></i>혼주 헤어콤</div></div>
-</div>
-<p class="note mt16 center"><span class="ck">[클라이언트 확인 필요: 원데이 진행 방식(온라인 VOD/오프라인) · 재료 포함 여부 · 결제처]</span></p>
-</div>
-</section>
-<section class="sec tone-a fw-split" data-fw="acne/04_acne01 (Acne &amp; Solution)" data-i="3">
-<div class="wrap split">
+<ul class="step_content m_cont_480">
+<li>
 <div>
-<p class="eyebrow">다음 단계</p>
-<h2 class="h2">하나 만들어 보니 재밌었다면,<br/>이제 내 디자인을 만들어 볼 차례예요</h2>
-<p class="desc">창작 기본과정에선 헤어핀부터 티아라까지, 도안 없이 내 디자인으로 만들어요.</p>
-<a class="more" href="class-basic.html">창작 기본과정 보기 <i data-lucide="arrow-right"></i></a>
+<span>무료</span>
+<h1>무료 체험 클래스) 별꽃 헤어피스</h1>
 </div>
-<div class="media"><div class="ph wide has-img" data-label="원데이 → 창작 기본과정 작품 비교" data-ref="p10" style="background-image:url('img/p10.jpg')" title="원데이 → 창작 기본과정 작품 비교"><i data-lucide="image"></i>원데이 → 창작 기본과정 작품 비교</div></div>
+<p>· 동영상 9개 · 총 1시간 33분<br/>· 상시 신청 · 수강 기간 무제한<br/>· 재료 35,500원 (화이트 / 골드)<br/>· 배송비 3,000원 · 10만원 이상 무료<br/><a href="#">지금 무료로 체험하기 →</a><br/><a href="store-kit.html">재료 보기 →</a></p>
+</li>
+
+
+
+
+</ul>
 </div>
-</section>
-<section class="sec tone-b fw-list" data-fw="notice_event/04_bo_gall" data-i="4">
-<div class="wrap narrow">
-<div class="head center center"><p class="eyebrow">FAQ</p><h2 class="h2">자주 묻는 질문</h2></div>
-<div class="acc">
-<div class="acc-item open"><button class="acc-q">무료 체험 클래스는 정말 무료인가요?<i data-lucide="chevron-down"></i></button><div class="acc-a">강의는 무료이고 수강 기간도 무제한이에요. 별꽃 헤어피스 재료(35,500원)만 따로 사면 돼요. 도구가 없으면 기본 재료 세트를 함께 고를 수 있어요.</div></div>
-<div class="acc-item"><button class="acc-q">처음 해보는데 따라갈 수 있을까요?<i data-lucide="chevron-down"></i></button><div class="acc-a">원데이와 무료 강의는 처음 하는 분 기준으로 만들었어요. 막히면 단톡방에 물어보면 돼요.</div></div>
-<div class="acc-item"><button class="acc-q">결혼 날짜가 얼마 남지 않았어요.<i data-lucide="chevron-down"></i></button><div class="acc-a"><span class="ck">[클라이언트 확인 필요: 키트 배송 기간 · 제작 소요 시간 안내]</span></div></div>
+</div></div></div></div><div class="" id="bo_gall">
+<div class="bo_fx">
+<!-- -->
+<table class="boardList">
+<colgroup>
+<col style="width:13%;"/>
+<col style="width:auto;"/>
+<col style="width:13%;"/>
+</colgroup>
+<thead>
+<tr>
+<th class="title02 fz_17 lh_16 medium" scope="col">강의</th>
+<th class="title03 fz_17 lh_16 medium" scope="col">내용</th>
+<th class="title04 fz_17 lh_16 medium" scope="col"><a href="https://forwardclinic.co.kr/bbs/board.php?bo_table=notice_event&amp;sop=and&amp;sst=wr_datetime&amp;sod=desc&amp;sfl=&amp;stx=&amp;sca=&amp;page=1">길이</a></th>
+</tr>
+</thead>
+</table>
+</div>
+<form id="fboardlist">
+
+
+
+
+
+
+<ul id="gall_ul">
+<li class="gall_li" style="width:100%;">
+<ul class="gall_con">
+<li class="gall_nember">
+<p class="fz_16 lh_16 medium">웨딩 액세서리 공예를 위한 기초 강의</p>
+</li>
+<li class="gall_href">
+<a href="javascript:;">
+
+<p class="fz_17 lh_16 normal">1. 기본 재료 소개</p>
+</a>
+</li>
+<li class="gall_datetime">
+<p class="fz_17 lh_16 normal">3분</p>
+</li>
+</ul>
+</li><li class="gall_li" style="width:100%;">
+<ul class="gall_con">
+<li class="gall_nember">
+<p class="fz_16 lh_16 medium">2. 스톤가지 만들기</p>
+</li>
+<li class="gall_href">
+<a href="javascript:;">
+
+<p class="fz_17 lh_16 normal">4분</p>
+</a>
+</li>
+<li class="gall_datetime">
+<p class="fz_17 lh_16 normal"></p>
+</li>
+</ul>
+</li><li class="gall_li" style="width:100%;">
+<ul class="gall_con">
+<li class="gall_nember">
+<p class="fz_16 lh_16 medium">3. 유료 강의에서만 알려드렸던 디테일 팁 5가지</p>
+</li>
+<li class="gall_href">
+<a href="javascript:;">
+
+<p class="fz_17 lh_16 normal">5분</p>
+</a>
+</li>
+<li class="gall_datetime">
+<p class="fz_17 lh_16 normal"></p>
+</li>
+</ul>
+</li><li class="gall_li" style="width:100%;">
+<ul class="gall_con">
+<li class="gall_nember">
+<p class="fz_16 lh_16 medium">별꽃 헤어피스 만들기</p>
+</li>
+<li class="gall_href">
+<a href="javascript:;">
+
+<p class="fz_17 lh_16 normal">0. 강의 안내</p>
+</a>
+</li>
+<li class="gall_datetime">
+<p class="fz_17 lh_16 normal">1분 미만</p>
+</li>
+</ul>
+</li><li class="gall_li" style="width:100%;">
+<ul class="gall_con">
+<li class="gall_nember">
+<p class="fz_16 lh_16 medium">1. 헤어피스 틀 만들기</p>
+</li>
+<li class="gall_href">
+<a href="javascript:;">
+
+<p class="fz_17 lh_16 normal">8분</p>
+</a>
+</li>
+<li class="gall_datetime">
+<p class="fz_17 lh_16 normal"></p>
+</li>
+</ul>
+</li><li class="gall_li" style="width:100%;">
+<ul class="gall_con">
+<li class="gall_nember">
+<p class="fz_16 lh_16 medium">2. 꽃가지 만들기</p>
+</li>
+<li class="gall_href">
+<a href="javascript:;">
+
+<p class="fz_17 lh_16 normal">42분</p>
+</a>
+</li>
+<li class="gall_datetime">
+<p class="fz_17 lh_16 normal"></p>
+</li>
+</ul>
+</li><li class="gall_li" style="width:100%;">
+<ul class="gall_con">
+<li class="gall_nember">
+<p class="fz_16 lh_16 medium">3. 틀에 꽃가지 연결하기</p>
+</li>
+<li class="gall_href">
+<a href="javascript:;">
+
+<p class="fz_17 lh_16 normal">18분</p>
+</a>
+</li>
+<li class="gall_datetime">
+<p class="fz_17 lh_16 normal"></p>
+</li>
+</ul>
+</li><li class="gall_li" style="width:100%;">
+<ul class="gall_con">
+<li class="gall_nember">
+<p class="fz_16 lh_16 medium">4. 스톤 붙이기</p>
+</li>
+<li class="gall_href">
+<a href="javascript:;">
+
+<p class="fz_17 lh_16 normal">7분</p>
+</a>
+</li>
+<li class="gall_datetime">
+<p class="fz_17 lh_16 normal"></p>
+</li>
+</ul>
+</li><li class="gall_li" style="width:100%;">
+<ul class="gall_con">
+<li class="gall_nember">
+<p class="fz_16 lh_16 medium">5. 마무리 및 본드 마감</p>
+</li>
+<li class="gall_href">
+<a href="javascript:;">
+
+<p class="fz_17 lh_16 normal">6분</p>
+</a>
+</li>
+<li class="gall_datetime">
+<p class="fz_17 lh_16 normal"></p>
+</li>
+</ul>
+</li>
+
+</ul>
+<div class="btn_fixed_top">
+</div>
+<!-- 페이지 -->
+<!-- 페이지 -->
+</form>
+</div><div class="" id="bo_gall">
+<div class="bo_fx">
+<!-- -->
+<table class="boardList">
+<colgroup>
+<col style="width:13%;"/>
+<col style="width:auto;"/>
+<col style="width:13%;"/>
+</colgroup>
+<thead>
+<tr>
+<th class="title02 fz_17 lh_16 medium" scope="col">처음이라 도구가 없다면 (추가 구성)</th>
+<th class="title03 fz_17 lh_16 medium" scope="col">가격</th>
+<th class="title04 fz_17 lh_16 medium" scope="col"><a href="https://forwardclinic.co.kr/bbs/board.php?bo_table=notice_event&amp;sop=and&amp;sst=wr_datetime&amp;sod=desc&amp;sfl=&amp;stx=&amp;sca=&amp;page=1"></a></th>
+</tr>
+</thead>
+</table>
+</div>
+<form id="fboardlist">
+
+
+
+
+
+
+<ul id="gall_ul">
+<li class="gall_li" style="width:100%;">
+<ul class="gall_con">
+<li class="gall_nember">
+<p class="fz_16 lh_16 medium">기본 재료 세트 (카파와이어 은색 / 금색)</p>
+</li>
+<li class="gall_href">
+<a href="javascript:;">
+
+<p class="fz_17 lh_16 normal">45,000원</p>
+</a>
+</li>
+<li class="gall_datetime">
+<p class="fz_17 lh_16 normal"></p>
+</li>
+</ul>
+</li><li class="gall_li" style="width:100%;">
+<ul class="gall_con">
+<li class="gall_nember">
+<p class="fz_16 lh_16 medium">스톤 세트 (프레시오사 일반형 · 고급형 +14,000원 · 오스트리아산 정품 +35,000원)</p>
+</li>
+<li class="gall_href">
+<a href="javascript:;">
+
+<p class="fz_17 lh_16 normal">28,000원부터</p>
+</a>
+</li>
+<li class="gall_datetime">
+<p class="fz_17 lh_16 normal"></p>
+</li>
+</ul>
+</li><li class="gall_li" style="width:100%;">
+<ul class="gall_con">
+<li class="gall_nember">
+<p class="fz_16 lh_16 medium">카파와이어 (실버 / 골드)</p>
+</li>
+<li class="gall_href">
+<a href="javascript:;">
+
+<p class="fz_17 lh_16 normal">11,000원</p>
+</a>
+</li>
+<li class="gall_datetime">
+<p class="fz_17 lh_16 normal"></p>
+</li>
+</ul>
+</li>
+
+</ul>
+<div class="btn_fixed_top">
+</div>
+<!-- 페이지 -->
+<!-- 페이지 -->
+</form>
+</div><div class="scar_wrap"><div class="scar01 con_inner"><div class="section section01" id="section01"><div class="cont01_w gs_reveal"><div class="cont03_cont">
+<div class="tx_bx02">
+<img alt="" src="assets/theme/forward/img/star_img002.png"/>
+<p>원데이 클래스</p>
+<h1 class="">결혼 준비 중이라면,<br/>직접 만든 선물 하나 어때요?</h1><p>내 본식, 친구 결혼 선물, 양가 어머님 선물까지. 작품 하나로 끝나는 원데이 클래스예요.</p>
+</div>
+<ul class="step_content_02"><li><a href="#"><img alt="" src="assets/theme/forward/img/step_content_02_img01.png"/><div>
+<h1>본식 티아라</h1>
+<p>내 본식에 쓰거나, 친구 결혼 선물로 만들어요<br/>50,000원</p>
+</div></a></li><li><a href="#"><img alt="" src="assets/theme/forward/img/step_content_02_img02_n.png"/><div>
+<h1>미니티아라</h1>
+<p>와이어 공예가 처음이라면 가볍게 이것부터<br/>10,000원</p>
+</div></a></li><li><a href="#"><img alt="" src="assets/theme/forward/img/step_content_02_img03.png"/><div>
+<h1>혼주 헤어콤</h1>
+<p>상견례나 본식 날, 양가 어머님께 드리는 선물<br/>10,000원</p>
+</div></a></li></ul>
+</div></div></div></div></div><div class="acne_wrap"><div class="acne01 con_inner"><div class="section section01" id="section01"><div class="cont01_w gs_reveal"><div class="mimi_bx">
+<p>[클라이언트 확인 필요: 원데이 진행 방식(온라인 VOD/오프라인) · 재료 포함 여부 · 결제처]</p>
+
+<img alt="" src="assets/theme/forward/img/mimi_bx_img02.png"/>
+</div></div></div></div></div><div class="anti-aging_wrap"><div class="anti-aging01 con_inner"><div class="section section01" id="section01"><div class="cont01_w gs_reveal">
+<div class="totototot">
+<h1>하나 만들어 보니 재밌었다면,<br/>이제 내 디자인을 만들어 볼 차례예요</h1>
+</div>
+<div class="cont01_cont">
+<div class="left">
+<img alt="" src="assets/theme/forward/img/anti-aging_img01.png"/>
+</div>
+<div class="right">
+<div class="tx_bx">
+
+
+<p>창작 기본과정에선 헤어핀부터 티아라까지, 도안 없이 내 디자인으로 만들어요.</p><div class="mv_txtx sortsmillgoudy">다음 단계</div>
+<a class="sub_btn" href="class-basic.html">창작 기본과정 보기</a></div>
 </div>
 </div>
-</section>
-<section class="contact-us fw-last" data-fw="acne/09_about_last" data-i="5">
-<div class="wrap">
-<h2>뭐부터 만들지<br/>고민된다면</h2>
-<p>어디에 쓸지, 언제까지 필요한지만 알려주세요. 맞는 클래스를 골라 드릴게요.</p>
-<div class="btn-row"><div class="cta-item"><a class="btn btn-primary" href="contact.html">1:1 상담 신청하기</a><span class="micro">카카오톡 채널로도 편하게 물어보실 수 있어요</span></div></div>
+
+</div></div></div></div><div class="scar_wrap"><div class="scar01 con_inner"><div class="section section01" id="section01"><div class="cont01_w gs_reveal"><div class="cont03_cont"><div class="tx_bx02">
+<img alt="" src="assets/theme/forward/img/star_img002.png"/>
+<p>FAQ</p>
+<h1 class="">자주 묻는 질문</h1><p></p>
+</div></div></div></div></div></div><div class="" id="bo_gall">
+<div class="bo_fx">
+<!-- -->
+<table class="boardList">
+<colgroup>
+<col style="width:13%;"/>
+<col style="width:auto;"/>
+<col style="width:13%;"/>
+</colgroup>
+<thead>
+<tr>
+<th class="title02 fz_17 lh_16 medium" scope="col">NO</th>
+<th class="title03 fz_17 lh_16 medium" scope="col">내용</th>
+<th class="title04 fz_17 lh_16 medium" scope="col"><a href="https://forwardclinic.co.kr/bbs/board.php?bo_table=notice_event&amp;sop=and&amp;sst=wr_datetime&amp;sod=desc&amp;sfl=&amp;stx=&amp;sca=&amp;page=1"></a></th>
+</tr>
+</thead>
+</table>
 </div>
-</section>
-</main>
-<footer class="ft"><div aria-hidden="true" class="fw-ftvideo"><video autoplay="" loop="" muted="" playsinline="" preload="auto" src="img/ft_video.mp4"></video></div>
-<div class="wrap">
-<div class="ft-top">
-<div>
-<a class="logo" href="index.html"><span class="mark"><i data-lucide="crown"></i></span>QUEENMAKER</a>
+<form id="fboardlist">
+
+
+
+
+
+
+<ul id="gall_ul">
+<li class="gall_li" style="width:100%;">
+<ul class="gall_con">
+<li class="gall_nember">
+<p class="fz_16 lh_16 medium">01</p>
+</li>
+<li class="gall_href">
+<a class="fw_acc" href="javascript:;">
+
+<p class="fz_17 lh_16 normal">무료 체험 클래스는 정말 무료인가요?</p>
+<p class="fz_17 lh_16 normal fw_ans" style="display:none;padding-top:14px;">강의는 무료이고 수강 기간도 무제한이에요. 별꽃 헤어피스 재료(35,500원)만 따로 사면 돼요. 도구가 없으면 기본 재료 세트를 함께 고를 수 있어요.</p></a>
+</li>
+<li class="gall_datetime">
+<p class="fz_17 lh_16 normal"></p>
+</li>
+</ul>
+</li><li class="gall_li" style="width:100%;">
+<ul class="gall_con">
+<li class="gall_nember">
+<p class="fz_16 lh_16 medium">02</p>
+</li>
+<li class="gall_href">
+<a class="fw_acc" href="javascript:;">
+
+<p class="fz_17 lh_16 normal">처음 해보는데 따라갈 수 있을까요?</p>
+<p class="fz_17 lh_16 normal fw_ans" style="display:none;padding-top:14px;">원데이와 무료 강의는 처음 하는 분 기준으로 만들었어요. 막히면 단톡방에 물어보면 돼요.</p></a>
+</li>
+<li class="gall_datetime">
+<p class="fz_17 lh_16 normal"></p>
+</li>
+</ul>
+</li><li class="gall_li" style="width:100%;">
+<ul class="gall_con">
+<li class="gall_nember">
+<p class="fz_16 lh_16 medium">03</p>
+</li>
+<li class="gall_href">
+<a class="fw_acc" href="javascript:;">
+
+<p class="fz_17 lh_16 normal">결혼 날짜가 얼마 남지 않았어요.</p>
+<p class="fz_17 lh_16 normal fw_ans" style="display:none;padding-top:14px;">[클라이언트 확인 필요: 키트 배송 기간 · 제작 소요 시간 안내]</p></a>
+</li>
+<li class="gall_datetime">
+<p class="fz_17 lh_16 normal"></p>
+</li>
+</ul>
+</li>
+
+</ul>
+<div class="btn_fixed_top">
+</div>
+<!-- 페이지 -->
+<!-- 페이지 -->
+</form>
+</div><div class="acne_wrap"><div class="about_last">
+<div class="tx_bx">
+<h1><strong>뭐부터 만들지<br/>고민된다면</strong></h1>
+<h2 class="sortsmillgoudy">어디에 쓸지, 언제까지 필요한지만 알려주세요. 맞는 클래스를 골라 드릴게요.</h2>
+
+<a class="sub_btn" href="contact.html">1:1 상담 신청하기</a><p>카카오톡 채널로도 편하게 물어보실 수 있어요</p></div>
+</div></div>
+
+<script>
+	let players = [];
+
+	function onYouTubeIframeAPIReady() {
+		const ytVideos = document.querySelectorAll('.yt-video');
+
+		ytVideos.forEach((el, index) => {
+			players[index] = new YT.Player(el, {
+				videoId: el.dataset.id,
+				events: {
+					'onStateChange': (e) => onPlayerStateChange(e, index)
+				},
+				playerVars: {
+					rel: 0,
+					modestbranding: 1,
+					playsinline: 1
+				}
+			});
+		});
+	}
+
+	function onPlayerStateChange(event, currentIndex) {
+		if (event.data == YT.PlayerState.PLAYING) {
+			players.forEach((player, idx) => {
+				if (idx !== currentIndex) {
+					player.pauseVideo();
+				}
+			});
+		}
+	}
+$(function () {
+	$(".sub_fix_w a").click(function () {
+		const ccc = $(this).attr("show_img");
+		$(".sub_fix_w a").removeClass("on");
+		$(this).addClass("on");
+		$(".onbox").removeClass("show");
+		$("." + ccc).addClass("show");
+
+	});
+	var sliderThumbs = new Swiper('.re03_swcont_theme', {
+		slidesPerView: '4',
+		speed: 1000,
+		//loop: true,
+		autoplay: {
+			delay: 5000,
+			disableOnInteraction: false,
+		},
+	});
+	var mySwiper011 = new Swiper('.re03_swcont01', {
+		slidesPerView: '1',
+		centeredSlides: true,
+		speed: 1000,
+		loop:true,
+		autoplay: {
+			delay: 5000,
+			disableOnInteraction: false,
+		},
+		pagination: {
+			el: '.swiper-pagination1',
+			clickable: true,
+			renderBullet: function (index, className) {
+				return '<div class="' + className + '"><p>' + '<span></span>' + '</p></div>';
+			}
+		},
+		navigation: {
+			nextEl: ".swiper-button-next.re02_next",
+			prevEl: ".swiper-button-prev.re02_prev",
+		},
+		breakpoints: {
+			768: {
+				spaceBetween: 0,
+				effect: 'fade',
+			}
+		},
+		thumbs: { 
+			swiper: sliderThumbs 
+		}
+	});
+	var mySwiper022 = new Swiper('.youtu_wr', {
+	  slidesPerView: 'auto',
+	  speed: 1000,
+	  spaceBetween: 20,                
+	  autoplay: { delay: 5000 },
+	  scrollbar: { el: '.re06_swiper-scrollbar', draggable: true },
+	  preventClicks: false,
+	  touchStartPreventDefault: false,
+	  passiveListeners: false,
+	  breakpoints: { 768: { slidesPerView: 4 } },
+	  on: {
+		touchStart() {
+		  document
+			.querySelectorAll('.youtu_wr .swiper-slide.iframe-active')
+			.forEach(el => el.classList.remove('iframe-active'));
+		},
+		click(swiper, event) {
+		  const slide = event.target.closest('.swiper-slide');
+		  if (!slide) return;
+		  document
+			.querySelectorAll('.youtu_wr .swiper-slide')
+			.forEach(el => { if (el !== slide) el.classList.remove('iframe-active'); });
+		  slide.classList.add('iframe-active');
+		}
+	  }
+	});
+
+	const commonBlogSwiper = new Swiper('.common_blog_sect', {
+		slidesPerView: 'auto',
+		speed: 1000,
+		spaceBetween: 0,                // ← 오타 수정!
+		autoplay: { delay: 5000 },
+		scrollbar: { el: '.common_blog_sect-scrollbar', draggable: true },
+		breakpoints: { 481: { spaceBetween: 37 } },
+	});
+});
+	$(function () {
+	  const params = new URLSearchParams(window.location.search);
+	  const tabClass = params.get("tab");
+
+	  if (tabClass) {
+		const $targetTab = $('.sub_fix_w a[show_img="' + tabClass + '"]');
+		if ($targetTab.length > 0) {
+		  $targetTab.trigger("click");
+		  const offsetTop = $("." + tabClass).offset().top - 300;
+		  $("html, body").animate({ scrollTop: offsetTop }, 500);
+		}
+	  }
+	});
+
+</script>
+<style>
+  .quick_fixed { z-index: 999; display: flex; flex-direction: column; align-items: flex-end; position: fixed; right: 4.2708vw; bottom: 5%; font-family: "Pretendard-SemiBold"; pointer-events: none; }
+  .quick_fixed_mo { top: 63%; }
+  .quick_fixed .quick_list { overflow: hidden; pointer-events: none; }
+  .quick_fixed .quick_list > li { opacity: 0; transform: translateY(50px); transition: all 0.3s ease-in-out; width: 9.313rem; height: 2.438rem; }
+  /* .quick_fixed .quick_list > li:nth-child(1) { transition-delay: 0.5s }
+  .quick_fixed .quick_list > li:nth-child(2) { transition-delay: 0.4s }
+  .quick_fixed .quick_list > li:nth-child(3) { transition-delay: 0.3s }
+  .quick_fixed .quick_list > li:nth-child(4) { transition-delay: 0.2s }
+  .quick_fixed .quick_list > li:nth-child(5) { transition-delay: 0.1s } */
+  .quick_fixed .quick_list > li:nth-child(1) { transition-delay: 0.4s }
+  .quick_fixed .quick_list > li:nth-child(2) { transition-delay: 0.3s }
+  .quick_fixed .quick_list > li:nth-child(3) { transition-delay: 0.2s }
+  .quick_fixed .quick_list > li:nth-child(4) { transition-delay: 0.1s }
+  .quick_fixed.open .quick_list > li { opacity: 1; transform: translateY(0); }
+  .quick_fixed .quick_list > li:not(:last-child) { margin-bottom: 0.563rem; }
+  .quick_fixed .quick_link { display: flex; align-items: center; gap: 0.313rem; transition: all 0.3s ease-in-out; width: 100%; height: 100%; padding: 0 1rem 0; background: rgba(255, 255, 255, 0.5); border: 1px solid #a0bade; border-radius: 1.23rem; font-size: 0.875rem; color: #000; pointer-events: none; }
+  .quick_fixed.open .quick_list,
+  .quick_fixed.open .quick_link { pointer-events: auto; }
+  .quick_fixed .quick_link .quick_link_iconWrap { display: flex; justify-content: center; min-width: 1.5rem; }
+  .quick_wrap .quick_open_btn { position: relative; border: none; background: transparent; cursor: pointer; pointer-events: auto; width: 100%; height: 100%; }
+
+  .quick_wrap .quick_img_bot,
+  .quick_wrap .quick_img,
+  .quick_wrap .quick_text_bot,
+  .quick_wrap .quick_text { position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%) rotate(0); }
+  .quick_open_btn .quick_img_bot,
+  .quick_open_btn .quick_text_bot,
+  .quick_wrap.top .quick_img,
+  .quick_wrap.top .quick_text { opacity: 0; transition: opacity 0.5s linear; }
+
+  .quick_wrap .quick_img_bot { width: 0.813rem; }
+  .quick_wrap .quick_img { width: 2.313rem; }
+
+  .quick_wrap.top .quick_img_bot,
+  .quick_wrap.top .quick_text_bot { opacity: 1; }
+  .quick_wrap.open .quick_open_btn { pointer-events: auto; }
+
+  .btn_wrap .quick_act_box { overflow: hidden; --rotate-progress: 0; position: absolute; left: 0; bottom: 0; width: 100%; height: calc(1% * var(--rotate-progress)); pointer-events: none; }
+  .btn_wrap .quick_act_box .imgBox { position: absolute; bottom: 0; left: 0; width: 8.875rem; height: 8.875rem; }
+
+  .btn_wrap { display: flex; flex-direction: column; align-items: center; position: relative; right: -2.5rem; width: 8.875rem; aspect-ratio: 100 / 100; margin: 1.25rem 0 0 0; }
+  .quick_top_btn { margin-top: 1.563rem; padding: 0; border: none; background: none; pointer-events: auto; }
+  .quick_top_btn img { width: 1.25rem; }
+	footer {position: relative;}
+	footer video{position: absolute;z-index:0;width:100%;height:68%;object-fit: fill;}
+	.rection06 .right .location_cont .location_ul.loca_ul01 .location_li p.date{display: flex;align-items: center;width: 238px;justify-content: space-between;}
+  @media (max-width: 480px) {
+    .btn_wrap { width: 9.538rem; right: -2.3rem; }
+    .btn_wrap .quick_act_box .imgBox { width: 9.538rem; height: 9.538rem; }
+    .quick_wrap .quick_text,
+    .quick_wrap .quick_text_bot { width: 9.538rem; }
+    .quick_wrap .quick_img { width: 2.615rem; }
+    .quick_wrap .quick_img_bot { width: 1rem; }
+	.rection06 .right .location_cont .location_ul.loca_ul01 .location_li p.date{width: 43.5vw;}
+  }
+
+  @media (max-width: 768px) {
+    footer video{display:none}
+  }
+  @media (max-width: 800px) {
+    .quick_fixed .event {display: block;}
+    /* .quick_fixed { top: 51%; } */
+    .quick_fixed .quick_list > li:nth-child(1) { transition-delay: 0.3s; }
+    .quick_fixed .quick_list > li:nth-child(2) { transition-delay: 0.2s; }
+    .quick_fixed .quick_list > li:nth-child(3) { transition-delay: 0.1s; margin-bottom: 0.75rem; }
+  }
+</style>
+<footer id="footer">
+<video autoplay="" controlslist="nodownload" loop="" muted="" playsinline="" preload="auto" webkit-playsinline="">
+<source src="assets/theme/forward/video/ft_video.mp4" type="video/mp4"/>
+</video>
+<div class="rection06">
+<div class="scc suit">
+<div class="left">
+<div class="location_01 tx_bx">
+<h1 class="location_sub"><img alt="" src="assets/theme/forward/img/ft_star.png"/><small>주소</small></h1>
+<p>서울특별시 광진구 동일로38길 15, 1층(군자동)</p>
+<ul>
+<li class="location_li map_data">
+<a class="naver" href="https://www.instagram.com/queenmaker_official/" target="_blank"><span></span>인스타그램</a>
+<a class="kakao" href="https://www.youtube.com/@%ED%80%B8%EB%A9%94%EC%9D%B4%EC%BB%A4_%ED%8B%B0%EC%95%84%EB%9D%BC%EA%B3%B5%EB%B0%A9" target="_blank"><span></span>유튜브</a>
+<a class="tmap" href="javascript:;" target="_blank"><span></span>카카오 채널</a>
+</li>
+</ul>
+</div>
+<div class="location_02 tx_bx pc_cont_768">
+<a class="ft_logo" href="index.html"><img alt="" src="assets/theme/forward/img/ft_logo.png"/></a>
+<ul>
+<li class="location_li content_ww"><a class="" href="javascript:;">이용약관</a><a class="" href="javascript:;">개인정보처리방침</a><a class="" href="javascript:;">환불 및 취소 규정</a><a class="" href="javascript:;">이메일 무단수집거부</a></li>
+</ul>
+<div class="loc_tx">퀸메이커(QUEENMAKER)  |  대표 구효은  |  사업자등록번호 473-56-00734<br/>통신판매업신고 2023-서울종로-1586 [클라이언트 확인 필요: 광진구 이전에 따른 변경신고 여부]<br/>서울특별시 광진구 동일로38길 15, 1층(군자동)  |  이메일 [클라이언트 확인 필요: 문의 이메일]  |  개인정보관리책임자 [클라이언트 확인 필요: 책임자명]</div>
+</div>
+</div>
+<div class="right">
+<div class="location_cont location_cont011">
+<p class="location_sub"><img alt="" src="assets/theme/forward/img/ft_star.png"/><small>전화</small></p>
+<h3>[클라이언트 확인 필요: 대표번호]</h3>
+</div>
+<div class="location_cont location_cont01">
+<p class="location_sub"><img alt="" src="assets/theme/forward/img/ft_star.png"/><small>상담 운영 시간</small></p>
+<div class="lo_last_c">
+
+<p class="description">[클라이언트 확인 필요: 상담 운영 시간]</p>
+</div>
+<div class="copy pc_cont_768">Copyright © 2026 QUEENMAKER. All Rights Reserved.</div>
+</div>
+</div>
+<style>
+</style>
+<div class="bottom m_cont_768">
+<div class="location_02 tx_bx m_cont_768">
+<a class="sortsmillgoudy" href="javascript:;">
 <p>와이어로 만드는 웨딩 액세서리,<br/>디자인부터 판매까지 배우는 곳</p>
+</a>
+<ul>
+<li class="location_li content_ww"><a class="" href="javascript:;">이용약관</a><a class="" href="javascript:;">개인정보처리방침</a><a class="" href="javascript:;">환불 및 취소 규정</a><a class="" href="javascript:;">이메일 무단수집거부</a></li>
+</ul>
+<div class="loc_tx">퀸메이커(QUEENMAKER)  |  대표 구효은  |  사업자등록번호 473-56-00734<br/>통신판매업신고 2023-서울종로-1586 [클라이언트 확인 필요: 광진구 이전에 따른 변경신고 여부]<br/>서울특별시 광진구 동일로38길 15, 1층(군자동)  |  이메일 [클라이언트 확인 필요: 문의 이메일]  |  개인정보관리책임자 [클라이언트 확인 필요: 책임자명]</div>
+<div class="copy m_cont_768">Copyright © 2026 QUEENMAKER. All Rights Reserved.</div>
 </div>
-<div><h5>브랜드</h5><ul><li><a href="about.html">브랜드 소개</a></li></ul></div>
-<div><h5>클래스</h5><ul><li><a href="class-basic.html">창작 기본과정</a></li><li><a href="class-rivet.html">리벳 티아라 창작과정</a></li><li><a href="class-oneday.html">원데이 · 무료 클래스</a></li></ul></div>
-<div><h5>Store</h5><ul><li><a href="store-kit.html">강의 재료 키트</a></li><li><a href="store-basic.html">기본 재료</a></li><li><a href="store-materials.html">전문가 재료</a></li></ul></div>
-<div><h5>메종아르벨</h5><ul><li><a href="maison.html">입점 프로그램</a></li><li><a href="https://maisonarbel.com" rel="noopener" target="_blank">메종아르벨 바로가기</a></li></ul></div>
-<div><h5>고객센터</h5><ul><li><a href="notice.html">공지사항</a></li><li><a href="faq.html">자주 묻는 질문</a></li><li><a href="contact.html">1:1 상담</a></li><li><span class="ck">[클라이언트 확인 필요: 상담 운영 시간]</span></li></ul></div>
-</div>
-<div class="ft-legal"><a href="#">이용약관</a><a href="#">개인정보처리방침</a><a href="#">환불 및 취소 규정</a><a href="#">이메일 무단수집거부</a></div>
-<div class="ft-info">
-<span><b>상호</b>퀸메이커(QUEENMAKER)</span>
-<span><b>대표</b>구효은</span>
-<span><b>사업자등록번호</b>473-56-00734</span>
-<span><b>통신판매업신고</b>2023-서울종로-1586 <span class="ck">[클라이언트 확인 필요: 광진구 이전에 따른 변경신고 여부]</span></span>
-<span><b>주소</b>서울특별시 광진구 동일로38길 15, 1층(군자동)</span>
-<span><b>전화</b><span class="ck">[클라이언트 확인 필요: 대표번호]</span></span>
-<span><b>이메일</b><span class="ck">[클라이언트 확인 필요: 문의 이메일]</span></span>
-<span><b>개인정보관리책임자</b><span class="ck">[클라이언트 확인 필요: 책임자명]</span></span>
-</div>
-<div class="ft-bottom">
-<span>Copyright © 2026 QUEENMAKER. All Rights Reserved.</span>
-<div class="sns">
-<a aria-label="Instagram" href="https://www.instagram.com/queenmaker_official/" rel="noopener" target="_blank"><i data-lucide="instagram"></i></a>
-<a aria-label="YouTube" href="#"><i data-lucide="youtube"></i></a>
-<a aria-label="카카오 채널" href="#"><i data-lucide="message-circle"></i></a>
-<a aria-label="블로그" href="#"><i data-lucide="pen-line"></i></a>
 </div>
 </div>
 </div>
 </footer>
-<div class="quick">
-<a href="contact.html"><i data-lucide="headphones"></i>상담</a>
-<a aria-label="카카오 채널" href="#"><i data-lucide="message-circle"></i>카톡</a>
-<a aria-label="인스타그램" href="https://www.instagram.com/queenmaker_official/" rel="noopener" target="_blank"><i data-lucide="instagram"></i>인스타</a>
-<a aria-label="유튜브" href="https://www.youtube.com/@%ED%80%B8%EB%A9%94%EC%9D%B4%EC%BB%A4_%ED%8B%B0%EC%95%84%EB%9D%BC%EA%B3%B5%EB%B0%A9" rel="noopener" target="_blank"><i data-lucide="youtube"></i>유튜브</a>
+<div class="quick_wrap" id="quick">
+<div class="quick_btn_wrap">
+<button class="quick_btn" id="q_btn">
+<div class="open_btn">
+<div class="bounce1"></div>
+<div class="bounce2"></div>
+<div class="bounce3"></div>
 </div>
-<button aria-label="맨 위로" class="totop">TOP</button>
-<script>
-lucide.createIcons();
-// header shrink + top button
-const nav=document.querySelector('.nav'),top_=document.querySelector('.totop');
-addEventListener('scroll',()=>{const y=scrollY;nav&&nav.classList.toggle('shrink',y>40);top_&&top_.classList.toggle('show',y>600)});
-top_&&top_.addEventListener('click',()=>scrollTo({top:0,behavior:'smooth'}));
-// mobile nav
-document.querySelectorAll('[data-mnav]').forEach(b=>b.addEventListener('click',()=>document.querySelector('.mnav').classList.toggle('open')));
-// hero slider
-document.querySelectorAll('.hero').forEach(h=>{
-  const s=[...h.querySelectorAll('.slide')],t=[...h.querySelectorAll('.hero-tabs button')];let i=0,timer;
-  const go=n=>{i=(n+s.length)%s.length;s.forEach((e,k)=>e.classList.toggle('active',k===i));t.forEach((e,k)=>e.classList.toggle('active',k===i));};
-  const auto=()=>{clearInterval(timer);timer=setInterval(()=>go(i+1),5000)};
-  t.forEach((b,k)=>b.addEventListener('click',()=>{go(k);auto()}));
-  h.querySelector('.slider-prev')?.addEventListener('click',()=>{go(i-1);auto()});
-  h.querySelector('.slider-next')?.addEventListener('click',()=>{go(i+1);auto()});
-  go(0);auto();
-});
-// accordion
-document.querySelectorAll('.acc-q').forEach(q=>q.addEventListener('click',()=>q.parentElement.classList.toggle('open')));
-// tabs
-document.querySelectorAll('[data-tabs]').forEach(g=>{
-  const btns=[...g.querySelectorAll('.tabs button')],ps=[...g.querySelectorAll('.panel')];
-  btns.forEach((b,k)=>b.addEventListener('click',()=>{btns.forEach(x=>x.classList.remove('on'));b.classList.add('on');
-    if(ps.length>1){ps.forEach(x=>x.classList.remove('on'));(ps[k]||ps[0]).classList.add('on')}}));
-});
-// carousel
-document.querySelectorAll('.car-wrap').forEach(w=>{const c=w.querySelector('.car');
-  w.querySelector('[data-prev]')?.addEventListener('click',()=>c.scrollBy({left:-364,behavior:'smooth'}));
-  w.querySelector('[data-next]')?.addEventListener('click',()=>c.scrollBy({left:364,behavior:'smooth'}));});
+</button>
+<div class="quick_btn topBtn_wrap">
+<button class="top_btn">
+<img alt="" src="assets/theme/forward/img/top_btn.png"/>
+</button>
+</div>
+</div>
+<div class="quick_menu_wrap" id="quick_menu_wrap">
+<ul class="quick_menu">
+<li class="quick_menu_list quick_menu_li_online">
+<a class="tel_btn" href="contact.html">
+<p class="normal pc_flex_768"><i class="quick_icon q_online"></i> 상담</p>
+<i class="q_online m_quick_icon"></i>
+</a>
+</li>
+<li class="quick_menu_list quick_menu_li_kakao">
+<a href="javascript:;">
+<p class="normal pc_flex_768"><i class="quick_icon q_kakao"></i> 카톡</p>
+<i class="q_kakao m_quick_icon"></i>
+</a>
+</li>
 
-// forward: 비주얼 섹션이 없는 페이지는 처음부터 흰 헤더
-(function(){const f=document.querySelector('main>section');const n=document.querySelector('.nav');
-if(f&&!/fw-(main|subvisual|pagehead)/.test(f.className)&&n){n.classList.add('shrink');addEventListener('scroll',()=>n.classList.add('shrink'))}})();
+<li class="quick_menu_list quick_menu_li_youtube">
+<a href="https://www.youtube.com/@%ED%80%B8%EB%A9%94%EC%9D%B4%EC%BB%A4_%ED%8B%B0%EC%95%84%EB%9D%BC%EA%B3%B5%EB%B0%A9" target="_blank">
+<p class="normal pc_flex_768"><i class="quick_icon q_youtube"></i> 유튜브</p>
+<i class="q_youtube m_quick_icon"></i>
+</a>
+</li>
+<li class="quick_menu_list quick_menu_li_insta">
+<a href="https://www.instagram.com/queenmaker_official/" target="_blank">
+<p class="normal pc_flex_768"><i class="quick_icon q_insta"></i> 인스타</p>
+<i class="q_insta m_quick_icon"></i>
+</a>
+</li>
+<!-- <li class="quick_menu_list quick_menu_li_naver">
+              <a href="javascript:void(0);">
+                  <p class="normal"><i class="m_quick_icon q_naver"></i> 네이버예약</p>
+                  <i class="quick_icon q_naver"></i>
+              </a>
+          </li> -->
+</ul>
+</div>
+</div>
+<script src="assets/_ext/cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+<!-- //quick-menu -->
+<script src="assets/theme/forward/plugins/gsap/gsap.min.js"></script>
+<script src="assets/theme/forward/plugins/gsap/ScrollTrigger.min.js"></script>
+<script src="assets/theme/forward/plugins/gsap/ScrollToPlugin.min.js"></script>
+<script src="assets/theme/forward/plugins/swiper/swiper-bundle.min.js"></script>
+<script src="assets/theme/forward/plugins/countUp.min.js"></script>
+<script src="assets/theme/forward/plugins/noframework.waypoints.min.js"></script>
+<script src="assets/_ext/unpkg.com/lenis@1.2.3/dist/lenis.min.js"></script>
+<script src="assets/theme/forward/js/common.js"></script>
+<script src="assets/theme/forward/js/scroll_sub.js"></script>
+<script src="assets/theme/forward/js/sub.js"></script>
+<script>
+	AOS.init();
+
 </script>
-</body>
+<script>
+$(function() {
+    // 폰트 리사이즈 쿠키있으면 실행
+    font_resize("container", get_cookie("ck_font_resize_rmv_class"), get_cookie("ck_font_resize_add_class"));
+});
+</script>
+<!-- ie6,7에서 사이드뷰가 게시판 목록에서 아래 사이드뷰에 가려지는 현상 수정 -->
+<!--[if lte IE 7]>
+<script>
+$(function() {
+    var $sv_use = $(".sv_use");
+    var count = $sv_use.length;
+
+    $sv_use.each(function() {
+        $(this).css("z-index", count);
+        $(this).css("position", "relative");
+        count = count - 1;
+    });
+});
+</script>
+<![endif]-->
+</div><script>$(document).on('click','a.fw_acc',function(){$(this).find('.fw_ans').slideToggle(250);});</script></body>
 </html>

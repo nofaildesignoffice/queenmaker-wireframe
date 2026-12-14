@@ -1,0 +1,43 @@
+/*
+ * The Typekit service used to deliver this font or fonts for use on websites
+ * is provided by Adobe and is subject to these Terms of Use
+ * http://www.adobe.com/products/eulas/tou_typekit. For font license
+ * information, see the list below.
+ *
+ * myriad-pro:
+ *   - http://typekit.com/eulas/00000000000000000001709e
+ *   - http://typekit.com/eulas/000000000000000000017098
+ *   - http://typekit.com/eulas/00000000000000000001709a
+ *   - http://typekit.com/eulas/00000000000000000001709c
+ *
+ * © 2009-2026 Adobe Systems Incorporated. All Rights Reserved.
+ */
+/*{"last_published":"2023-06-12 02:53:51 UTC"}*/
+
+@import url("../p.typekit.net/p.css");
+
+@font-face {
+font-family:"myriad-pro";
+src:url("af/1b1b1e/00000000000000000001709e/27/l") format("woff2"),url("af/1b1b1e/00000000000000000001709e/27/d") format("woff"),url("af/1b1b1e/00000000000000000001709e/27/a") format("opentype");
+font-display:auto;font-style:normal;font-weight:700;font-stretch:normal;
+}
+
+@font-face {
+font-family:"myriad-pro";
+src:url("af/c630c3/000000000000000000017098/27/l") format("woff2"),url("af/c630c3/000000000000000000017098/27/d") format("woff"),url("af/c630c3/000000000000000000017098/27/a") format("opentype");
+font-display:auto;font-style:normal;font-weight:300;font-stretch:normal;
+}
+
+@font-face {
+font-family:"myriad-pro";
+src:url("af/cafa63/00000000000000000001709a/27/l") format("woff2"),url("af/cafa63/00000000000000000001709a/27/d") format("woff"),url("af/cafa63/00000000000000000001709a/27/a") format("opentype");
+font-display:auto;font-style:normal;font-weight:400;font-stretch:normal;
+}
+
+@font-face {
+font-family:"myriad-pro";
+src:url("af/80c5d0/00000000000000000001709c/27/l") format("woff2"),url("af/80c5d0/00000000000000000001709c/27/d") format("woff"),url("af/80c5d0/00000000000000000001709c/27/a") format("opentype");
+font-display:auto;font-style:normal;font-weight:600;font-stretch:normal;
+}
+
+.tk-myriad-pro { font-family: "myriad-pro",sans-serif; }
