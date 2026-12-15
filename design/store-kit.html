@@ -94,9 +94,24 @@ var g5_cookie_domain = "";
 <script src="assets/js/common.js"></script>
 <script src="assets/js/wrest.js"></script>
 <script src="assets/js/placeholders.min.js"></script>
-<style id="qm-img">:root{--swiper-theme-color:#e27384}
+<link href="assets/qm/gnb/qm-gnb.css" id="qm-gnb-css" rel="stylesheet"/><style id="qm-img">:root{--swiper-theme-color:#e27384}
 body .solu_content02 .right{background-image:url("assets/qm/solu_content02_qm.png")}</style></head>
-<body>
+<body><header class="qm-hd" data-hero="light" id="qm_hd">
+<a class="qm-hd__logo" href="index.html">
+<img alt="QUEENMAKER 퀸메이커 홈" height="52" src="assets/qm/qm_logo_color.png" width="468"/>
+<img alt="" aria-hidden="true" class="qm-hd__logo-wh" height="54" src="assets/qm/qm_logo_white.png" width="483"/>
+</a>
+<nav aria-label="주 메뉴" class="qm-gnb"><ul><li><a href="about.html">브랜드</a></li><li><a href="class-basic.html">클래스</a></li><li><a class="is-active" href="store-kit.html">Store</a></li><li><a href="maison.html">메종아르벨</a></li><li><a href="notice.html">고객센터</a></li></ul></nav>
+<button aria-controls="qm_gnb_menu" aria-expanded="false" aria-label="메뉴 열기" class="qm-burger" id="qm_burger" type="button">
+<span class="bars" id="qm_bar1"></span><span class="bars" id="qm_bar2"></span><span class="bars" id="qm_bar3"></span>
+</button>
+</header>
+<nav aria-hidden="true" data-lenis-prevent="" id="qm_gnb_menu">
+<div class="gnb-menu-inner">
+<div class="gnb-menu-top"></div>
+<div class="gnb-menu-body"><section class="gnb-menu-col"><h2 class="gnb-col-title">브랜드</h2><ul class="gnb-col-links"><li><a href="about.html">브랜드 소개</a></li></ul></section><section class="gnb-menu-col"><h2 class="gnb-col-title">클래스</h2><ul class="gnb-col-links"><li><a href="class-basic.html">창작 기본과정</a></li><li><a href="class-rivet.html">리벳 티아라 창작과정</a></li><li><a href="class-oneday.html">원데이 · 무료 클래스</a></li></ul></section><section class="gnb-menu-col on"><h2 class="gnb-col-title">Store</h2><ul class="gnb-col-links"><li><a href="store-kit.html">강의 재료 키트</a></li><li><a href="store-basic.html">기본 재료</a></li><li><a href="store-materials.html">전문가 재료</a></li></ul></section><section class="gnb-menu-col"><h2 class="gnb-col-title">메종아르벨</h2><ul class="gnb-col-links"><li><a href="maison.html">입점 프로그램</a></li><li><a href="https://maisonarbel.com" rel="noopener" target="_blank">메종아르벨 바로가기</a></li></ul></section><section class="gnb-menu-col"><h2 class="gnb-col-title">고객센터</h2><ul class="gnb-col-links"><li><a href="notice.html">공지사항</a></li><li><a href="faq.html">자주 묻는 질문</a></li><li><a href="contact.html">1:1 상담</a></li></ul></section></div>
+</div>
+</nav>
 <header class="main-header header" id="header">
 <a class="header_tel tel_btn mo_cont_768" href="contact.html">
 <img alt="" class="header_tel off" src="assets/theme/forward/img/icon_header_tel_on.png"/>
@@ -1388,5 +1403,5 @@ $(function() {
 });
 </script>
 <![endif]-->
-</div></body>
+</div><script id="qm-gnb-js" src="assets/qm/gnb/qm-gnb.js"></script></body>
 </html>
