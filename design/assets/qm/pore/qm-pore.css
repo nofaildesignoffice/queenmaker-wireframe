@@ -1,0 +1,36 @@
+.qm-pore{display:flex;flex-direction:column;gap:80px;width:100%;padding:140px 0;background-color:#fafafa;overflow:hidden;box-sizing:border-box}
+.qm-pore *{box-sizing:border-box}
+.qm-pore .inner-btm{width:92%;max-width:1600px;margin-inline:auto}
+.qm-pore .step-slider{width:100%;overflow:visible}
+.qm-pore .step-slider .slick-list{margin:0 -20px;overflow:visible}
+.qm-pore .step-slider .slick-slide{padding:0 20px;box-sizing:border-box}
+.qm-pore .step-slider .item{display:flex!important;align-items:start;gap:56px;width:fit-content;padding:48px 70px}
+.qm-pore .step-slider .item .text-cont{display:flex;flex-direction:column;gap:12px}
+.qm-pore .step-slider .item .text-cont .num{margin-bottom:84px;font-family:"TiemposFine", 'QM Pretendard', serif;font-size:min(5.9vw,24px);color:#26211f}
+.qm-pore .step-slider .item .text-cont h4{margin:0;font-family:'QM Pretendard', serif;font-size:min(6.4vw,26px);font-weight:700;color:#26211f}
+.qm-pore .step-slider .item .text-cont .sub{font-family:'QM Pretendard', serif;font-size:min(4.8vw,20px);font-weight:600;color:#222222}
+.qm-pore .step-slider .item .text-cont .info{margin:0;max-width:360px;font-family:'QM Pretendard', serif;font-size:min(4.3vw,18px);font-weight:400;line-height:34px;color:#666666;word-break:keep-all}
+.qm-pore .step-slider .item img{display:block;width:282px;aspect-ratio:282/386;border-radius:10px;object-fit:cover}
+.qm-pore .step-slider:not(.slick-initialized){display:flex;overflow:hidden}
+.qm-pore .step-slider .slick-dots{display:none}
+@media (max-width:1024px){
+  .qm-pore{gap:40px;padding:80px 5%}
+  .qm-pore .inner-btm{width:100%}
+  .qm-pore .step-slider{display:flex;flex-direction:column;gap:20px}
+  .qm-pore .step-slider .slick-list{margin:0;padding:0 20px!important}
+  .qm-pore .step-slider .slick-track{display:flex;align-items:stretch}
+  .qm-pore .step-slider .slick-slide{height:auto}
+  .qm-pore .step-slider .slick-slide>div{height:100%}
+  .qm-pore .step-slider .item{display:flex;flex-direction:column;justify-content:space-between;align-items:flex-start;gap:20px;padding:15px;height:100%;width:100%}
+  .qm-pore .step-slider .item img{width:100%;aspect-ratio:16/9;object-fit:cover}
+  .qm-pore .step-slider .item .text-cont .num{margin-bottom:0}
+  .qm-pore .step-slider .item .text-cont .info{font-size:min(3.7vw,16px)}
+  .qm-pore .step-slider .slick-dots{display:flex;justify-content:center;align-items:center;gap:8px;margin:24px 0 0;padding:0;list-style:none}
+  .qm-pore .step-slider .slick-dots li{width:8px;height:8px}
+  .qm-pore .step-slider .slick-dots li button{display:block;width:100%;height:100%;padding:0;border:none;border-radius:50%;background-color:#d6d6d6;font-size:0;text-indent:-9999px;cursor:pointer;transition:background-color .3s}
+  .qm-pore .step-slider .slick-dots li.slick-active button{background-color:#231815}
+}
+/* cellpark animation.css .reveal-up */
+.qm-pore.reveal-up{opacity:0;animation-duration:1s;animation-timing-function:ease-out;animation-fill-mode:forwards}
+.qm-pore.reveal-up.active{animation-name:qmSlideUpFade}
+@keyframes qmSlideUpFade{from{opacity:0;transform:translateY(50px)}to{opacity:1;transform:translateY(0)}}

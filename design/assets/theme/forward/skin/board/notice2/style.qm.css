@@ -1,7 +1,7 @@
 @charset "utf-8";
 
 
-.sub6_1_top_view_bg { background: url("img/sub6_1_top_img01.png") 50% 100%/ cover no-repeat; }
+.sub6_1_top_view_bg { background: url("img/sub6_1_top_img01.webp") 50% 100%/ cover no-repeat; }
 .sub6_1_top_view_bg + .sub_top_text { color: #151515;}
 .sub6_1_top_view_bg + .sub_titlebox > .txt02 { font-weight: 500; font-size: 1.125rem;}
 .sub6_1_top_view_bg + .sub_titlebox > .txt02 + .txt01 { margin-top: 2rem;}

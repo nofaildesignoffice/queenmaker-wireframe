@@ -1037,7 +1037,7 @@ label {
 
 
 /* rection06*/
-.rection06{/* background: url("../img/re06_bg.png") 50% 50% / cover no-repeat; */width:100%;height:1023px;background:#060606;}
+.rection06{/* background: url("../img/re06_bg.webp") 50% 50% / cover no-repeat; */width:100%;height:1023px;background:#060606;}
 .rection06 .scc{padding-top:405px;display: flex;gap:180px;height:auto;justify-content: center;}
 .rection06 .location_li.map_data {display:flex;align-items:center;gap:0.4vw;margin-top:0px;}
 .rection06 .location_li.map_data a {
@@ -1599,7 +1599,7 @@ label {
 
 @media (max-width:1680px){
 	/* rection06*/
-	.rection06{/* background: url("../img/re06_bg.png") 50% 50% / cover no-repeat; */width:100%;height:60.8929vw;}
+	.rection06{/* background: url("../img/re06_bg.webp") 50% 50% / cover no-repeat; */width:100%;height:60.8929vw;}
 	.rection06 .scc{padding-top:24.1071vw;gap:10.7143vw;justify-}
 	.rection06 .location_li.map_data {align-items:center;gap:0.4vw;margin-top:0.0000vw;}
 	.rection06 .location_li.map_data a {
@@ -1668,7 +1668,7 @@ label {
 
 @media (max-width:768px){
 	/* rection06*/
-	.rection06{/* background: url("../img/re06_bg.png") 50% 50% / cover no-repeat; */border-top:1px solid #bebdb9;width:100%;height:auto;background: #fff;}
+	.rection06{/* background: url("../img/re06_bg.webp") 50% 50% / cover no-repeat; */border-top:1px solid #bebdb9;width:100%;height:auto;background: #fff;}
 	.rection06 .scc{width:100%;padding-top:14.7344vw;gap:14.4375vw;flex-wrap: wrap;justify-content: flex-start;}
 	.rection06 .location_li.map_data {align-items:center;gap:0.4vw;margin-top:0.0000vw;flex-direction: column;align-items: flex-start;}
 	.rection06 .location_li.map_data a {
@@ -1739,7 +1739,7 @@ label {
 
 @media (max-width:480px) {
 	/* rection06*/
-	.rection06{/* background: url("../img/re06_bg.png") 50% 50% / cover no-repeat; */width:100%;}
+	.rection06{/* background: url("../img/re06_bg.webp") 50% 50% / cover no-repeat; */width:100%;}
 	.rection06 .scc{padding-top:12.3214vw;gap:12.1429vw;height:auto;justify-}
 	.rection06 .scc .location_sub > img{width:2.6786vw}
 	.rection06 .location_li.map_data {align-items:flex-start;gap:2.4vw;margin-top:0.0000vw;}
