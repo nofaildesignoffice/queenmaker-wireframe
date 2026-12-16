@@ -1,0 +1,27 @@
+.qm-detail.sec-sub-detail{display:flex;flex-direction:column;align-items:center;width:100%;padding:140px 0;margin-top:150px;background:url("bg.webp") center/cover no-repeat;box-sizing:border-box}
+.qm-detail *{box-sizing:border-box}
+.qm-detail .inner{position:relative;z-index:2;display:flex;flex-direction:column;align-items:center;gap:80px;width:100%;max-width:1600px;padding:0 160px}
+.qm-detail .title-cont{display:flex;flex-direction:column;align-items:center;gap:30px;text-align:center}
+.qm-detail .title-cont .eng-title{margin:0;font-family:"TiemposFine", 'QM Pretendard', serif;font-size:min(12.3vw,48px);font-weight:400;color:#ffffff}
+.qm-detail .title-cont .kor-sub-title{margin:0;font-family:'QM Pretendard', serif;font-size:min(5.9vw,24px);font-weight:600;line-height:36px;color:#ffffff;word-break:keep-all}
+.qm-detail .title-cont .kor-desc{margin:0;font-family:'QM Pretendard', sans-serif;font-size:min(4.3vw,18px);font-weight:400;line-height:34px;color:#ffffff;word-break:keep-all}
+.qm-detail .title-cont .btns{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin-top:10px}
+.qm-detail .title-cont .btns a{display:inline-flex;align-items:center;justify-content:center;height:52px;padding:0 34px;border-radius:50px;font-size:16px;font-weight:500;transition:.3s}
+.qm-detail .title-cont .btns a.fill{background:#e27384;color:#fff}
+.qm-detail .title-cont .btns a.line{border:1px solid rgba(255,255,255,.6);color:#fff}
+.qm-detail .title-cont .btns a:hover{background:#fff;color:#26211f;border-color:#fff}
+.qm-detail .detail-img{display:block;width:100%;aspect-ratio:1600/694;border-radius:20px;object-fit:cover}
+.qm-detail .reveal-up{opacity:0;animation-duration:1s;animation-timing-function:ease-out;animation-fill-mode:forwards}
+.qm-detail .reveal-up.active{animation-name:qmSlideUpFade}
+@keyframes qmSlideUpFade{from{opacity:0;transform:translateY(50px)}to{opacity:1;transform:translateY(0)}}
+.qm-detail-keep{display:none!important}
+@media (max-width:1024px){
+  .qm-detail.sec-sub-detail{padding:80px 0;margin-top:80px}
+  .qm-detail .inner{gap:40px;padding:0 5%}
+  .qm-detail .title-cont{gap:20px}
+  .qm-detail .title-cont .eng-title{font-size:min(9.1vw,36px)}
+  .qm-detail .title-cont .kor-sub-title{font-size:min(4.8vw,20px);line-height:1.4}
+  .qm-detail .title-cont .kor-desc{font-size:min(3.7vw,16px);line-height:1.6}
+  .qm-detail .title-cont .btns a{height:44px;padding:0 24px;font-size:14px}
+  .qm-detail .detail-img{aspect-ratio:16/9}
+}
