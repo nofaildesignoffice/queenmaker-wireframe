@@ -2,6 +2,10 @@
    opacity 전환·transitionend 가 안 생겨 autoplay 가 2번째 장에서 멈춤 → v6 클래스에 맞춰 보정 */
 #main_top_slider.swiper-container-fade .swiper-slide{pointer-events:none;transition-property:opacity}
 #main_top_slider.swiper-container-fade .swiper-slide-active{pointer-events:auto}
+/* 높이 : 데스크탑은 브라우저 높이 100%, 모바일(≤768px)은 가장 작은 현행 폰(iPhone SE 2·3, Safari 보이는 영역 약 548px)
+   에서도 한 화면에 들어오는 540px 고정 */
+#startContent.main_cont01{height:100vh;min-height:640px;max-height:none}
+@media (max-width:768px){#startContent.main_cont01{height:540px;min-height:0;max-height:none}}
 /* 슬라이드 3장 모두 같은 배치(레퍼런스 slide01 배치) */
 #startContent .main_slider02 .main_top_slider_text_wrap02,
 #startContent .main_slider03 .main_top_slider_text_wrap02{top:0;left:50%;transform:translate(-50%,0) translateZ(0)}
@@ -43,7 +47,16 @@
   #startContent .qm-hero-tt{padding-top:10px;font-size:26px}
   #startContent .qm-hero-sub{padding-top:10px;font-size:14px}
   #startContent .qm-hero-cta{padding-top:22px}
-  #startContent .qm-hero-ctrl{bottom:110px;gap:14px}
+  #startContent .main_top_slider_text_wrap02{padding:90px 0 0;gap:22px;justify-content:flex-start}
+  /* 높이가 540px 고정이므로 화면 폭(vw)에 따라 커지지 않게 상한을 둔다 */
+  #startContent .main_top_slider_text01{font-size:clamp(32px,10.276vw,44px)}
+  #startContent.main_cont01 .main_top_slider_text01{gap:min(3vw,13px) 0}
+  #startContent .main_top_slider .swiper-slide .main_top_slider_text01 em{margin:0 min(7.1615vw,31px);width:min(20.5521vw,88px);height:1px}
+  #startContent a.mv_btn{width:144px;height:44px;line-height:44px;font-size:14px;border-radius:30px}
+  #startContent .qm-hero-tt{font-size:24px}
+  #startContent .qm-hero-sub{font-size:13px}
+  #startContent .qm-hero-cta{padding-top:20px}
+  #startContent .qm-hero-ctrl{bottom:70px;gap:14px}
   #startContent .qm-hero-ctrl button{width:34px;height:34px}
   #startContent .qm-hero-ctrl button svg{width:13px;height:13px}
   #startContent .qm-hero-num{font-size:13px}
