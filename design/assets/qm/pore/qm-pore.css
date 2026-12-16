@@ -1,5 +1,12 @@
 .qm-pore{display:flex;flex-direction:column;gap:80px;width:100%;padding:140px 0;background-color:#fafafa;overflow:hidden;box-sizing:border-box}
 .qm-pore *{box-sizing:border-box}
+.qm-pore .inner-top{padding-bottom:40px;border-bottom:1px solid #ededee}
+.qm-pore .title-cont{display:flex;justify-content:space-between;align-items:flex-end;width:92%;max-width:1600px;margin-inline:auto;text-align:left}
+.qm-pore .title-cont .title-wrap{display:flex;flex-direction:column;gap:28px}
+.qm-pore .title-cont .title-wrap .pore-title{margin:0;font-family:"TiemposFine", 'QM Pretendard', serif;font-size:min(15.4vw,60px);font-weight:400;color:#26211f}
+.qm-pore .title-cont .title-wrap .desc{margin:0;font-family:'QM Pretendard', serif;font-size:min(5.9vw,24px);font-weight:500;line-height:36px;color:#333333;word-break:keep-all}
+.qm-pore .title-cont .title-wrap .desc2{margin:0;font-family:'QM Pretendard', sans-serif;font-size:min(4.3vw,18px);font-weight:400;line-height:1.88;color:#666666;word-break:keep-all}
+.qm-pore .title-cont .title-wrap .desc2 b{display:block;color:#333;font-weight:600}
 .qm-pore .inner-btm{width:92%;max-width:1600px;margin-inline:auto}
 .qm-pore .step-slider{width:100%;overflow:visible}
 .qm-pore .step-slider .slick-list{margin:0 -20px;overflow:visible}
@@ -16,6 +23,11 @@
 @media (max-width:1024px){
   .qm-pore{gap:40px;padding:80px 5%}
   .qm-pore .inner-btm{width:100%}
+  .qm-pore .title-cont{width:100%;flex-direction:column;align-items:flex-start;gap:20px}
+  .qm-pore .title-cont .title-wrap{gap:16px}
+  .qm-pore .title-cont .title-wrap .pore-title{font-size:min(9.1vw,36px)}
+  .qm-pore .title-cont .title-wrap .desc{font-size:min(4.8vw,20px);line-height:1.5}
+  .qm-pore .title-cont .title-wrap .desc2{font-size:min(3.7vw,16px);line-height:1.6}
   .qm-pore .step-slider{display:flex;flex-direction:column;gap:20px}
   .qm-pore .step-slider .slick-list{margin:0;padding:0 20px!important}
   .qm-pore .step-slider .slick-track{display:flex;align-items:stretch}
