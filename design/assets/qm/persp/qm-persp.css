@@ -1,4 +1,4 @@
-.qm-persp.comm-sect{position:relative;width:100%;max-width:1920px;margin:0 auto;padding:140px 0;background:#fff;box-sizing:border-box}
+.qm-persp.comm-sect{position:relative;width:100%;max-width:1920px;margin:0 auto;padding:140px 0;background:#fff;box-sizing:border-box;border-bottom:1px solid #EDEDEE}
 .qm-persp *{box-sizing:border-box}
 .qm-persp::after{content:"";position:absolute;display:block;height:100%;width:1px;background:#EDEDEE;left:50%;top:0}
 .qm-persp .inner{position:relative;z-index:2;display:flex;justify-content:start;align-items:center;gap:200px;max-width:1600px;width:100%;margin:0 auto}
