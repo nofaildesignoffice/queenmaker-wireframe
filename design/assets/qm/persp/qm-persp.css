@@ -1,0 +1,35 @@
+.qm-persp.comm-sect{position:relative;width:100%;max-width:1920px;margin:0 auto;padding:140px 0;background:#fff;box-sizing:border-box}
+.qm-persp *{box-sizing:border-box}
+.qm-persp::after{content:"";position:absolute;display:block;height:100%;width:1px;background:#EDEDEE;left:50%;top:0}
+.qm-persp .inner{position:relative;z-index:2;display:flex;justify-content:start;align-items:center;gap:200px;max-width:1600px;width:100%;margin:0 auto}
+.qm-persp .comm-txt{display:flex;flex-direction:column;gap:60px;flex:0 1 700px}
+.qm-persp .comm-txt .tit{display:flex;flex-direction:column;gap:28px}
+.qm-persp .comm-txt .tit h3{margin:0;color:#26211F;font-family:"TiemposFine", 'QM Pretendard', serif;font-size:min(15.4vw,60px);font-weight:400;line-height:normal;letter-spacing:-0.6px}
+.qm-persp .comm-txt .tit h4{margin:0;color:#333;font-family:'QM Pretendard', serif;font-size:min(5.9vw,24px);font-weight:500;line-height:1.5;letter-spacing:-0.24px;word-break:keep-all}
+.qm-persp .comm-txt .desc{display:flex;flex-direction:column;gap:40px}
+.qm-persp .comm-txt .desc p{margin:0;color:#333;font-family:'QM Pretendard', serif;font-size:min(4.3vw,18px);font-weight:400;line-height:1.88;letter-spacing:-0.18px;word-break:keep-all}
+.qm-persp .comm-txt .desc p b{font-weight:700}
+.qm-persp .comm-txt .desc p .n{display:inline-block;min-width:34px;font-family:"TiemposFine", 'QM Pretendard', serif;color:#26211f}
+.qm-persp .comm-txt .desc .main_btn{display:inline-block;width:auto;margin:0;padding:0 34px}
+.qm-persp .img-box{position:relative;z-index:2}
+.qm-persp .img-box img{display:block;width:698px;max-width:100%;height:auto}
+.qm-persp.reveal-up,.qm-persp .reveal-up{opacity:0;animation-duration:1s;animation-timing-function:ease-out;animation-fill-mode:forwards}
+.qm-persp .reveal-up.active{animation-name:qmSlideUpFade}
+@keyframes qmSlideUpFade{from{opacity:0;transform:translateY(50px)}to{opacity:1;transform:translateY(0)}}
+@media (max-width:1680px){
+  .qm-persp .inner{gap:8vw;padding:0 5%}
+  .qm-persp .img-box img{width:36vw}
+}
+@media (max-width:1024px){
+  .qm-persp.comm-sect{padding:100px 0}
+  .qm-persp::after{display:none}
+  .qm-persp .inner{max-width:100%;padding:0 24px;flex-direction:column;align-items:flex-start;gap:50px}
+  .qm-persp .comm-txt{gap:34px;width:100%;flex:none}
+  .qm-persp .comm-txt .tit{gap:18px}
+  .qm-persp .comm-txt .tit h3{font-size:min(10vw,42px);line-height:1.12;letter-spacing:-.8px}
+  .qm-persp .comm-txt .tit h4{font-size:min(5.2vw,21px);line-height:1.55}
+  .qm-persp .comm-txt .desc{gap:22px}
+  .qm-persp .comm-txt .desc p{font-size:15px;line-height:1.75}
+  .qm-persp .img-box{width:100%}
+  .qm-persp .img-box img{width:100%}
+}
