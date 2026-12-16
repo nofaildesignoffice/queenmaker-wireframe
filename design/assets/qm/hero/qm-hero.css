@@ -4,7 +4,7 @@
 #main_top_slider.swiper-container-fade .swiper-slide-active{pointer-events:auto}
 /* 높이 : 데스크탑은 브라우저 높이 100%, 모바일(≤768px)은 가장 작은 현행 폰(iPhone SE 2·3, Safari 보이는 영역 약 548px)
    에서도 한 화면에 들어오는 540px 고정 */
-#startContent.main_cont01{height:100vh;min-height:640px;max-height:none}
+#startContent.main_cont01{height:100vh;min-height:0;max-height:none}
 @media (max-width:768px){#startContent.main_cont01{height:540px;min-height:0;max-height:none}}
 /* 슬라이드 3장 모두 같은 배치(레퍼런스 slide01 배치) */
 #startContent .main_slider02 .main_top_slider_text_wrap02,
