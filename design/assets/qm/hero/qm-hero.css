@@ -1,0 +1,51 @@
+/* Swiper 6 JS 는 .swiper-container-fade 를 붙이는데 로드된 CSS 는 v8(.swiper-fade) 용이라
+   opacity 전환·transitionend 가 안 생겨 autoplay 가 2번째 장에서 멈춤 → v6 클래스에 맞춰 보정 */
+#main_top_slider.swiper-container-fade .swiper-slide{pointer-events:none;transition-property:opacity}
+#main_top_slider.swiper-container-fade .swiper-slide-active{pointer-events:auto}
+/* 슬라이드 3장 모두 같은 배치(레퍼런스 slide01 배치) */
+#startContent .main_slider02 .main_top_slider_text_wrap02,
+#startContent .main_slider03 .main_top_slider_text_wrap02{top:0;left:50%;transform:translate(-50%,0) translateZ(0)}
+#startContent .main_top_slider_text02{overflow:visible}
+#startContent .main_top_slider_text02>p{color:#fff;font-family:'SUIT',sans-serif;opacity:0;transform:none;animation:none;word-break:keep-all}
+#startContent .swiper-slide-active .main_top_slider_text02>p{animation:qm_hero_up 1.4s cubic-bezier(.25,.46,.45,.94) both}
+#startContent .swiper-slide-active .main_top_slider_text02>p:nth-child(2){animation-delay:.15s}
+#startContent .swiper-slide-active .main_top_slider_text02>p:nth-child(3){animation-delay:.3s}
+#startContent .swiper-slide-active .main_top_slider_text02>p:nth-child(4){animation-delay:.45s}
+@keyframes qm_hero_up{0%{opacity:0;transform:translateY(-60%) translateZ(0)}100%{opacity:1;transform:translateY(0) translateZ(0)}}
+#startContent .qm-hero-eb{font-size:16px;font-weight:600;letter-spacing:.12em;color:#f3c7ce}
+#startContent .qm-hero-tt{padding-top:18px;font-size:54px;font-weight:700;line-height:1.3;letter-spacing:-.02em}
+#startContent .qm-hero-sub{padding-top:20px;font-size:18px;line-height:1.6;color:rgba(255,255,255,.85)}
+#startContent .qm-hero-cta{padding-top:40px}
+
+/* 컨트롤 : 이전 · 01 · 진행 바 · 03 · 다음 */
+#startContent .qm-hero-ctrl{position:absolute;left:50%;bottom:70px;z-index:5;display:flex;align-items:center;gap:22px;transform:translateX(-50%);font-family:'SUIT',sans-serif;color:#fff}
+#startContent .qm-hero-ctrl button{display:flex;align-items:center;justify-content:center;width:44px;height:44px;padding:0;border:1px solid rgba(255,255,255,.45);border-radius:50%;background:transparent;color:#fff;cursor:pointer;transition:.3s}
+#startContent .qm-hero-ctrl button:hover{border-color:#e27384;background:#e27384}
+#startContent .qm-hero-ctrl button svg{width:16px;height:16px}
+#startContent .qm-hero-num{min-width:22px;font-size:15px;font-weight:600;letter-spacing:.04em;text-align:center}
+#startContent .qm-hero-total{opacity:.55}
+#startContent .qm-hero-bar{position:relative;display:block;width:134px;height:2px;background:rgba(255,255,255,.3)}
+#startContent .qm-hero-bar i{position:absolute;left:0;top:0;display:block;width:0;height:100%;background:#fff}
+
+@media (max-width:1680px){
+  #startContent .qm-hero-tt{padding-top:1.0714vw;font-size:3.2143vw}
+  #startContent .qm-hero-sub{padding-top:1.1905vw;font-size:1.0714vw}
+  #startContent .qm-hero-cta{padding-top:2.381vw}
+  #startContent .qm-hero-ctrl{bottom:4.1667vw}
+}
+@media (max-width:1280px){
+  #startContent .qm-hero-eb{font-size:14px}
+  #startContent .qm-hero-tt{font-size:38px}
+  #startContent .qm-hero-sub{font-size:15px}
+}
+@media (max-width:768px){
+  #startContent .qm-hero-eb{font-size:13px;letter-spacing:.08em}
+  #startContent .qm-hero-tt{padding-top:10px;font-size:26px}
+  #startContent .qm-hero-sub{padding-top:10px;font-size:14px}
+  #startContent .qm-hero-cta{padding-top:22px}
+  #startContent .qm-hero-ctrl{bottom:110px;gap:14px}
+  #startContent .qm-hero-ctrl button{width:34px;height:34px}
+  #startContent .qm-hero-ctrl button svg{width:13px;height:13px}
+  #startContent .qm-hero-num{font-size:13px}
+  #startContent .qm-hero-bar{width:90px}
+}
