@@ -11,6 +11,9 @@
 .qm-persp .comm-txt .desc p b{font-weight:700}
 .qm-persp .comm-txt .desc p .n{display:inline-block;min-width:34px;font-family:"TiemposFine", 'QM Pretendard', serif;color:#26211f}
 .qm-persp .comm-txt .desc .main_btn{display:inline-block;width:auto;margin:0;padding:0 34px}
+.qm-persp .comm-txt .desc .btns{display:flex;flex-wrap:wrap;gap:12px}
+.qm-persp .comm-txt .desc a.main_btn.line{background:transparent;border:1px solid #26211f;color:#26211f!important}
+.qm-persp .comm-txt .desc a.main_btn.line:hover{background:#26211f;color:#fff!important}
 .qm-persp .img-box{position:relative;z-index:2}
 .qm-persp .img-box img{display:block;width:698px;max-width:100%;height:auto}
 .qm-persp.reveal-up,.qm-persp .reveal-up{opacity:0;animation-duration:1s;animation-timing-function:ease-out;animation-fill-mode:forwards}
@@ -32,4 +35,5 @@
   .qm-persp .comm-txt .desc p{font-size:15px;line-height:1.75}
   .qm-persp .img-box{width:100%}
   .qm-persp .img-box img{width:100%}
+  .qm-persp-rev .comm-txt{order:-1}
 }
