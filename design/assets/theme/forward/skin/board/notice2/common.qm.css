@@ -9,16 +9,16 @@
 
 @import url("../../../../../_ext/cdn.rawgit.com/moonspam/NanumSquare/master/nanumsquare.css");
 
-.NotoSerif {font-family: 'Noto Serif KR', serif;}
-.nanummyeongjo {font-family: 'Nanum Myeongjo', 'Noto Sans KR', sans-serif; }
-.marcellus {font-family: 'Marcellus','Noto Sans KR', sans-serif;}
-.nanumsquare {font-family: 'NanumSquare','Noto Sans KR', sans-serif; transform : rotate(0.04deg); -webkit-transform : rotate(0.04deg); -ms-transform : rotate(0.04deg);}
+.NotoSerif {font-family: 'QM Pretendard', serif;}
+.nanummyeongjo {font-family: 'QM Pretendard', sans-serif; }
+.marcellus {font-family: 'Marcellus', 'QM Pretendard', sans-serif;}
+.nanumsquare {font-family: 'QM Pretendard', sans-serif; transform : rotate(0.04deg); -webkit-transform : rotate(0.04deg); -ms-transform : rotate(0.04deg);}
 
 /* reset & common */
 * { margin: 0; padding: 0; outline: none;}
 body {margin: 0; padding: 0;}
 html { scroll-behavior: smooth; }
-/* html, body {font: 300 16px/1.3 'Noto Sans KR', sans-serif;  color: #303030;} */
+/* html, body {font: 300 16px/1.3 'QM Pretendard', sans-serif;  color: #303030;} */
 ul, li {list-style: none;}
 a {text-decoration: none; color: inherit;}
 
@@ -69,7 +69,7 @@ a {text-decoration: none; color: inherit;}
 .sub_txt1 { font-size: 2.3rem; color: #000000;  font-weight: 400;  margin-bottom: 2.5rem;}
 .sub_txt2 { font-size: 1rem;  font-weight: 400;  line-height: 1.7;  color: #676767; letter-spacing: -0.25px;}
 .sub_txt2 + .sub_txt2  { margin-top: 2rem;}
-.sub_txt3 { font-family: 'Marcellus','Noto Sans KR', sans-serif; font-weight: 400; font-size: 1.25rem; color: #676767; margin-bottom: 1.5rem;}
+.sub_txt3 { font-family: 'Marcellus', 'QM Pretendard', sans-serif; font-weight: 400; font-size: 1.25rem; color: #676767; margin-bottom: 1.5rem;}
 .sub_txt4 { font-weight: 400;  font-size: 1.25rem;  color: #363636; margin-bottom: 0.5rem;}
 .sub_txt4.black {color:#000000}
 .sub_txt4.light {font-weight: 300; }
@@ -83,7 +83,7 @@ a {text-decoration: none; color: inherit;}
 
 /* sub_badge */
 .sub_badge { margin-bottom: 1rem;}
-.sub_badge span { font-family: 'Marcellus','Noto Sans KR', sans-serif;  display: inline-block;  background-color: #363636; padding: 0.4rem 1rem;  border-radius: 20px; font-size: 1.25rem;  font-weight: 400;  color: #fff;}
+.sub_badge span { font-family: 'Marcellus', 'QM Pretendard', sans-serif;  display: inline-block;  background-color: #363636; padding: 0.4rem 1rem;  border-radius: 20px; font-size: 1.25rem;  font-weight: 400;  color: #fff;}
 .sub_badge_round {display: inline-block; padding: 0.5rem 1rem;  font-size: 0.9rem; color: #363636; font-weight: 400;  letter-spacing: -0.25px; border: 1px solid #363636;  border-radius: 50%; margin-bottom: 1.25rem;}
 
 
@@ -104,7 +104,7 @@ a.button.typeB {color: #000000;}
 
 
 /* Board Common */
-/* .bo_contents { font-family: 'NanumSquare','Noto Sans KR', sans-serif; } */
+/* .bo_contents { font-family: 'QM Pretendard', sans-serif; } */
 /* .bo_contents #bo_cate { margin: 0 0 4rem;}
 .bo_contents #bo_cate ul { display: flex;  justify-content: center;  align-items: center;}
 .bo_contents #bo_cate li { padding: 0; }
@@ -176,14 +176,14 @@ a.button.typeB {color: #000000;}
 
 
 .bo_contents #bo_v_title .bo_v_tit,
-.bo_contents .cmt_btn b {/*  font-family: 'Noto Sans KR', sans-serif; */ font-weight: 500;}
+.bo_contents .cmt_btn b {/*  font-family: 'QM Pretendard', sans-serif; */ font-weight: 500;}
 
 #bo_w .bo_w_select select,
 #bo_w .w_inputs,
 #bo_w .bo_w_flie .file_wr,
 #bo_w button.btn_submit,
 select,
-input { font-family: 'Noto Sans KR', sans-serif}
+input { font-family: 'QM Pretendard', sans-serif}
 #bo_w .bo_w_flie .file_wr {display: flex; align-items: center;}
 
 .bg-color {background: #fff; width: 100%;height: 100%;}

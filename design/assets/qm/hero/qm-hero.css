@@ -6,7 +6,7 @@
 #startContent .main_slider02 .main_top_slider_text_wrap02,
 #startContent .main_slider03 .main_top_slider_text_wrap02{top:0;left:50%;transform:translate(-50%,0) translateZ(0)}
 #startContent .main_top_slider_text02{overflow:visible}
-#startContent .main_top_slider_text02>p{color:#fff;font-family:'SUIT',sans-serif;opacity:0;transform:none;animation:none;word-break:keep-all}
+#startContent .main_top_slider_text02>p{color:#fff;font-family:'QM Pretendard', sans-serif;opacity:0;transform:none;animation:none;word-break:keep-all}
 #startContent .swiper-slide-active .main_top_slider_text02>p{animation:qm_hero_up 1.4s cubic-bezier(.25,.46,.45,.94) both}
 #startContent .swiper-slide-active .main_top_slider_text02>p:nth-child(2){animation-delay:.15s}
 #startContent .swiper-slide-active .main_top_slider_text02>p:nth-child(3){animation-delay:.3s}
@@ -18,7 +18,7 @@
 #startContent .qm-hero-cta{padding-top:40px}
 
 /* 컨트롤 : 이전 · 01 · 진행 바 · 03 · 다음 */
-#startContent .qm-hero-ctrl{position:absolute;left:50%;bottom:70px;z-index:5;display:flex;align-items:center;gap:22px;transform:translateX(-50%);font-family:'SUIT',sans-serif;color:#fff}
+#startContent .qm-hero-ctrl{position:absolute;left:50%;bottom:70px;z-index:5;display:flex;align-items:center;gap:22px;transform:translateX(-50%);font-family:'QM Pretendard', sans-serif;color:#fff}
 #startContent .qm-hero-ctrl button{display:flex;align-items:center;justify-content:center;width:44px;height:44px;padding:0;border:1px solid rgba(255,255,255,.45);border-radius:50%;background:transparent;color:#fff;cursor:pointer;transition:.3s}
 #startContent .qm-hero-ctrl button:hover{border-color:#e27384;background:#e27384}
 #startContent .qm-hero-ctrl button svg{width:16px;height:16px}

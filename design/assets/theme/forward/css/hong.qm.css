@@ -85,12 +85,12 @@
 	font-family: 'SKMerih-Regular'; 
 	src: url("https://forwardclinic.co.kr/font/SKMerih-Regular.ttf") format('woff'); 
 }
-.montb{font-family: 'monumentextended_b';}
-.montl{font-family: 'monumentextended_l';}
-.montr{font-family: 'monumentextended_r';}
-.aux{font-family: 'Aux_Mono';}
-.Merih{font-family: 'SKMerih-Regular';}
-.pret{font-family: Pretendard, -apple-system, BlinkMacSystemFont, system-ui, Roboto, 'Helvetica Neue', 'Segoe UI', 'Apple SD Gothic Neo', 'Noto Sans KR', 'Malgun Gothic', sans-serif;}
+.montb{font-family: 'monumentextended_b', 'QM Pretendard';}
+.montl{font-family: 'monumentextended_l', 'QM Pretendard';}
+.montr{font-family: 'monumentextended_r', 'QM Pretendard';}
+.aux{font-family: 'Aux_Mono', 'QM Pretendard';}
+.Merih{font-family: 'QM Pretendard 400';}
+.pret{font-family: 'QM Pretendard', -apple-system, BlinkMacSystemFont, system-ui, Roboto, 'Helvetica Neue', 'Segoe UI', sans-serif;}
 /* 여백 초기화 */
 body, div, dl, dt, dd, ul, ol, li, h1, h2, h3, h4, h5, h6, form, input, legend,
 textarea, select, fieldset, p, button, menu, figure, figcaption {margin:0;padding:0;}
@@ -117,16 +117,16 @@ textarea { overflow: auto; }
 /* reset */
 * {margin:0;padding:0;}
 
-.noto { font-family: 'Noto Sans KR', sans-serif; }
-.nanum { font-family: 'Nanum Gothic', sans-serif; }
-.nanumM { font-family: 'Nanum Myeongjo', serif; }
-.nanumS { font-family: 'NanumSquare', sans-serif; }
-.poppins { font-family: 'Poppins', sans-serif; }
-.rale { font-family: 'Raleway', sans-serif; }
-.mont {font-family: 'Montserrat', sans-serif;}
-.alfa {font-family: 'Alfa Slab One', cursive;}
-.ach{font-family: 'Archivo', sans-serif;}
-.spoka { font-family: 'Spoqa Han Sans', 'Spoqa Han Sans JP', 'Sans-serif'; }
+.noto { font-family: 'QM Pretendard', sans-serif; }
+.nanum { font-family: 'QM Pretendard', sans-serif; }
+.nanumM { font-family: 'QM Pretendard', serif; }
+.nanumS { font-family: 'QM Pretendard', sans-serif; }
+.poppins { font-family: 'Poppins', 'QM Pretendard', sans-serif; }
+.rale { font-family: 'Raleway', 'QM Pretendard', sans-serif; }
+.mont {font-family: 'Montserrat', 'QM Pretendard', sans-serif;}
+.alfa {font-family: 'Alfa Slab One', 'QM Pretendard', cursive;}
+.ach{font-family: 'Archivo', 'QM Pretendard', sans-serif;}
+.spoka { font-family: 'QM Pretendard', 'Sans-serif'; }
 
 .bt { font-size: 0; line-height: 0; border: 0; background: 0; outline: 0; }
 .br { display: block; }
@@ -161,17 +161,17 @@ textarea { overflow: auto; }
 /* 초기화 */
 html {overflow-y:scroll}
 html, h1, h2, h3, h4, h5, h6, form, fieldset, img {margin:0;padding:0;border:0}
-h1, h2, h3, h4, h5, h6 {font-size:1em;font-family: Pretendard, -apple-system, BlinkMacSystemFont, system-ui, Roboto, 'Helvetica Neue', 'Segoe UI', 'Apple SD Gothic Neo', 'Noto Sans KR', 'Malgun Gothic', sans-serif;}
+h1, h2, h3, h4, h5, h6 {font-size:1em;font-family: 'QM Pretendard', -apple-system, BlinkMacSystemFont, system-ui, Roboto, 'Helvetica Neue', 'Segoe UI', sans-serif;}
 article, aside, details, figcaption, figure, footer, header, hgroup, menu, nav, section {display:block}
 
 ul, dl,dt,dd {margin:0;padding:0;list-style:none}
 legend {position:absolute;margin:0;padding:0;font-size:0;line-height:0;text-indent:-9999em;overflow:hidden}
 label, input, button, select, img {vertical-align:middle;font-size:1em}
-input, button {margin:0;padding:0;font-family: Pretendard, -apple-system, BlinkMacSystemFont, system-ui, Roboto, 'Helvetica Neue', 'Segoe UI', 'Apple SD Gothic Neo', 'Noto Sans KR', 'Malgun Gothic', sans-serif;;font-size:1em}
+input, button {margin:0;padding:0;font-family: 'QM Pretendard', -apple-system, BlinkMacSystemFont, system-ui, Roboto, 'Helvetica Neue', 'Segoe UI', sans-serif;;font-size:1em}
 input[type="submit"] {cursor:pointer}
 button {cursor:pointer}
 
-textarea, select {font-family: Pretendard, -apple-system, BlinkMacSystemFont, system-ui, Roboto, 'Helvetica Neue', 'Segoe UI', 'Apple SD Gothic Neo', 'Noto Sans KR', 'Malgun Gothic', sans-serif;;font-size:1em}
+textarea, select {font-family: 'QM Pretendard', -apple-system, BlinkMacSystemFont, system-ui, Roboto, 'Helvetica Neue', 'Segoe UI', sans-serif;;font-size:1em}
 select {margin:0}
 p {margin:0;padding:0;word-break:break-all}
 hr {display:none}
@@ -880,7 +880,7 @@ font-size:2.8235vw;overflow:hidden}
     height: 1em;
     text-transform: uppercase;
     align-items: flex-end;
-    font-family: Porlane,sans-serif;
+    font-family: Porlane, 'QM Pretendard', sans-serif;
     font-size: 4em;
     line-height: 1;
     display: none;

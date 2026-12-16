@@ -1002,7 +1002,7 @@
 
 /* ---------- header : azelaheal .site-header ---------- */
 @property --header-fade{syntax:'<color>';inherits:true;initial-value:#F5F5F5}
-.qm-hd{--qm-accent:#e27384;position:fixed;top:0;left:0;right:0;z-index:1000;display:flex;align-items:center;justify-content:space-between;height:90px;padding:0 60px;font-family:"Freesentation",-apple-system,BlinkMacSystemFont,"Malgun Gothic",sans-serif;font-weight:400;color:#0F0F0F;box-sizing:border-box}
+.qm-hd{--qm-accent:#e27384;position:fixed;top:0;left:0;right:0;z-index:1000;display:flex;align-items:center;justify-content:space-between;height:90px;padding:0 60px;font-family:'QM Pretendard', -apple-system, BlinkMacSystemFont, sans-serif;font-weight:400;color:#0F0F0F;box-sizing:border-box}
 .qm-hd *,.qm-hd *::before,.qm-hd *::after{box-sizing:border-box;letter-spacing:-0.02em}
 .qm-hd::before{content:'';position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,var(--header-fade,#F5F5F5) 0%,color-mix(in srgb,var(--header-fade,#F5F5F5) 90%,transparent) 63%,transparent 100%);opacity:0;transition:opacity .3s ease,--header-fade .5s ease;pointer-events:none}
 .qm-hd.is-fade:not(.is-theme-light):not(.is-menu-open)::before{opacity:1}
@@ -1044,12 +1044,12 @@
 #qm_gnb_menu .gnb-menu-top{display:flex;justify-content:end;align-items:center;height:125px}
 #qm_gnb_menu .gnb-menu-body{display:flex;flex-direction:column;gap:70px;padding-right:79px;padding-bottom:80px}
 #qm_gnb_menu .gnb-menu-col{display:flex;flex-direction:column;cursor:pointer}
-#qm_gnb_menu .gnb-col-title{position:relative;margin:0;border-bottom:1px solid #7C7370;padding-bottom:16px;color:#fff;font-size:min(6.9vw,28px);font-weight:400;line-height:1.4;font-family:"TiemposFine","Noto Serif KR",serif;letter-spacing:0}
+#qm_gnb_menu .gnb-col-title{position:relative;margin:0;border-bottom:1px solid #7C7370;padding-bottom:16px;color:#fff;font-size:min(6.9vw,28px);font-weight:400;line-height:1.4;font-family:"TiemposFine", 'QM Pretendard', serif;letter-spacing:0}
 #qm_gnb_menu .gnb-col-title::after{transition:.5s;position:absolute;top:50%;transform:translateY(-100%) rotate(-180deg);right:20px;width:21px;height:9px;content:'';background:url("nav_arrow.svg") center center/cover no-repeat}
 #qm_gnb_menu .on .gnb-col-title::after{transform:translateY(-100%) rotate(0)}
 #qm_gnb_menu .gnb-col-links{display:flex;flex-wrap:wrap;gap:12px 70px;max-height:0;margin:0;padding:0;list-style:none;overflow:hidden;transition:.3s}
 #qm_gnb_menu .on .gnb-col-links{max-height:200px;margin-top:30px}
-#qm_gnb_menu .gnb-col-links li a{color:#DFDFDF;font-size:min(3.7vw,16px);font-family:"Noto Serif KR",serif;font-style:normal;font-weight:600;line-height:1.5;letter-spacing:-0.16px;text-decoration:none;transition:color .3s}
+#qm_gnb_menu .gnb-col-links li a{color:#DFDFDF;font-size:min(3.7vw,16px);font-family:'QM Pretendard', serif;font-style:normal;font-weight:600;line-height:1.5;letter-spacing:-0.16px;text-decoration:none;transition:color .3s}
 #qm_gnb_menu .gnb-col-links li a:hover{color:#fff}
 
 @media (max-width:1820px){

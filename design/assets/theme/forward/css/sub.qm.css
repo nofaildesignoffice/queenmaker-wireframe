@@ -4,9 +4,9 @@
 
 @import url("../../../_ext/fonts.googleapis.com/css2__802f3215.css");
 .sortsmillgoudy *,.sortsmillgoudy {
-    font-family: 'Sorts Mill Goudy', sans-serif;
+    font-family: 'Sorts Mill Goudy', 'QM Pretendard', sans-serif;
 }
-html, body{font-family: 'SUIT', sans-serif;}
+html, body{font-family: 'QM Pretendard', sans-serif;}
 .onbox{display:none}
 .onbox.show{display:block;}
 
@@ -196,7 +196,7 @@ margin-bottom: 15px;display:flex;align-items: center;justify-content: center;pad
 .anti-aging01 .section01 .cont01_cont{gap:74px;max-width:1438px;margin-left: 409px;}
 .anti-aging01 .cont01_w{position: relative;background: url("../img/anti-aging_se01cont01w_bg_qm.png") 50% 50% / cover no-repeat;
 width:100%;height:100%;    padding-bottom: 125px;}
-.anti-aging01 .section03 .cont03_cont ul li span{font-family: 'EBGaramond-Regular';font-size:14px;border: 1px solid #fff;border-radius: 100%;padding:7px 22px;font-weight: 500;}
+.anti-aging01 .section03 .cont03_cont ul li span{font-family: 'EBGaramond-Regular', 'QM Pretendard';font-size:14px;border: 1px solid #fff;border-radius: 100%;padding:7px 22px;font-weight: 500;}
 .anti-aging01 .section03 .cont03_cont ul li p{font-size:16px;line-height:22px;text-align: left;padding-top: 23px;}
 .anti-aging01 .section03 .cont03_cont ul li:last-child p{padding-top:0}
 .anti-aging01 .section03 .cont03_cont ul li:after{content:'';background:url("../img/anti_ghktkfvy.png") no-repeat;width:52px;height:30px;position: absolute;right:-71px;top:252px;}
@@ -641,7 +641,7 @@ display:flex;    align-items: center;flex-direction: column;justify-content: cen
 .acne01 .section02 .cont02_w{    background: url("../img/acne01_se01cont01w_bg1_qm.png") 50% 50% / cover no-repeat; width: 100%;height: 100%;padding: 150px 0;}
 .acne01 .section02 .cont03_cont ul.pc_cont_480 {display: flex !important;gap: 74px;padding-top: 60px;}
 .acne01 .section02 .cont03_cont ul li { position: relative;padding-top: 35px; width: 308px;height: 301px;background: #e27384;color: #fff;padding-lefT: 33px; align-items: flex-start;gap: 16px;display: flex;flex-direction: column;justify-content: flex-start;border-radius: 20px;border: 1px solid #e27384;}
-.acne01 .section02 .cont03_cont ul li span{font-family: 'EBGaramond-Regular';font-size:14px;border: 1px solid #fff;border-radius: 100%;padding:7px 22px;font-weight: 500;}
+.acne01 .section02 .cont03_cont ul li span{font-family: 'EBGaramond-Regular', 'QM Pretendard';font-size:14px;border: 1px solid #fff;border-radius: 100%;padding:7px 22px;font-weight: 500;}
 .acne01 .section02 .cont03_cont ul li p{font-size:16px;line-height:22px;text-align: left;padding-top: 11px;color: #fff;}
 .acne01 .section02 .cont03_cont ul li:last-child p{padding-top:0}
 .acne01 .section02 .cont03_cont ul{gap:88px;padding-top: 60px;}
@@ -833,7 +833,7 @@ margin-bottom: 0px;display:flex;align-items: center;justify-content: center;padd
 .solu_content02 .right ul{display:flex;flex-direction: column;gap: 27px;}
 .solu_content02 .right ul li{display:flex;color:#fff;border: 1px solid #979591;display:flex;gap: 12px;align-items: center;
 width:578px;height:52px;border-radius:50px;    padding-left: 27px;}
-.solu_content02 .right ul li span{font-family: 'EBGaramond-Regular';font-size:17px}
+.solu_content02 .right ul li span{font-family: 'EBGaramond-Regular', 'QM Pretendard';font-size:17px}
 .solu_content02 .right ul li p{text-align: left;padding-bottom:0;font-size:17px}
 .redness_vessel01 .cont03_cont .solu_content02 .right .tx_bx p{padding-bottom:0;font-size:17px}
 .redness_vessel01 .section03 .cont04_cont{background: url("../img/scar_se02_con03bg_qm.png") 50% 100% / cover no-repeat;width:100%;height:100%;}
@@ -867,7 +867,7 @@ width:578px;height:52px;border-radius:50px;    padding-left: 27px;}
 
 .step{width:329px;height:207px;border-radius:10px;border:1px solid #e27384;background:#e27384;display: flex;gap:24px;flex-direction: column;justify-content: center;}
 .step h1 {font-size:22px;color:#fff;font-weight: 700;}
-.step h1 span{font-family: 'EBGaramond-Regular';font-size:20px;font-weight: 500;}
+.step h1 span{font-family: 'EBGaramond-Regular', 'QM Pretendard';font-size:20px;font-weight: 500;}
 .step p{color:#fff;font-size:17px;line-height:26px;}
 .cont0201_c{display:flex;justify-content: space-between;}
 .cont0201_c .center{padding-left:53px;display: flex;flex-direction: column; gap: 74px;}
@@ -877,7 +877,7 @@ width:578px;height:52px;border-radius:50px;    padding-left: 27px;}
 .cont0201_c2{display:flex;gap:72px;justify-content: center;}
 .cont0201_c2 .right{display: flex;flex-direction: column;justify-content: space-between;}
 .cont0201_c2 .right li{gap: 20px;width:570px;height:63px;border-radius:10px;font-size:16px;color:#fff;background:#e27384;border: 2px solid #e27384;display: flex;align-items: center;padding-left: 38px;}
-.cont0201_c2 .right li span{font-family: 'EBGaramond-Regular';font-size:21px;}
+.cont0201_c2 .right li span{font-family: 'EBGaramond-Regular', 'QM Pretendard';font-size:21px;}
 
 .redness_vessel01 .section03 .cont03_cont .mimi_bx{height:252px;}
 .redness_vessel01 .section03 .cont03_cont .mimi_bx h1{font-weight:500}
