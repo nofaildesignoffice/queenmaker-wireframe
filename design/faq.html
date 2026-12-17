@@ -409,7 +409,61 @@ body.qm-wf.has-bar .quick_wrap{bottom:calc(3 * var(--qr) + 80px)}
 .qm-hist .qm-hist-sub{margin:22px 0 0;text-align:center;font-family:"QM Pretendard",sans-serif;color:#26211f}
 .qm-hist .qm-hist-sub b{display:block;font-size:22px;font-weight:600;line-height:1.5;word-break:keep-all}
 .qm-hist .qm-hist-sub span{display:block;margin-top:8px;font-size:16px;font-weight:400;line-height:1.7;color:#666;word-break:keep-all}
-@media (max-width:768px){.qm-hist .qm-hist-sub{margin-top:14px}.qm-hist .qm-hist-sub b{font-size:18px}.qm-hist .qm-hist-sub span{font-size:14.5px}}</style><style id="qm-typo-css">html body .split-lines span.sortsmillgoudy, html body .about_last .tx_bx h2.sortsmillgoudy,
+@media (max-width:768px){.qm-hist .qm-hist-sub{margin-top:14px}.qm-hist .qm-hist-sub b{font-size:18px}.qm-hist .qm-hist-sub span{font-size:14.5px}}</style><style id="qm-board-css">.qm-blt{display:flex;align-items:flex-end;margin-bottom:24px}
+.qm-blt .total{font-size:15px;color:#555}
+.qm-blt .total strong{font-weight:700;color:#e27384}
+.qm-blt .sch{margin-left:auto;width:max(300px,30%);display:flex;align-items:center;padding:14px 24px;background:#f7f2f2;border-radius:50px;font-size:15px}
+.qm-blt .sch input{flex:1;min-width:0;border:0;outline:0;background:transparent;font:inherit;font-weight:500;color:#26211f}
+.qm-blt .sch input::placeholder{color:#999;font-weight:300}
+.qm-blt .sch button{margin-left:12px;padding:0;border:0;background:none;cursor:pointer;line-height:0}
+.qm-blt .sch svg{width:18px;height:18px;fill:#e27384}
+.qm-bl{list-style:none;margin:0;padding:0}
+.qm-bl li a{display:flex;align-items:center;min-height:72px;padding:14px 32px;border-top:1px solid #e3dedd;color:inherit;text-decoration:none;transition:background-color .3s}
+.qm-bl li:last-child a{border-bottom:1px solid #e3dedd}
+.qm-bl li a:hover{background:#fbf8f8}
+.qm-bl .badge{flex:none;margin-right:16px;padding:.45em 1.25em;border-radius:100px;background:#e27384;color:#fff;font-size:12px;font-weight:700;line-height:1.3}
+.qm-bl .code{flex:none;width:3.2em;margin-right:16px;text-align:center;font-size:14px;font-weight:500;color:#aaa}
+.qm-bl .tit{flex:1;min-width:0;margin:0;padding-right:40px;font-size:17px;font-weight:700;color:#26211f;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.qm-bl .date{flex:none;width:7em;margin:0;text-align:center;font-size:14px;font-weight:500;color:#aaa}
+/* 자주 묻는 질문 : 같은 줄 모양 + 펼침 */
+.acc.qm-bl-acc{border-top:0}
+.qm-bl-acc .acc-item{border-bottom:0}
+.qm-bl-acc .acc-q{min-height:72px;padding:14px 32px;border-top:1px solid #e3dedd;justify-content:flex-start;gap:0;font-size:17px;font-weight:700;color:#26211f;background:transparent;transition:background-color .3s}
+.qm-bl-acc .acc-item:last-child{border-bottom:1px solid #e3dedd}
+.qm-bl-acc .acc-q:hover{background:#fbf8f8}
+.qm-bl-acc .acc-q .badge{flex:none;margin-right:16px;padding:.45em 1.25em;border-radius:100px;background:#e27384;color:#fff;font-size:12px;font-weight:700;line-height:1.3}
+.qm-bl-acc .acc-q .tit{flex:1;min-width:0;text-align:left;padding-right:24px}
+.qm-bl-acc .acc-q svg,.qm-bl-acc .acc-q i{flex:none;margin-left:auto;width:20px;height:20px;color:#aaa}
+.qm-bl-acc .acc-item.open .acc-q svg,.qm-bl-acc .acc-item.open .acc-q i{color:#e27384;transform:rotate(180deg)}
+.qm-bl-acc .acc-a{padding:24px 32px 28px 104px;background:#fbf8f8;font-size:15.5px;line-height:1.8;color:#555}
+.qm-bl-acc .acc-a::before{content:"A.";margin-right:8px;font-weight:700;color:#e27384}
+/* 페이지 번호 */
+.qm-pg{display:flex;align-items:center;justify-content:center;margin-top:70px}
+.qm-pg>a{line-height:1;cursor:pointer}
+.qm-pg>a svg{display:block;height:15px;width:auto;fill:#999;transition:fill .3s}
+.qm-pg>a:not(.none):hover svg{fill:#000}
+.qm-pg .none{opacity:.4;cursor:default}
+.qm-pg .prev{margin-left:20px}.qm-pg .next{margin-right:20px}
+.qm-pg ul{display:flex;align-items:center;margin:0 25px;padding:0;list-style:none}
+.qm-pg li{margin:0 2.5px}
+.qm-pg li a{display:block;width:38px;height:38px;border-radius:50%;line-height:38px;text-align:center;font-size:15px;color:#555;cursor:pointer;transition:background-color .4s,color .4s}
+.qm-pg li a:hover,.qm-pg li.active a{background:#e27384;color:#fff}
+.qm-pg li.active a{font-weight:700}
+@media (max-width:768px){
+ .qm-blt{margin-bottom:16px}.qm-blt .total{font-size:14px}
+ .qm-blt .sch{width:200px;padding:11px 18px;font-size:14px}
+ .qm-bl li a{flex-wrap:wrap;min-height:0;padding:15px 0}
+ .qm-bl .badge{margin:0 0 6px}.qm-bl .code{display:none}
+ .qm-bl .tit{flex:none;width:100%;padding:0;font-size:15px;white-space:normal}
+ .qm-bl .date{width:auto;margin-top:6px;text-align:left;font-size:13px}
+ .qm-bl li:has(.badge) .tit{margin-top:0}
+ .qm-bl-acc .acc-q{min-height:0;padding:16px 0;font-size:15px}
+ .qm-bl-acc .acc-q .badge{margin-right:10px;font-size:11px}
+ .qm-bl-acc .acc-q .tit{padding-right:12px}
+ .qm-bl-acc .acc-a{padding:18px 16px 20px;font-size:14.5px;line-height:1.7}
+ .qm-pg{margin-top:44px}.qm-pg ul{margin:0 14px}.qm-pg .prev{margin-left:12px}.qm-pg .next{margin-right:12px}
+ .qm-pg li a{width:34px;height:34px;line-height:34px;font-size:14px}
+}</style><style id="qm-typo-css">html body .split-lines span.sortsmillgoudy, html body .about_last .tx_bx h2.sortsmillgoudy,
 html body .qm-pore .pore-title, html body .qm-persp .comm-txt .tit h3, html body .qm-detail .eng-title,
 html body h1.sw_title{font-size:60px!important;line-height:1.15!important}
 html body .split-lines h1.single-line-inner, html body .about_last .tx_bx h1,
@@ -467,12 +521,12 @@ html body .qm-rv .qm-rv-body{max-height:calc(1.8em * 2)}
 <main>
 <section class="qm-hist"><h1>FAQ</h1><div class="qm-hist-sub"><b>자주 묻는 질문</b><span>수강 전에 가장 많이 묻는 것부터 모았어요</span></div></section>
 <section class="sec tone-a" style="padding-top:64px">
-<div class="wrap narrow" data-tabs="">
+<div class="wrap narrow" data-qm-board="" data-tabs="">
 <div class="tabs"><button class="on">클래스</button><button>결제 · 수강</button><button>재료 · 배송</button><button>판매 · 저작권</button></div>
-<div class="panel on"><div class="acc"><div class="acc-item"><button class="acc-q">오프라인 수업도 있나요?<i data-lucide="chevron-down"></i></button><div class="acc-a">강의는 VOD로 진행되고, 분기마다 오프라인 피드백데이(1타임 2시간, 최대 4명)가 열려요. 창작 기본과정 수강 기간에는 무료예요.</div></div><div class="acc-item"><button class="acc-q">어떤 과정부터 시작하면 좋을까요?<i data-lucide="chevron-down"></i></button><div class="acc-a">처음이라면 원데이 · 무료 클래스로 한 작품을 먼저 만들어 보세요. 내 디자인으로 판매까지 생각한다면 창작 기본과정을 추천해요.</div></div><div class="acc-item"><button class="acc-q">수강 기간은 얼마나 걸리나요?<i data-lucide="chevron-down"></i></button><div class="acc-a">창작 기본과정은 주말 3~4시간 기준 약 2개월이에요. 수강 기간은 365일이에요.</div></div><div class="acc-item"><button class="acc-q">자격증이 나오나요?<i data-lucide="chevron-down"></i></button><div class="acc-a">자격증은 발급되지 않아요. 협회에 속하지 않아 판매에 제약이 없어요.</div></div></div></div>
-<div class="panel"><div class="acc"><div class="acc-item"><button class="acc-q">결제는 어디서 하나요?<i data-lucide="chevron-down"></i></button><div class="acc-a">이 사이트에서 결제하고, 강의는 라이브클래스에서 시청해요.</div></div><div class="acc-item"><button class="acc-q">결제 후 강의는 언제부터 볼 수 있나요?<i data-lucide="chevron-down"></i></button><div class="acc-a">수강 등록 후 알림톡으로 안내해 드려요. <span class="ck">[클라이언트 확인 필요: 등록 소요 시간]</span></div></div><div class="acc-item"><button class="acc-q">할부가 되나요?<i data-lucide="chevron-down"></i></button><div class="acc-a">카드 할부가 가능해요. <span class="ck">[클라이언트 확인 필요: 할부 개월]</span></div></div><div class="acc-item"><button class="acc-q">환불은 어떻게 되나요?<i data-lucide="chevron-down"></i></button><div class="acc-a">수강 기간 경과율과 진도율 중 높은 비율을 공제해요. 디지털 자료를 열람한 경우 환불이 불가해요.</div></div></div></div>
-<div class="panel"><div class="acc"><div class="acc-item"><button class="acc-q">재료비는 별도인가요?<i data-lucide="chevron-down"></i></button><div class="acc-a">네. 창작 기본과정은 스타터 키트 170,000원(수강생 1회 특가, 단품 195,000원), 전체 재료 약 311,500원이에요.</div></div><div class="acc-item"><button class="acc-q">배송비는 얼마인가요?<i data-lucide="chevron-down"></i></button><div class="acc-a">10만원 미만 주문 시 3,000원이에요.</div></div><div class="acc-item"><button class="acc-q">수강생 전용 재료는 어떻게 사나요?<i data-lucide="chevron-down"></i></button><div class="acc-a">정규 과정을 결제하면 수강생 등급이 적용되고, 로그인 후 구매할 수 있어요.</div></div></div></div>
-<div class="panel"><div class="acc"><div class="acc-item"><button class="acc-q">만든 작품을 팔아도 되나요?<i data-lucide="chevron-down"></i></button><div class="acc-a">내가 디자인한 작품은 완제품 · 도안 · 키트 · 클래스 모두 판매할 수 있어요.</div></div><div class="acc-item"><button class="acc-q">강의 도안 그대로 만들어 팔아도 되나요?<i data-lucide="chevron-down"></i></button><div class="acc-a">강의 도안과 영상의 저작권은 퀸메이커에 있어 그대로 판매할 수 없어요.</div></div><div class="acc-item"><button class="acc-q">메종아르벨에 입점하려면요?<i data-lucide="chevron-down"></i></button><div class="acc-a">창작 기본과정 수료 후 기준을 통과한 작품이 입점해요. 자세한 내용은 입점 프로그램 페이지에서 확인하세요.</div></div></div></div>
+<div class="qm-blt"><div class="total">총 <strong>4</strong>건</div><div class="sch"><input aria-label="검색어를 입력해주세요." placeholder="검색어를 입력해주세요." type="text"/><button aria-label="검색" type="button"><svg aria-hidden="true" viewbox="0 0 512 512"><path d="M368 208A160 160 0 1 0 48 208a160 160 0 1 0 320 0zM337.1 371.1C301.7 399.2 256.8 416 208 416C93.1 416 0 322.9 0 208S93.1 0 208 0S416 93.1 416 208c0 48.8-16.8 93.7-44.9 129.1L505 471c9.4 9.4 9.4 24.6 0 33.9s-24.6 9.4-33.9 0L337.1 371.1z"></path></svg></button></div></div><div class="panel on"><div class="acc qm-bl-acc"><div class="acc-item"><button class="acc-q"><span class="badge">Q</span><span class="tit">오프라인 수업도 있나요?</span><i data-lucide="chevron-down"></i></button><div class="acc-a">강의는 VOD로 진행되고, 분기마다 오프라인 피드백데이(1타임 2시간, 최대 4명)가 열려요. 창작 기본과정 수강 기간에는 무료예요.</div></div><div class="acc-item"><button class="acc-q"><span class="badge">Q</span><span class="tit">어떤 과정부터 시작하면 좋을까요?</span><i data-lucide="chevron-down"></i></button><div class="acc-a">처음이라면 원데이 · 무료 클래스로 한 작품을 먼저 만들어 보세요. 내 디자인으로 판매까지 생각한다면 창작 기본과정을 추천해요.</div></div><div class="acc-item"><button class="acc-q"><span class="badge">Q</span><span class="tit">수강 기간은 얼마나 걸리나요?</span><i data-lucide="chevron-down"></i></button><div class="acc-a">창작 기본과정은 주말 3~4시간 기준 약 2개월이에요. 수강 기간은 365일이에요.</div></div><div class="acc-item"><button class="acc-q"><span class="badge">Q</span><span class="tit">자격증이 나오나요?</span><i data-lucide="chevron-down"></i></button><div class="acc-a">자격증은 발급되지 않아요. 협회에 속하지 않아 판매에 제약이 없어요.</div></div></div></div>
+<div class="panel"><div class="acc qm-bl-acc"><div class="acc-item"><button class="acc-q"><span class="badge">Q</span><span class="tit">결제는 어디서 하나요?</span><i data-lucide="chevron-down"></i></button><div class="acc-a">이 사이트에서 결제하고, 강의는 라이브클래스에서 시청해요.</div></div><div class="acc-item"><button class="acc-q"><span class="badge">Q</span><span class="tit">결제 후 강의는 언제부터 볼 수 있나요?</span><i data-lucide="chevron-down"></i></button><div class="acc-a">수강 등록 후 알림톡으로 안내해 드려요. <span class="ck">[클라이언트 확인 필요: 등록 소요 시간]</span></div></div><div class="acc-item"><button class="acc-q"><span class="badge">Q</span><span class="tit">할부가 되나요?</span><i data-lucide="chevron-down"></i></button><div class="acc-a">카드 할부가 가능해요. <span class="ck">[클라이언트 확인 필요: 할부 개월]</span></div></div><div class="acc-item"><button class="acc-q"><span class="badge">Q</span><span class="tit">환불은 어떻게 되나요?</span><i data-lucide="chevron-down"></i></button><div class="acc-a">수강 기간 경과율과 진도율 중 높은 비율을 공제해요. 디지털 자료를 열람한 경우 환불이 불가해요.</div></div></div></div>
+<div class="panel"><div class="acc qm-bl-acc"><div class="acc-item"><button class="acc-q"><span class="badge">Q</span><span class="tit">재료비는 별도인가요?</span><i data-lucide="chevron-down"></i></button><div class="acc-a">네. 창작 기본과정은 스타터 키트 170,000원(수강생 1회 특가, 단품 195,000원), 전체 재료 약 311,500원이에요.</div></div><div class="acc-item"><button class="acc-q"><span class="badge">Q</span><span class="tit">배송비는 얼마인가요?</span><i data-lucide="chevron-down"></i></button><div class="acc-a">10만원 미만 주문 시 3,000원이에요.</div></div><div class="acc-item"><button class="acc-q"><span class="badge">Q</span><span class="tit">수강생 전용 재료는 어떻게 사나요?</span><i data-lucide="chevron-down"></i></button><div class="acc-a">정규 과정을 결제하면 수강생 등급이 적용되고, 로그인 후 구매할 수 있어요.</div></div></div></div>
+<div class="panel"><div class="acc qm-bl-acc"><div class="acc-item"><button class="acc-q"><span class="badge">Q</span><span class="tit">만든 작품을 팔아도 되나요?</span><i data-lucide="chevron-down"></i></button><div class="acc-a">내가 디자인한 작품은 완제품 · 도안 · 키트 · 클래스 모두 판매할 수 있어요.</div></div><div class="acc-item"><button class="acc-q"><span class="badge">Q</span><span class="tit">강의 도안 그대로 만들어 팔아도 되나요?</span><i data-lucide="chevron-down"></i></button><div class="acc-a">강의 도안과 영상의 저작권은 퀸메이커에 있어 그대로 판매할 수 없어요.</div></div><div class="acc-item"><button class="acc-q"><span class="badge">Q</span><span class="tit">메종아르벨에 입점하려면요?</span><i data-lucide="chevron-down"></i></button><div class="acc-a">창작 기본과정 수료 후 기준을 통과한 작품이 입점해요. 자세한 내용은 입점 프로그램 페이지에서 확인하세요.</div></div></div></div>
 <p class="tip"><b>찾는 답이 없나요?</b> <a href="contact.html" style="text-decoration:underline">1:1 상담</a>이나 카카오톡 채널로 물어보세요.</p>
 </div>
 </section>
@@ -543,5 +597,15 @@ document.querySelectorAll('.car-wrap').forEach(w=>{const c=w.querySelector('.car
 <li class="quick_menu_list quick_menu_li_youtube"><a href="https://www.youtube.com/@%ED%80%B8%EB%A9%94%EC%9D%B4%EC%BB%A4_%ED%8B%B0%EC%95%84%EB%9D%BC%EA%B3%B5%EB%B0%A9" rel="noopener" target="_blank"><p class="normal pc_flex_768"><i class="quick_icon q_youtube"></i> 유튜브</p><i class="q_youtube m_quick_icon"></i></a></li>
 <li class="quick_menu_list quick_menu_li_insta"><a href="https://www.instagram.com/queenmaker_official/" rel="noopener" target="_blank"><p class="normal pc_flex_768"><i class="quick_icon q_insta"></i> 인스타</p><i class="q_insta m_quick_icon"></i></a></li>
 </ul></div>
-</div><script id="qm-quick-js" src="assets/qm/quick/qm-quick.js?v=c78ccd95"></script></body>
+</div><script id="qm-quick-js" src="assets/qm/quick/qm-quick.js?v=c78ccd95"></script><script id="qm-board-js">(function(){document.querySelectorAll('[data-qm-board]').forEach(function(w){
+ var inp=w.querySelector('.qm-blt input'),cnt=w.querySelector('.qm-blt strong');
+ function rows(){return w.querySelectorAll('.qm-bl li, .acc-item');}
+ function count(){var n=0;rows().forEach(function(r){var p=r.closest('.panel');if(r.style.display!=='none'&&(!p||p.classList.contains('on')))n++;});cnt.textContent=n;}
+ function run(){var q=(inp.value||'').trim().toLowerCase();rows().forEach(function(r){r.style.display=!q||r.textContent.toLowerCase().indexOf(q)>-1?'':'none';});count();}
+ inp.addEventListener('keyup',function(e){if(e.key==='Enter'||!inp.value)run();});
+ w.querySelector('.qm-blt button').addEventListener('click',run);
+ w.querySelectorAll('.tabs button').forEach(function(b){b.addEventListener('click',function(){setTimeout(count,0);});});
+ w.querySelectorAll('.qm-pg li a').forEach(function(a){a.addEventListener('click',function(){w.querySelectorAll('.qm-pg li').forEach(function(l){l.classList.remove('active')});a.parentNode.classList.add('active');});});
+ count();
+});})();</script></body>
 </html>
