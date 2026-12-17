@@ -402,7 +402,30 @@ body.has-bar{padding-bottom:76px}
 <link href="assets/qm/gnb/qm-gnb.css?v=dd1b7107" id="qm-gnb-css" rel="stylesheet"/><link href="assets/qm/quick/qm-quick.css?v=d08ec609" id="qm-quick-css" rel="stylesheet"/><style id="qm-wf-css">body.qm-wf{padding-top:90px}
 @media (max-width:768px){body.qm-wf{padding-top:80px}}
 body.qm-wf.has-bar .quick_wrap{bottom:calc(3 * var(--qr) + 80px)}
-</style></head>
+</style><style id="qm-wrv-css">.qm-wrv{padding:120px 0 150px;background:#fff;overflow:hidden}
+.qm-wrv .qm-wrv-head,.qm-wrv .qm-wrv-bar{--edge:max(24px,calc((100vw - 1152px) / 2));margin-left:var(--edge);margin-right:var(--edge)}
+.qm-wrv .qm-wrv-eng{display:block;font-family:"Sorts Mill Goudy",serif;font-size:60px;line-height:1.15;font-weight:400;color:#e27384;padding-bottom:17px;letter-spacing:0}
+.qm-wrv .qm-wrv-sub{margin:0;font-size:18px;font-weight:600;line-height:1.8;color:#3f3f3f}
+.qm-wrv-track{display:flex;gap:34px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;padding:75px max(24px,calc((100vw - 1152px) / 2)) 50px;scroll-padding-left:max(24px,calc((100vw - 1152px) / 2));scrollbar-width:none;cursor:grab}
+.qm-wrv-track::-webkit-scrollbar{display:none}
+.qm-wrv-track.is-drag{cursor:grabbing;scroll-snap-type:none;scroll-behavior:auto}
+.qm-wrv-card{flex:0 0 clamp(280px,25.3vw,420px);scroll-snap-align:start;display:flex;flex-direction:column;background:#fff;border:1px solid #c4c4c4;border-radius:23px;overflow:hidden;transition:transform .3s;user-select:none}
+.qm-wrv-card:hover{transform:translateY(-43px)}
+.qm-wrv-card .qm-rv-img{position:relative;width:100%;aspect-ratio:425/250;overflow:hidden;background:#f1efee}
+.qm-wrv-card .qm-rv-img img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .6s ease;pointer-events:none}
+.qm-wrv-card:hover .qm-rv-img img{transform:scale(1.05)}
+.qm-wrv-card .qm-rv-tx{display:flex;flex-direction:column;align-items:flex-start;padding:clamp(18px,2.2vw,38px) clamp(18px,2.4vw,42px) clamp(22px,2.6vw,44px);text-align:left}
+.qm-wrv-card .qm-rv-course{display:inline-flex;align-items:center;height:clamp(28px,2.1vw,38px);padding:0 clamp(12px,1vw,18px);border:1px solid #c4c4c4;border-radius:50px;font-size:clamp(12px,.83vw,14px);font-weight:600;color:#6f6f6f;transition:.4s;white-space:nowrap}
+.qm-wrv-card:hover .qm-rv-course{background:#000;border-color:#000;color:#fff}
+.qm-wrv-card .qm-rv-title{margin:clamp(14px,1.2vw,22px) 0 0;font-size:clamp(16px,1.35vw,23px);font-weight:700;line-height:1.45;color:#202020;word-break:keep-all;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.qm-wrv-card:hover .qm-rv-title{text-decoration:underline}
+.qm-wrv-card .qm-rv-body{margin:clamp(8px,.6vw,12px) 0 0;font-size:clamp(13px,.95vw,16px);font-weight:400;line-height:1.6;color:#666;word-break:keep-all;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;min-height:3.2em}
+.qm-wrv-card .qm-rv-body .ck{color:#666;border:0;background:none;padding:0;margin:0;font-size:inherit;font-weight:400}
+.qm-wrv-bar{position:relative;height:3px;margin-top:18px;background:rgba(0,0,0,.25)}
+.qm-wrv-bar i{position:absolute;left:0;top:0;bottom:0;width:0;background:#e27384;transition:width .6s ease}
+@media (max-width:1024px){.qm-wrv{padding:90px 0 110px}.qm-wrv .qm-wrv-eng{font-size:48px}.qm-wrv-track{gap:24px}.qm-wrv-card{flex-basis:44vw}}
+@media (max-width:768px){.qm-wrv{padding:70px 0 90px}.qm-wrv .qm-wrv-eng{font-size:36px;padding-bottom:10px}.qm-wrv .qm-wrv-sub{font-size:16px}
+  .qm-wrv-track{gap:16px;padding-top:40px;padding-bottom:30px}.qm-wrv-card{flex-basis:78vw;border-radius:18px}.qm-wrv-card:hover{transform:none}}</style><link href="assets/_ext/fonts.googleapis.com/css2__802f3215.css" id="qm-wrv-font" rel="stylesheet"/></head>
 <body class="qm-wf"><header class="qm-hd" data-hero="light" id="qm_hd">
 <a class="qm-hd__logo" href="index.html">
 <img alt="QUEENMAKER 퀸메이커 홈" height="52" src="assets/qm/qm_logo_color.png" width="468"/>
@@ -464,16 +487,7 @@ body.qm-wf.has-bar .quick_wrap{bottom:calc(3 * var(--qr) + 80px)}
 <p class="note mt16">파트 이름은 구조 예시예요. 실제 커리큘럼으로 교체합니다.</p>
 </div>
 </section>
-<section class="sec tone-b">
-<div class="wrap">
-<div class="head center"><p class="eyebrow">REVIEW</p><h2 class="h2">먼저 만들어 본 수강생들</h2></div>
-<div class="grid c3">
-<div class="review"><div class="ph"><i data-lucide="image"></i>후기 작품</div><div class="stars"><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i></div><h4>후기 제목</h4><p><span class="ck">[클라이언트 확인 필요: 리벳 과정 후기 원문 + 사용 동의]</span></p></div>
-<div class="review"><div class="ph"><i data-lucide="image"></i>후기 작품</div><div class="stars"><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i></div><h4>후기 제목</h4><p><span class="ck">[클라이언트 확인 필요: 후기 원문]</span></p></div>
-<div class="review"><div class="ph"><i data-lucide="image"></i>후기 작품</div><div class="stars"><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i></div><h4>후기 제목</h4><p><span class="ck">[클라이언트 확인 필요: 후기 원문]</span></p></div>
-</div>
-</div>
-</section>
+<section class="qm-wrv"><div class="qm-wrv-head"><span class="qm-wrv-eng">REVIEW</span><p class="qm-wrv-sub">먼저 만들어 본 수강생들</p></div><div class="qm-wrv-track"><article class="qm-wrv-card"><div class="qm-rv-img"><img alt="" loading="lazy" src="assets/qm/20240127_101926_4fe7d9e36d.webp"/></div><div class="qm-rv-tx"><span class="qm-rv-course">리벳 티아라 창작과정</span><h3 class="qm-rv-title">후기 제목</h3><p class="qm-rv-body"><span class="ck">[클라이언트 확인 필요: 리벳 과정 후기 원문 + 사용 동의]</span></p></div></article><article class="qm-wrv-card"><div class="qm-rv-img"><img alt="" loading="lazy" src="assets/qm/DSC08699_9c91b2050b.webp"/></div><div class="qm-rv-tx"><span class="qm-rv-course">리벳 티아라 창작과정</span><h3 class="qm-rv-title">후기 제목</h3><p class="qm-rv-body"><span class="ck">[클라이언트 확인 필요: 후기 원문]</span></p></div></article><article class="qm-wrv-card"><div class="qm-rv-img"><img alt="" loading="lazy" src="assets/qm/DSC08642_caa0afe7ba.jpg"/></div><div class="qm-rv-tx"><span class="qm-rv-course">리벳 티아라 창작과정</span><h3 class="qm-rv-title">후기 제목</h3><p class="qm-rv-body"><span class="ck">[클라이언트 확인 필요: 후기 원문]</span></p></div></article></div><div class="qm-wrv-bar"><i></i></div></section>
 <section class="sec tone-a" id="rv-price">
 <div class="wrap">
 <div class="pricebox">
@@ -588,5 +602,25 @@ document.querySelectorAll('.car-wrap').forEach(w=>{const c=w.querySelector('.car
 <li class="quick_menu_list quick_menu_li_youtube"><a href="https://www.youtube.com/@%ED%80%B8%EB%A9%94%EC%9D%B4%EC%BB%A4_%ED%8B%B0%EC%95%84%EB%9D%BC%EA%B3%B5%EB%B0%A9" rel="noopener" target="_blank"><p class="normal pc_flex_768"><i class="quick_icon q_youtube"></i> 유튜브</p><i class="q_youtube m_quick_icon"></i></a></li>
 <li class="quick_menu_list quick_menu_li_insta"><a href="https://www.instagram.com/queenmaker_official/" rel="noopener" target="_blank"><p class="normal pc_flex_768"><i class="quick_icon q_insta"></i> 인스타</p><i class="q_insta m_quick_icon"></i></a></li>
 </ul></div>
-</div><script id="qm-quick-js" src="assets/qm/quick/qm-quick.js?v=c78ccd95"></script></body>
+</div><script id="qm-quick-js" src="assets/qm/quick/qm-quick.js?v=c78ccd95"></script><script id="qm-wrv-js">(function(){
+  document.querySelectorAll('.qm-wrv').forEach(function(sec){
+    var t=sec.querySelector('.qm-wrv-track'),bar=sec.querySelector('.qm-wrv-bar i'),cards=t.querySelectorAll('.qm-wrv-card');
+    if(!t||!cards.length)return;
+    function step(){return cards.length>1?cards[1].offsetLeft-cards[0].offsetLeft:t.clientWidth;}
+    function upd(){var max=t.scrollWidth-t.clientWidth,n=cards.length,f;
+      if(max<=2)f=1;else if(t.scrollLeft>=max-2)f=1;else f=Math.min(n,Math.round(t.scrollLeft/step())+1)/n;
+      bar.style.width=(f*100)+'%';}
+    t.addEventListener('scroll',upd,{passive:true});window.addEventListener('resize',upd);upd();
+    var hold=false,timer=setInterval(function(){if(hold||document.hidden)return;var max=t.scrollWidth-t.clientWidth;if(max<=0)return;
+      t.scrollTo({left:t.scrollLeft+step()>max+2?0:t.scrollLeft+step()});},4000);
+    sec.addEventListener('mouseenter',function(){hold=true;});sec.addEventListener('mouseleave',function(){hold=false;});
+    t.addEventListener('touchstart',function(){hold=true;},{passive:true});
+    var down=false,x0=0,s0=0,moved=false;
+    t.addEventListener('mousedown',function(e){down=true;moved=false;x0=e.pageX;s0=t.scrollLeft;t.classList.add('is-drag');e.preventDefault();});
+    window.addEventListener('mousemove',function(e){if(!down)return;var dx=e.pageX-x0;if(Math.abs(dx)>4)moved=true;t.scrollLeft=s0-dx;});
+    window.addEventListener('mouseup',function(){if(!down)return;down=false;t.classList.remove('is-drag');
+      var st=step(),i=Math.round(t.scrollLeft/st);t.scrollTo({left:i*st});});
+    t.addEventListener('click',function(e){if(moved){e.preventDefault();e.stopPropagation();}},true);
+  });
+})();</script></body>
 </html>
