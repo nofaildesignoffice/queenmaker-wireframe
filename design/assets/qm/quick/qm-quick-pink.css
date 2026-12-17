@@ -1,0 +1,11 @@
+/* 퀵메뉴 배경 : 브랜드 핑크 */
+html body .quick_wrap .quick_btn:not(.topBtn_wrap){background:#e27384!important}
+html body .quick_wrap .quick_menu_list > a{background:#e27384;border-color:#e27384}
+html body .quick_wrap .quick_menu_list > a:hover{background:#fff;border-color:#e27384}
+html body .quick_wrap .quick_menu_wrap{right:0}
+@media (max-width:768px){html body .quick_wrap .quick_menu_list > a{background:transparent;border:0}
+html body .quick_wrap .m_quick_icon.q_online{background-image:url("icon_q_tel_m.png")!important}
+html body .quick_wrap .m_quick_icon.q_kakao{background-image:url("icon_q_kakao_m.png")!important}
+html body .quick_wrap .m_quick_icon.q_youtube{background-image:url("icon_q_youtube_m.png")!important}
+html body .quick_wrap .m_quick_icon.q_insta{background-image:url("icon_q_insta_m.png")!important}
+}
