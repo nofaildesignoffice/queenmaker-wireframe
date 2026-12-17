@@ -3,7 +3,7 @@
     var $ = window.jQuery;
     if($ && $.fn.slick && $('.qm-pore .step-slider').length){
       $('.qm-pore .step-slider').slick({
-        slidesToShow: 2.3, slidesToScroll: 1, infinite: false, arrows: false, dots: false, variableWidth: true,
+        slidesToShow: 1, slidesToScroll: 1, infinite: false, arrows: false, dots: false, variableWidth: true,
         responsive: [{ breakpoint: 1024, settings: { slidesToShow: 1, slidesToScroll: 1, centerMode: true, variableWidth: false, dots: true } }]
       });
       var $sl = $('.qm-pore .step-slider');

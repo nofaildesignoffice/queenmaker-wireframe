@@ -1040,7 +1040,7 @@ document.querySelectorAll('.car-wrap').forEach(w=>{const c=w.querySelector('.car
       var st=step(),i=Math.round(t.scrollLeft/st);t.scrollTo({left:i*st});});
     t.addEventListener('click',function(e){if(moved){e.preventDefault();e.stopPropagation();}},true);
   });
-})();</script><script id="qm-jq" src="assets/js/jquery-1.12.4.min.js"></script><script id="qm-slick-js" src="assets/qm/pore/slick.min.js?v=d5a61c74"></script><script id="qm-pore-js" src="assets/qm/pore/qm-pore.js?v=bd0c501c"></script><script id="qm-about-js">(function(){
+})();</script><script id="qm-jq" src="assets/js/jquery-1.12.4.min.js"></script><script id="qm-slick-js" src="assets/qm/pore/slick.min.js?v=d5a61c74"></script><script id="qm-pore-js" src="assets/qm/pore/qm-pore.js?v=7cc47f1a"></script><script id="qm-about-js">(function(){
   var els=document.querySelectorAll('.qm-about .reveal-up, .qm-persp .reveal-up');
   if(!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('active');});return;}
   var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('active');io.unobserve(e.target);}});},{threshold:0.2});
