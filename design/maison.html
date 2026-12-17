@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 
 <html lang="ko">
-<head><link href="assets/qm/font/qm-font.css?v=c7b632b1" id="qm-font-css" rel="stylesheet"/>
+<head><link href="assets/qm/font/qm-font.css?v=f2382f40" id="qm-font-css" rel="stylesheet"/>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
 <meta content="noindex, nofollow" name="robots"/>
@@ -402,7 +402,64 @@ body.has-bar{padding-bottom:76px}
 <link href="assets/qm/gnb/qm-gnb.css?v=dd1b7107" id="qm-gnb-css" rel="stylesheet"/><link href="assets/qm/quick/qm-quick.css?v=d08ec609" id="qm-quick-css" rel="stylesheet"/><style id="qm-wf-css">body.qm-wf{padding-top:90px}
 @media (max-width:768px){body.qm-wf{padding-top:80px}}
 body.qm-wf.has-bar .quick_wrap{bottom:calc(3 * var(--qr) + 80px)}
-</style></head>
+</style><style id="qm-ctitle-css">.qm-ctitle{width:100%;background:#fff;padding:140px 0}
+/* 오른쪽 배경 QM 심볼 (메인 클래스 섹션 워터마크와 같은 색·투명도, 화면 오른쪽으로 살짝 잘림) */
+.qm-ctitle{position:relative;overflow:hidden}
+.qm-ctitle .common-title{position:relative;z-index:1}
+.qm-ctitle .qm-ct-sym{position:absolute;top:50%;right:-5vw;width:min(44vw,760px);height:auto;transform:translateY(-50%);color:rgb(178,168,155);opacity:.15;pointer-events:none;z-index:0}
+@media (max-width:1024px){.qm-ctitle .qm-ct-sym{width:62vw;right:-12vw}}
+@media (max-width:768px){.qm-ctitle .qm-ct-sym{width:78vw;right:-22vw;top:auto;bottom:24px;transform:none}}
+.qm-ctitle .common-title{display:flex;flex-direction:column;justify-content:flex-start;align-items:flex-start;gap:20px;width:92%;max-width:1600px;margin-inline:auto;padding:0;text-align:left}
+.qm-ctitle .sub-title{margin:0;font-family:"TiemposFine", 'QM Pretendard', serif;font-size:60px;font-weight:400;line-height:1.15;color:#26211f}
+.qm-ctitle .sub-title .ko{display:block;margin-top:24px;font-family:'QM Pretendard', serif;font-size:28px;font-weight:600;line-height:1.5;letter-spacing:-0.01em;word-break:keep-all}
+.qm-ctitle .sub-menu{display:flex;flex-wrap:wrap;justify-content:flex-start;align-items:center;gap:12px;margin:0;padding:0;list-style:none}
+.qm-ctitle .sub-menu li{font-family:'QM Pretendard', serif;font-size:18px;font-weight:500;line-height:32px;color:#524242;word-break:keep-all}
+.qm-ctitle .common-title .main_btn{margin:20px 0 0}
+.qm-ctitle .reveal-up{opacity:0;animation-duration:1s;animation-timing-function:ease-out;animation-fill-mode:forwards}
+.qm-ctitle .reveal-up.active{animation-name:qmSlideUpFade}
+@keyframes qmSlideUpFade{from{opacity:0;transform:translateY(50px)}to{opacity:1;transform:translateY(0)}}
+html body .qm-store-last .tx_bx h2.sortsmillgoudy{padding:0 0 30px}
+html body .qm-store-last .tx_bx h1.qm-store-tx,html body .qm-store-last .tx_bx h1.qm-store-tx strong{font-size:18px!important;line-height:1.8!important}
+html body .qm-store-last .tx_bx h1.qm-store-tx{margin-bottom:40px}
+html body .about_last.qm-store-last{height:auto!important;padding:120px 0}
+.qm-store-list{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;width:92vw;max-width:1200px;margin:0 auto 50px;padding:0;list-style:none;text-align:left}
+.qm-store-list a{display:flex;flex-direction:column;gap:6px;color:#fff}
+.qm-store-list .ph{display:block;aspect-ratio:1/1;border-radius:14px;overflow:hidden;background:#3a3533;margin-bottom:12px}
+.qm-store-list .ph img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.qm-store-list a:hover .ph img{transform:scale(1.05)}
+.qm-store-list strong{font-size:17px;font-weight:600;line-height:1.4;color:#fff}
+.qm-store-list em{font-style:normal;font-size:15px;color:#d7d5d3}
+@media (max-width:1024px){html body .about_last.qm-store-last{padding:80px 0}.qm-store-list{grid-template-columns:repeat(2,1fr);gap:20px 14px}}
+@media (max-width:768px){.qm-store-list strong{font-size:15px}.qm-store-list em{font-size:14px}}
+@media (max-width:1280px){
+  html body .qm-store-last .tx_bx h1.qm-store-tx,html body .qm-store-last .tx_bx h1.qm-store-tx strong{font-size:17px!important}
+}
+@media (max-width:768px){
+  html body .qm-store-last .tx_bx h1.qm-store-tx,html body .qm-store-last .tx_bx h1.qm-store-tx strong{font-size:15px!important}
+  html body .qm-store-last .tx_bx h2.sortsmillgoudy{padding:0 0 20px}
+  html body .qm-store-last .tx_bx h1.qm-store-tx{margin-bottom:28px}
+}
+@media (max-width:1280px){
+  .qm-ctitle .sub-title{font-size:48px}
+  .qm-ctitle .sub-title .ko{font-size:24px}
+  .qm-ctitle .sub-menu li{font-size:17px}
+}
+@media (max-width:1024px){
+  .qm-ctitle{padding:80px 0}
+  .qm-ctitle .common-title{width:auto;margin:0 24px}
+  .qm-ctitle .sub-menu{gap:8px}
+}
+@media (max-width:768px){
+  .qm-ctitle .sub-title{font-size:36px}
+  .qm-ctitle .sub-title .ko{font-size:20px;margin-top:14px}
+  .qm-ctitle .sub-menu{flex-direction:column;align-items:flex-start;gap:0}
+  .qm-ctitle .sub-menu li{font-size:15px;line-height:1.8}
+  .qm-ctitle .sub-menu li.dot{display:none}
+}
+.qm-ctitle a.main_btn{display:inline-block;height:52px;padding:16px 36px;border-radius:43px;background:#e27384;color:#fff;font-family:"QM Pretendard",sans-serif;font-size:16px;font-weight:500;line-height:20px;text-decoration:none;transition:background .3s}
+.qm-ctitle a.main_btn:hover{background:#c95d6e}
+.qm-ctitle .sub-title,.qm-ctitle .sub-menu{color:#26211f}
+</style><link href="assets/qm/footer/qm-footer.css?v=46ab8a9c" id="qm-ft-css" rel="stylesheet"/></head>
 <body class="qm-wf"><header class="qm-hd" data-hero="light" id="qm_hd">
 <a class="qm-hd__logo" href="index.html">
 <img alt="QUEENMAKER 퀸메이커 홈" height="52" src="assets/qm/qm_logo_color.png" width="468"/>
@@ -419,8 +476,6 @@ body.qm-wf.has-bar .quick_wrap{bottom:calc(3 * var(--qr) + 80px)}
 <div class="gnb-menu-body"><section class="gnb-menu-col"><h2 class="gnb-col-title">브랜드</h2><ul class="gnb-col-links"><li><a href="about.html">브랜드 소개</a></li></ul></section><section class="gnb-menu-col"><h2 class="gnb-col-title">클래스</h2><ul class="gnb-col-links"><li><a href="class-basic.html">창작 기본과정</a></li><li><a href="class-rivet.html">리벳 티아라 창작과정</a></li><li><a href="class-oneday.html">원데이 · 무료 클래스</a></li></ul></section><section class="gnb-menu-col"><h2 class="gnb-col-title">Store</h2><ul class="gnb-col-links"><li><a href="store-kit.html">강의 재료 키트</a></li><li><a href="store-basic.html">기본 재료</a></li><li><a href="store-materials.html">전문가 재료</a></li></ul></section><section class="gnb-menu-col on"><h2 class="gnb-col-title">메종아르벨</h2><ul class="gnb-col-links"><li><a href="maison.html">입점 프로그램</a></li><li><a href="https://maisonarbel.com" rel="noopener" target="_blank">메종아르벨 바로가기</a></li></ul></section><section class="gnb-menu-col"><h2 class="gnb-col-title">고객센터</h2><ul class="gnb-col-links"><li><a href="notice.html">공지사항</a></li><li><a href="faq.html">자주 묻는 질문</a></li><li><a href="contact.html">1:1 상담</a></li></ul></section></div>
 </div>
 </nav>
-
-
 <main>
 <section class="subhero">
 <div class="wrap split">
@@ -467,51 +522,32 @@ body.qm-wf.has-bar .quick_wrap{bottom:calc(3 * var(--qr) + 80px)}
 </div>
 </div>
 </section>
-<section class="contact-us">
-<div class="wrap">
-<h2>입점 기준이 궁금하다면<br/>먼저 물어보세요</h2>
-<p>어떤 작품이 올라가는지, 언제 심사하는지 편하게 물어보세요.</p>
-<div class="btn-row"><div class="cta-item"><a class="btn btn-primary" href="contact.html">1:1 상담 신청하기</a><span class="micro">카카오톡 채널로도 편하게 물어보실 수 있어요</span></div></div>
-</div>
-</section>
+<section class="qm-ctitle"><svg aria-hidden="true" class="qm-ct-sym" focusable="false" viewbox="0 0 2184 1374" xmlns="http://www.w3.org/2000/svg"><path d="M483 1373C481 1373 475 1373 470 1372C446 1369 415 1363 392 1355C353 1342 311 1321 276 1297C134 1197 34 1014 7 804C-1 740 -2 668 4 602C23 393 114 205 250 96C316 44 386 13 465 2C482 0 542 -0 557 2C610 9 651 22 695 44C865 130 989 332 1019 572C1025 622 1028 679 1025 720C1022 763 1015 828 1013 830C1010 833 1009 829 1007 800C999 699 983 604 964 548C948 501 922 445 894 400C839 314 770 246 690 197C675 188 642 172 625 165C586 150 545 140 506 136C487 134 443 135 426 138C348 150 282 183 227 238C161 304 116 398 101 506C93 557 92 614 98 666C118 857 217 1038 360 1144C432 1199 514 1231 593 1238C611 1240 653 1239 669 1237C705 1231 742 1221 768 1207C812 1185 863 1147 908 1102C916 1094 924 1087 924 1087C925 1087 926 1088 927 1089C929 1091 927 1094 913 1117C863 1202 796 1270 724 1314C672 1345 620 1363 561 1372C550 1373 492 1374 483 1373ZM1059 1372C1058 1372 1038 1345 1015 1313C961 1236 965 1242 965 1237C965 1231 963 1234 1005 1175C1041 1124 1047 1115 1052 1097C1058 1080 1058 1083 1064 953C1065 937 1066 920 1066 915C1066 910 1066 906 1067 906C1067 907 1069 944 1072 990C1076 1078 1077 1083 1083 1101C1089 1120 1089 1120 1135 1185C1152 1209 1167 1231 1167 1233C1168 1234 1168 1237 1168 1239C1167 1243 1080 1367 1075 1371C1072 1374 1071 1374 1067 1374C1064 1374 1060 1373 1059 1372ZM1859 1317C1857 1316 1856 1313 1856 1309C1856 1307 1859 1305 1868 1301C1907 1279 1927 1255 1936 1217C1937 1210 1937 1169 1938 725L1938 240L1936 244C1935 247 1865 382 1781 544C1697 707 1621 853 1612 868C1587 913 1567 947 1561 952C1553 960 1543 964 1530 964C1518 964 1506 959 1498 950C1494 945 1473 909 1450 867C1439 845 1387 748 1374 724C1362 701 1326 635 1319 620C1315 613 1307 598 1302 588C1282 552 1257 505 1246 484C1240 471 1220 434 1203 402C1185 368 1167 335 1162 326C1158 317 1149 301 1143 290C1138 279 1129 262 1124 253C1103 213 1081 170 1066 142C1043 97 1042 97 1020 82C1009 74 1002 70 988 65C983 62 979 60 979 59C977 55 977 55 1071 55L1161 56L1192 113C1208 145 1301 319 1397 500L1572 830L1575 826C1576 823 1669 649 1780 439L1984 56L2082 56C2135 56 2181 56 2182 57C2183 57 2184 58 2184 59C2184 61 2182 62 2174 65C2161 70 2154 74 2140 83C2119 98 2102 117 2093 137L2090 146L2089 334C2089 437 2088 672 2088 857L2088 1192L2090 1207C2093 1225 2097 1241 2101 1250C2108 1266 2131 1286 2160 1302C2164 1304 2169 1307 2169 1308C2171 1311 2169 1315 2166 1317C2163 1318 1863 1318 1859 1317ZM868 998C866 997 857 985 832 950C800 905 799 902 799 898C799 894 800 891 832 846C862 804 866 798 870 797C877 794 877 794 913 845C931 871 947 893 947 895C948 897 948 899 947 901C947 902 931 925 913 951C886 990 879 998 877 999C873 1000 872 1000 868 998Z" fill="currentColor" fill-rule="evenodd"></path></svg><div class="common-title reveal-up"><h2 class="sub-title">QUEENMAKER<span class="ko">입점 기준이 궁금하다면<br/>먼저 물어보세요</span></h2><ul class="sub-menu"><li>어떤 작품이 올라가는지, 언제 심사하는지 편하게 물어보세요.</li><li class="dot">·</li><li>카카오톡 채널로도 편하게 물어보실 수 있어요</li></ul><a class="main_btn" href="contact.html">1:1 상담 신청하기</a></div></section>
 </main>
-<footer class="ft">
-<div class="wrap">
-<div class="ft-top">
-<div>
-<a class="logo" href="index.html"><span class="mark"><i data-lucide="crown"></i></span>QUEENMAKER</a>
-<p>와이어로 만드는 웨딩 액세서리,<br/>디자인부터 판매까지 배우는 곳</p>
+<footer class="qm-ft" id="qm_ft">
+<div class="qm-ft-in">
+<div class="qm-ft-logo"><a href="index.html"><img alt="QUEENMAKER 퀸메이커" height="54" src="assets/qm/qm_logo_white.png" width="483"/></a></div>
+<div class="qm-ft-wr">
+<div class="qm-ft-cnt qm-ft-company">
+<p><span>상호 : 퀸메이커(QUEENMAKER)</span> | <span>대표 : 구효은</span> | <span>사업자등록번호 : 473-56-00734</span><br/>
+<span>통신판매업신고 : 2023-서울종로-1586</span><br/>
+<span>주소 : 서울특별시 광진구 동일로38길 15, 1층 우측코너</span><br/>
+<span>이메일 : queenmaker.official@gmail.com</span> | <span>개인정보 보호책임자 : 구효은</span></p>
 </div>
-<div><h5>브랜드</h5><ul><li><a href="about.html">브랜드 소개</a></li></ul></div>
-<div><h5>클래스</h5><ul><li><a href="class-basic.html">창작 기본과정</a></li><li><a href="class-rivet.html">리벳 티아라 창작과정</a></li><li><a href="class-oneday.html">원데이 · 무료 클래스</a></li></ul></div>
-<div><h5>Store</h5><ul><li><a href="store-kit.html">강의 재료 키트</a></li><li><a href="store-basic.html">기본 재료</a></li><li><a href="store-materials.html">전문가 재료</a></li></ul></div>
-<div><h5>메종아르벨</h5><ul><li><a href="maison.html">입점 프로그램</a></li><li><a href="https://maisonarbel.com" rel="noopener" target="_blank">메종아르벨 바로가기</a></li></ul></div>
-<div><h5>고객센터</h5><ul><li><a href="notice.html">공지사항</a></li><li><a href="faq.html">자주 묻는 질문</a></li><li><a href="contact.html">1:1 상담</a></li><li>평일 오전 9시 - 오후 6시</li></ul></div>
+<div class="qm-ft-cnt qm-ft-cs">
+<p><span class="tel">상담 010-7526-6901</span><br/>평일 오전 9시 - 오후 6시<br/>
+<a href="contact.html">1:1 상담 신청</a> · <a href="faq.html">자주 묻는 질문</a> · <a href="notice.html">공지사항</a></p>
 </div>
-<div class="ft-legal"><a href="#">이용약관</a><a href="#">개인정보처리방침</a><a href="#">환불 및 취소 규정</a><a href="#">이메일 무단수집거부</a></div>
-<div class="ft-info">
-<span><b>상호</b>퀸메이커(QUEENMAKER)</span>
-<span><b>대표</b>구효은</span>
-<span><b>사업자등록번호</b>473-56-00734</span>
-<span><b>통신판매업신고</b>2023-서울종로-1586</span>
-<span><b>주소</b>서울특별시 광진구 동일로38길 15, 1층 우측코너</span>
-<span><b>전화</b>010-7526-6901</span>
-<span><b>이메일</b>queenmaker.official@gmail.com</span>
-<span><b>개인정보 보호책임자</b>구효은</span>
-</div>
-<div class="ft-bottom">
-<span>Copyright © 2026 QUEENMAKER. All Rights Reserved.</span>
-<div class="sns">
-<a aria-label="Instagram" href="https://www.instagram.com/queenmaker_official/" rel="noopener" target="_blank"><i data-lucide="instagram"></i></a>
-<a aria-label="YouTube" href="https://www.youtube.com/@%ED%80%B8%EB%A9%94%EC%9D%B4%EC%BB%A4_%ED%8B%B0%EC%95%84%EB%9D%BC%EA%B3%B5%EB%B0%A9" rel="noopener" target="_blank"><i data-lucide="youtube"></i></a>
-<a aria-label="카카오 채널" href="https://pf.kakao.com/_ZujkG" rel="noopener" target="_blank"><i data-lucide="message-circle"></i></a>
-<a aria-label="블로그" href="https://blog.naver.com/queenmaker_official" rel="noopener" target="_blank"><i data-lucide="pen-line"></i></a>
+<div class="qm-ft-cnt qm-ft-right">
+<a class="qm-ft-btn" href="https://www.instagram.com/queenmaker_official/" rel="noopener" target="_blank">INSTAGRAM<svg aria-hidden="true" class="qm-ft-arr" viewbox="0 0 14 14"><path d="M3 11L11 3M5 3h6v6" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"></path></svg></a>
+<a class="qm-ft-btn" href="https://www.youtube.com/@%ED%80%B8%EB%A9%94%EC%9D%B4%EC%BB%A4_%ED%8B%B0%EC%95%84%EB%9D%BC%EA%B3%B5%EB%B0%A9" rel="noopener" target="_blank">YOUTUBE<svg aria-hidden="true" class="qm-ft-arr" viewbox="0 0 14 14"><path d="M3 11L11 3M5 3h6v6" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"></path></svg></a>
+<a class="qm-ft-btn" href="https://pf.kakao.com/_ZujkG" rel="noopener" target="_blank">KAKAO<svg aria-hidden="true" class="qm-ft-arr" viewbox="0 0 14 14"><path d="M3 11L11 3M5 3h6v6" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"></path></svg></a>
 </div>
 </div>
+<div class="qm-ft-policy"><a href="#">이용약관</a><a href="#"><b>개인정보처리방침</b></a><a href="#">환불 및 취소 규정</a><a href="#">이메일 무단수집거부</a></div>
+<div class="qm-ft-copy">COPYRIGHT © 2026 QUEENMAKER. ALL RIGHTS RESERVED.</div>
 </div>
 </footer>
-
-
 <script>
 lucide.createIcons();
 // header shrink + top button
@@ -554,5 +590,15 @@ document.querySelectorAll('.car-wrap').forEach(w=>{const c=w.querySelector('.car
 <li class="quick_menu_list quick_menu_li_youtube"><a href="https://www.youtube.com/@%ED%80%B8%EB%A9%94%EC%9D%B4%EC%BB%A4_%ED%8B%B0%EC%95%84%EB%9D%BC%EA%B3%B5%EB%B0%A9" rel="noopener" target="_blank"><p class="normal pc_flex_768"><i class="quick_icon q_youtube"></i> 유튜브</p><i class="q_youtube m_quick_icon"></i></a></li>
 <li class="quick_menu_list quick_menu_li_insta"><a href="https://www.instagram.com/queenmaker_official/" rel="noopener" target="_blank"><p class="normal pc_flex_768"><i class="quick_icon q_insta"></i> 인스타</p><i class="q_insta m_quick_icon"></i></a></li>
 </ul></div>
-</div><script id="qm-quick-js" src="assets/qm/quick/qm-quick.js?v=c78ccd95"></script></body>
+</div><script id="qm-quick-js" src="assets/qm/quick/qm-quick.js?v=c78ccd95"></script><script id="qm-ctitle-js">(function(){
+  function init(){
+    var els = document.querySelectorAll('.qm-ctitle .reveal-up');
+    if(!('IntersectionObserver' in window)){ els.forEach(function(e){ e.classList.add('active'); }); return; }
+    var io = new IntersectionObserver(function(es){
+      es.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('active'); io.unobserve(e.target); } });
+    }, {threshold: 0.3});
+    els.forEach(function(e){ io.observe(e); });
+  }
+  if(document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init); else init();
+})();</script></body>
 </html>
