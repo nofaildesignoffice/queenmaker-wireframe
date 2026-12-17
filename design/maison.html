@@ -467,7 +467,28 @@ html body .about_last.qm-store-last{height:auto!important;padding:120px 0}
 .qm-steps li .st b{display:block;margin-top:4px;font-size:17px;font-weight:700;line-height:1.4;word-break:keep-all}
 .qm-steps li p{margin:0;font-size:14px;font-weight:400;line-height:1.5;color:#fff;word-break:keep-all}
 @media (max-width:1024px){.qm-steps{gap:40px}.qm-steps li:not(:last-child)::after{right:-37px;width:34px}.qm-steps li .st b{font-size:15px}.qm-steps li p{font-size:13px}}
-@media (max-width:768px){.qm-steps{flex-direction:column;gap:14px;margin-top:30px}.qm-steps li{flex:none;min-height:0;padding:22px 20px}.qm-steps li:not(:last-child)::after{display:none}}</style><style id="qm-alt-css">.qm-alt{position:relative;display:flex;flex-direction:column;gap:90px;margin:64px 0 0;padding:0;list-style:none}
+@media (max-width:768px){.qm-steps{flex-direction:column;gap:14px;margin-top:30px}.qm-steps li{flex:none;min-height:0;padding:22px 20px}.qm-steps li:not(:last-child)::after{display:none}}</style><style id="qm-faq-css">.qm-faq{display:flex;flex-direction:column;align-items:center;gap:56px}
+.qm-faq .tt{display:flex;flex-direction:column;align-items:center;gap:22px;text-align:center}
+.qm-faq .tt h2{margin:0;font-family:"TiemposFine",serif;font-size:60px;font-weight:400;line-height:1;color:#26211f}
+.qm-faq .tt p{margin:0;font-family:"QM Pretendard",sans-serif;font-size:22px;font-weight:500;color:#333;word-break:keep-all}
+.qm-faq ul{width:100%;margin:0;padding:0;list-style:none}
+.qm-faq li{display:flex;flex-direction:column;gap:5px;overflow:hidden}
+.qm-faq .q{position:relative;display:flex;justify-content:center;align-items:center;width:100%;min-height:96px;padding:10px 80px;border:0;border-bottom:1px solid #ededee;background:transparent;cursor:pointer;font:inherit;transition:background-color .3s}
+.qm-faq li:first-child:not(.on) .q{border-top:1px solid #ededee}
+.qm-faq li:has(+ li.on) .q{border-bottom:none}
+.qm-faq .q span{font-size:19px;font-weight:600;line-height:1.5;color:#141414;word-break:keep-all;transition:color .3s}
+.qm-faq .q .ar{position:absolute;top:calc(50% - 6px);right:40px;color:#2c2626;transition:.3s}
+.qm-faq li.on .q{min-height:0;padding:30px 80px;background:#231815;border-radius:10px;border-bottom:none}
+.qm-faq li.on .q span{font-weight:700;color:#fff}
+.qm-faq li.on .q .ar{rotate:180deg;color:#fff}
+.qm-faq .a{max-height:0;overflow:hidden;background:#f8f8f8;border-radius:10px;transition:max-height .45s cubic-bezier(.4,0,.2,1)}
+.qm-faq .a p{margin:0;padding:36px 46px;text-align:center;font-size:17px;font-weight:500;line-height:1.9;color:#444;word-break:keep-all}
+.qm-faq .a p b{color:#26211f}
+@media (max-width:1024px){.qm-faq .tt h2{font-size:48px}}
+@media (max-width:768px){.qm-faq{gap:36px}.qm-faq .tt{gap:14px}.qm-faq .tt h2{font-size:36px}.qm-faq .tt p{font-size:17px}
+.qm-faq .q,.qm-faq li.on .q{min-height:68px;padding:16px 44px 16px 20px;justify-content:flex-start}
+.qm-faq .q span{font-size:15px;text-align:left}.qm-faq .q .ar{width:15px;right:18px}
+.qm-faq .a p{padding:22px 20px;font-size:14.5px;line-height:1.7;text-align:left}}</style><style id="qm-alt-css">.qm-alt{position:relative;display:flex;flex-direction:column;gap:90px;margin:64px 0 0;padding:0;list-style:none}
 .qm-alt::before{content:"";position:absolute;left:50%;top:-30px;bottom:-30px;width:1px;background:#e9e6e3}
 .qm-alt li{position:relative;display:grid;grid-template-columns:1fr 1fr;column-gap:120px;align-items:end}
 .qm-alt .tx{display:flex;flex-direction:column;gap:22px;padding-bottom:36px}
@@ -565,13 +586,7 @@ html body .qm-rv .qm-rv-body{max-height:calc(1.8em * 2)}
 </section>
 <section class="sec tone-a">
 <div class="wrap narrow">
-<div class="head center"><p class="eyebrow">FAQ</p><h2 class="h2">입점 전에 많이 묻는 것들</h2></div>
-<div class="acc">
-<div class="acc-item open"><button class="acc-q">메종아르벨은 어떤 곳인가요?<i data-lucide="chevron-down"></i></button><div class="acc-a">퀸메이커(대표 구효은)가 직접 운영하는 웨딩 액세서리 편집숍이에요. 퀸메이커 작품과 함께, 선별된 수강생 브랜드가 입점해 있어요.</div></div>
-<div class="acc-item"><button class="acc-q">수강하면 모두 입점할 수 있나요?<i data-lucide="chevron-down"></i></button><div class="acc-a">아니요. 수료 후 기준을 통과한 작품만 입점해요. <span class="ck">[클라이언트 확인 필요: 기준]</span></div></div>
-<div class="acc-item"><button class="acc-q">입점하면 얼마나 팔리나요?<i data-lucide="chevron-down"></i></button><div class="acc-a">얼마나 팔리는지는 작품과 운영에 따라 달라서, 미리 약속하지 않아요. 대신 실제로 팔린 사례와 공개된 숫자를 그대로 보여드려요.</div></div>
-<div class="acc-item"><button class="acc-q">메종아르벨 말고 다른 곳에서 팔아도 되나요?<i data-lucide="chevron-down"></i></button><div class="acc-a">네. 내가 디자인한 작품은 판매처를 자유롭게 정할 수 있어요. 완제품 · 도안 · 키트 · 클래스 모두 가능해요.</div></div>
-</div>
+<div class="qm-faq"><div class="tt"><h2>FAQ</h2><p>입점 전에 많이 묻는 것들</p></div><ul><li class="on"><button aria-expanded="true" class="q" type="button"><span>Q. 메종아르벨은 어떤 곳인가요?</span><svg aria-hidden="true" class="ar" fill="none" height="12" viewbox="0 0 25 12" width="25"><path d="M.9 10.14S7.91 4.66 12.4 1.14l11.5 9" stroke="currentColor" stroke-linecap="round" stroke-width="1.8"></path></svg></button><div class="a"><p><b>A.</b> 퀸메이커(대표 구효은)가 직접 운영하는 웨딩 액세서리 편집숍이에요. 퀸메이커 작품과 함께, 선별된 수강생 브랜드가 입점해 있어요.</p></div></li><li><button aria-expanded="false" class="q" type="button"><span>Q. 수강하면 모두 입점할 수 있나요?</span><svg aria-hidden="true" class="ar" fill="none" height="12" viewbox="0 0 25 12" width="25"><path d="M.9 10.14S7.91 4.66 12.4 1.14l11.5 9" stroke="currentColor" stroke-linecap="round" stroke-width="1.8"></path></svg></button><div class="a"><p><b>A.</b> 아니요. 수료 후 기준을 통과한 작품만 입점해요. <span class="ck">[클라이언트 확인 필요: 기준]</span></p></div></li><li><button aria-expanded="false" class="q" type="button"><span>Q. 입점하면 얼마나 팔리나요?</span><svg aria-hidden="true" class="ar" fill="none" height="12" viewbox="0 0 25 12" width="25"><path d="M.9 10.14S7.91 4.66 12.4 1.14l11.5 9" stroke="currentColor" stroke-linecap="round" stroke-width="1.8"></path></svg></button><div class="a"><p><b>A.</b> 얼마나 팔리는지는 작품과 운영에 따라 달라서, 미리 약속하지 않아요. 대신 실제로 팔린 사례와 공개된 숫자를 그대로 보여드려요.</p></div></li><li><button aria-expanded="false" class="q" type="button"><span>Q. 메종아르벨 말고 다른 곳에서 팔아도 되나요?</span><svg aria-hidden="true" class="ar" fill="none" height="12" viewbox="0 0 25 12" width="25"><path d="M.9 10.14S7.91 4.66 12.4 1.14l11.5 9" stroke="currentColor" stroke-linecap="round" stroke-width="1.8"></path></svg></button><div class="a"><p><b>A.</b> 네. 내가 디자인한 작품은 판매처를 자유롭게 정할 수 있어요. 완제품 · 도안 · 키트 · 클래스 모두 가능해요.</p></div></li></ul></div>
 </div>
 </section>
 <section class="qm-ctitle"><svg aria-hidden="true" class="qm-ct-sym" focusable="false" viewbox="0 0 2184 1374" xmlns="http://www.w3.org/2000/svg"><path d="M483 1373C481 1373 475 1373 470 1372C446 1369 415 1363 392 1355C353 1342 311 1321 276 1297C134 1197 34 1014 7 804C-1 740 -2 668 4 602C23 393 114 205 250 96C316 44 386 13 465 2C482 0 542 -0 557 2C610 9 651 22 695 44C865 130 989 332 1019 572C1025 622 1028 679 1025 720C1022 763 1015 828 1013 830C1010 833 1009 829 1007 800C999 699 983 604 964 548C948 501 922 445 894 400C839 314 770 246 690 197C675 188 642 172 625 165C586 150 545 140 506 136C487 134 443 135 426 138C348 150 282 183 227 238C161 304 116 398 101 506C93 557 92 614 98 666C118 857 217 1038 360 1144C432 1199 514 1231 593 1238C611 1240 653 1239 669 1237C705 1231 742 1221 768 1207C812 1185 863 1147 908 1102C916 1094 924 1087 924 1087C925 1087 926 1088 927 1089C929 1091 927 1094 913 1117C863 1202 796 1270 724 1314C672 1345 620 1363 561 1372C550 1373 492 1374 483 1373ZM1059 1372C1058 1372 1038 1345 1015 1313C961 1236 965 1242 965 1237C965 1231 963 1234 1005 1175C1041 1124 1047 1115 1052 1097C1058 1080 1058 1083 1064 953C1065 937 1066 920 1066 915C1066 910 1066 906 1067 906C1067 907 1069 944 1072 990C1076 1078 1077 1083 1083 1101C1089 1120 1089 1120 1135 1185C1152 1209 1167 1231 1167 1233C1168 1234 1168 1237 1168 1239C1167 1243 1080 1367 1075 1371C1072 1374 1071 1374 1067 1374C1064 1374 1060 1373 1059 1372ZM1859 1317C1857 1316 1856 1313 1856 1309C1856 1307 1859 1305 1868 1301C1907 1279 1927 1255 1936 1217C1937 1210 1937 1169 1938 725L1938 240L1936 244C1935 247 1865 382 1781 544C1697 707 1621 853 1612 868C1587 913 1567 947 1561 952C1553 960 1543 964 1530 964C1518 964 1506 959 1498 950C1494 945 1473 909 1450 867C1439 845 1387 748 1374 724C1362 701 1326 635 1319 620C1315 613 1307 598 1302 588C1282 552 1257 505 1246 484C1240 471 1220 434 1203 402C1185 368 1167 335 1162 326C1158 317 1149 301 1143 290C1138 279 1129 262 1124 253C1103 213 1081 170 1066 142C1043 97 1042 97 1020 82C1009 74 1002 70 988 65C983 62 979 60 979 59C977 55 977 55 1071 55L1161 56L1192 113C1208 145 1301 319 1397 500L1572 830L1575 826C1576 823 1669 649 1780 439L1984 56L2082 56C2135 56 2181 56 2182 57C2183 57 2184 58 2184 59C2184 61 2182 62 2174 65C2161 70 2154 74 2140 83C2119 98 2102 117 2093 137L2090 146L2089 334C2089 437 2088 672 2088 857L2088 1192L2090 1207C2093 1225 2097 1241 2101 1250C2108 1266 2131 1286 2160 1302C2164 1304 2169 1307 2169 1308C2171 1311 2169 1315 2166 1317C2163 1318 1863 1318 1859 1317ZM868 998C866 997 857 985 832 950C800 905 799 902 799 898C799 894 800 891 832 846C862 804 866 798 870 797C877 794 877 794 913 845C931 871 947 893 947 895C948 897 948 899 947 901C947 902 931 925 913 951C886 990 879 998 877 999C873 1000 872 1000 868 998Z" fill="currentColor" fill-rule="evenodd"></path></svg><div class="common-title reveal-up"><h2 class="sub-title">QUEENMAKER<span class="ko">입점 기준이 궁금하다면<br/>먼저 물어보세요</span></h2><ul class="sub-menu"><li>어떤 작품이 올라가는지, 언제 심사하는지 편하게 물어보세요.</li><li class="dot">·</li><li>카카오톡 채널로도 편하게 물어보실 수 있어요</li></ul><a class="main_btn" href="contact.html">1:1 상담 신청하기</a></div></section>
@@ -652,5 +667,11 @@ document.querySelectorAll('.car-wrap').forEach(w=>{const c=w.querySelector('.car
     els.forEach(function(e){ io.observe(e); });
   }
   if(document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init); else init();
-})();</script></body>
+})();</script><script id="qm-faq-js">(function(){document.querySelectorAll('.qm-faq').forEach(function(f){
+ var items=f.querySelectorAll('li');
+ function set(li,on){var a=li.querySelector('.a');li.classList.toggle('on',on);li.querySelector('.q').setAttribute('aria-expanded',on);a.style.maxHeight=on?a.scrollHeight+'px':'0px';}
+ items.forEach(function(li){if(li.classList.contains('on'))set(li,true);
+  li.querySelector('.q').addEventListener('click',function(){var on=!li.classList.contains('on');items.forEach(function(x){set(x,false)});if(on)set(li,true);});});
+ window.addEventListener('resize',function(){items.forEach(function(li){if(li.classList.contains('on'))set(li,true)})});
+});})();</script></body>
 </html>
