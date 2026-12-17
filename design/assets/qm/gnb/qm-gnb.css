@@ -1025,6 +1025,18 @@
 .qm-hd.is-menu-open .qm-gnb{opacity:0;pointer-events:none}
 .qm-hd.is-menu-open .qm-gnb ul{pointer-events:none}
 
+/* ---------- GNB 호버 하위메뉴 박스 ---------- */
+.qm-gnb > ul > li{position:relative;display:flex;align-items:center;height:90px}
+.qm-gnb-sub{position:absolute;top:100%;left:50%;min-width:180px;padding-top:0;transform:translate(-50%,8px);opacity:0;visibility:hidden;pointer-events:none;transition:opacity .25s ease,transform .25s ease,visibility 0s linear .25s}
+.qm-gnb-sub ul{display:flex!important;flex-direction:column;gap:0!important;margin:0;padding:12px 0!important;list-style:none;background:#fff;border:1px solid #EDEDEE;border-radius:14px;box-shadow:0 12px 32px rgba(0,0,0,.10)}
+.qm-gnb-sub li{display:block}
+.qm-gnb .qm-gnb-sub a{display:block;padding:10px 24px;font-size:15px;font-weight:500;color:#333!important;white-space:nowrap;text-align:center}
+.qm-gnb .qm-gnb-sub a::after{display:none}
+@media (hover:hover) and (pointer:fine){
+  .qm-gnb li.has-sub:hover .qm-gnb-sub,.qm-gnb li.has-sub:focus-within .qm-gnb-sub{opacity:1;visibility:visible;pointer-events:auto;transform:translate(-50%,0);transition:opacity .25s ease,transform .25s ease,visibility 0s}
+  .qm-gnb .qm-gnb-sub a:hover{color:var(--qm-accent)!important;background:#FAF6F6}
+}
+
 /* ---------- 햄버거 : Forward .toggle 그대로 ---------- */
 .qm-burger{position:relative;z-index:2;width:35px;height:30px;padding:0;border:0;background:transparent;cursor:pointer;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;transition-duration:.5s}
 .qm-burger .bars{display:block;width:100%;height:4px;background-color:#262626;transition:background-color .3s}
