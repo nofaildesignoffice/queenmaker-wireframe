@@ -488,7 +488,18 @@ html body .about_last.qm-store-last{height:auto!important;padding:120px 0}
 @media (max-width:768px){.qm-faq{gap:36px}.qm-faq .tt{gap:14px}.qm-faq .tt h2{font-size:36px}.qm-faq .tt p{font-size:17px}
 .qm-faq .q,.qm-faq li.on .q{min-height:68px;padding:16px 44px 16px 20px;justify-content:flex-start}
 .qm-faq .q span{font-size:15px;text-align:left}.qm-faq .q .ar{width:15px;right:18px}
-.qm-faq .a p{padding:22px 20px;font-size:14.5px;line-height:1.7;text-align:left}}</style><style id="qm-alt-css">.qm-alt{position:relative;display:flex;flex-direction:column;gap:90px;margin:64px 0 0;padding:0;list-style:none}
+.qm-faq .a p{padding:22px 20px;font-size:14.5px;line-height:1.7;text-align:left}}</style><style id="qm-hero-css">/* 1. cellpark sub-history */
+.qm-hist{max-width:1920px;margin:0 auto;padding:110px max(5vw,calc(50vw - 800px)) 70px;background:#fff}
+.qm-hist h1{margin:0;padding-bottom:20px;color:#26211f;font-family:"TiemposFine",serif;font-size:60px;font-weight:400;line-height:normal;letter-spacing:-0.6px}
+.qm-hist p{margin:0;color:#524242;font-family:"QM Pretendard",sans-serif;font-size:18px;font-weight:500;line-height:32px;letter-spacing:-0.18px;word-break:keep-all}
+/* cellpark contact visual-img */
+.qm-visual{margin:0;padding:0;background:#fff}
+.qm-visual img{display:block;width:100%;aspect-ratio:1920/575;object-fit:cover}
+@media (max-width:1024px){.qm-hist{padding:70px 5% 40px}.qm-hist h1{padding-bottom:12px;font-size:min(10vw,40px)}.qm-hist p{font-size:16px;line-height:28px}}
+@media (max-width:768px){.qm-visual img{aspect-ratio:375/240}}
+/* reveal (cellpark reveal-up) */
+.qm-about .reveal-up{opacity:0;transform:translateY(50px);transition:opacity 1s ease-out,transform 1s ease-out}
+.qm-about .reveal-up.active{opacity:1;transform:none}</style><style id="qm-alt-css">.qm-alt{position:relative;display:flex;flex-direction:column;gap:90px;margin:64px 0 0;padding:0;list-style:none}
 .qm-alt::before{content:"";position:absolute;left:50%;top:-30px;bottom:-30px;width:1px;background:#e9e6e3}
 .qm-alt li{position:relative;display:grid;grid-template-columns:1fr 1fr;column-gap:120px;align-items:end}
 .qm-alt .tx{display:flex;flex-direction:column;gap:22px;padding-bottom:36px}
@@ -561,17 +572,7 @@ html body .qm-rv .qm-rv-body{max-height:calc(1.8em * 2)}
 </div>
 </nav>
 <main>
-<section class="subhero">
-<div class="wrap split">
-<div>
-<p class="eyebrow">메종아르벨 입점 프로그램</p>
-<h1>다 만들고 나서,<br/>어디에 팔지 막막하다면</h1>
-<p class="lead">메종아르벨은 퀸메이커가 직접 운영하는 웨딩 액세서리 편집숍이에요. 기준을 통과한 수강생 작품이 각자 브랜드 이름으로 올라가요.</p>
-<div class="btn-row"><a class="btn btn-primary" href="https://maisonarbel.com" rel="noopener" target="_blank">메종아르벨 둘러보기 <i data-lucide="external-link"></i></a><a class="btn btn-secondary" href="#mp-process">입점 과정 보기</a></div>
-</div>
-<div class="media"><div class="ph portrait"><i data-lucide="image"></i>메종아르벨 메인 화면 · 입점 브랜드 작품</div></div>
-</div>
-</section>
+<section class="qm-hist qm-about"><div class="brand-story reveal-up"><h1>Maison Arbel</h1><p>다 만들고 나서, 어디에 팔지 막막하다면<br/>메종아르벨은 퀸메이커가 직접 운영하는 웨딩 액세서리 편집숍이에요. 기준을 통과한 수강생 작품이 각자 브랜드 이름으로 올라가요.</p></div></section><section class="qm-visual qm-about"><img alt="메종아르벨 입점 브랜드 작품" class="reveal-up" src="assets/qm/20241104_144307_1d652e232f.jpg"/></section>
 <section class="sec tone-a">
 <div class="wrap">
 <div class="head center"><p class="eyebrow">혼자 팔아보면</p><h2 class="h2">혼자 팔아보려고 하면,<br/>보통 여기서 막혀요</h2></div>
@@ -673,5 +674,10 @@ document.querySelectorAll('.car-wrap').forEach(w=>{const c=w.querySelector('.car
  items.forEach(function(li){if(li.classList.contains('on'))set(li,true);
   li.querySelector('.q').addEventListener('click',function(){var on=!li.classList.contains('on');items.forEach(function(x){set(x,false)});if(on)set(li,true);});});
  window.addEventListener('resize',function(){items.forEach(function(li){if(li.classList.contains('on'))set(li,true)})});
-});})();</script></body>
+});})();</script><script id="qm-hero-js">(function(){
+  var els=document.querySelectorAll('.qm-about .reveal-up, .qm-persp .reveal-up');
+  if(!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('active');});return;}
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('active');io.unobserve(e.target);}});},{threshold:0.2});
+  els.forEach(function(e){io.observe(e);});
+})();</script></body>
 </html>
