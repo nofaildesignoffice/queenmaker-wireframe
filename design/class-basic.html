@@ -425,7 +425,53 @@ body.qm-wf.has-bar .quick_wrap{bottom:calc(3 * var(--qr) + 80px)}
 .qm-wrv-bar i{position:absolute;left:0;top:0;bottom:0;width:0;background:#e27384;transition:width .6s ease}
 @media (max-width:1024px){.qm-wrv{padding:90px 0 110px}.qm-wrv .qm-wrv-eng{font-size:48px}.qm-wrv-track{gap:24px}.qm-wrv-card{flex-basis:44vw}}
 @media (max-width:768px){.qm-wrv{padding:70px 0 90px}.qm-wrv .qm-wrv-eng{font-size:36px;padding-bottom:10px}.qm-wrv .qm-wrv-sub{font-size:16px}
-  .qm-wrv-track{gap:16px;padding-top:40px;padding-bottom:30px}.qm-wrv-card{flex-basis:78vw;border-radius:18px}.qm-wrv-card:hover{transform:none}}</style><link href="assets/_ext/fonts.googleapis.com/css2__802f3215.css" id="qm-wrv-font" rel="stylesheet"/><link href="assets/qm/footer/qm-footer.css?v=46ab8a9c" id="qm-ft-css" rel="stylesheet"/><link href="assets/qm/pore/slick.css?v=f38b2db1" id="qm-slick-css" rel="stylesheet"/><link href="assets/qm/pore/qm-pore.css?v=8b378a9a" id="qm-pore-css" rel="stylesheet"/><style id="qm-story-css">.qm-persp .comm-txt .desc p.qt{padding-left:20px;border-left:2px solid #e27384;font-size:min(4.6vw,20px);font-weight:600;line-height:1.7;color:#26211f}
+  .qm-wrv-track{gap:16px;padding-top:40px;padding-bottom:30px}.qm-wrv-card{flex-basis:78vw;border-radius:18px}.qm-wrv-card:hover{transform:none}}</style><link href="assets/_ext/fonts.googleapis.com/css2__802f3215.css" id="qm-wrv-font" rel="stylesheet"/><link href="assets/qm/footer/qm-footer.css?v=46ab8a9c" id="qm-ft-css" rel="stylesheet"/><link href="assets/qm/pore/slick.css?v=f38b2db1" id="qm-slick-css" rel="stylesheet"/><link href="assets/qm/pore/qm-pore.css?v=8b378a9a" id="qm-pore-css" rel="stylesheet"/><style id="qm-clip-css">.qm-clip{display:grid;grid-template-columns:minmax(0,1.85fr) minmax(0,1fr);gap:28px;align-items:stretch;margin-top:8px}
+.qm-clip-stage{position:relative;aspect-ratio:16/9;border-radius:16px;overflow:hidden;background:#1d1714}
+.qm-clip-stage img,.qm-clip-stage video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.qm-clip-stage img{transition:opacity .35s ease,transform .8s ease}
+.qm-clip-stage.is-swap img{opacity:0}
+.qm-clip-stage::after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,rgba(29,23,20,0) 45%,rgba(29,23,20,.78) 100%);pointer-events:none}
+.qm-clip-stage.is-playing::after,.qm-clip-stage.is-playing .qm-clip-cap,.qm-clip-stage.is-playing .qm-clip-play{display:none}
+.qm-clip-play{position:absolute;left:50%;top:50%;z-index:2;width:84px;height:84px;margin:-42px 0 0 -42px;border:0;border-radius:50%;background:rgba(253,249,246,.92);cursor:pointer;display:flex;align-items:center;justify-content:center;transition:transform .25s ease,background .25s ease;box-shadow:0 10px 30px rgba(0,0,0,.25)}
+.qm-clip-play svg{width:30px;height:30px;margin-left:5px;fill:#e27384}
+.qm-clip-play:hover{transform:scale(1.08);background:#fff}
+.qm-clip-cap{position:absolute;left:32px;right:32px;bottom:28px;z-index:1;color:#fff}
+.qm-clip-cap .n{display:inline-block;font-size:13px;font-weight:600;letter-spacing:.08em;color:#f4c8cf;margin-bottom:8px}
+.qm-clip-cap h3{margin:0;font-size:28px;font-weight:700;line-height:1.3;color:#fff}
+.qm-clip-cap p{margin:8px 0 0;font-size:16px;line-height:1.6;color:rgba(255,255,255,.85)}
+.qm-clip-soon{position:absolute;top:20px;right:20px;z-index:2;padding:8px 14px;border-radius:999px;background:rgba(29,23,20,.72);color:#fff;font-size:13px;opacity:0;transform:translateY(-6px);transition:opacity .25s,transform .25s;pointer-events:none}
+.qm-clip-stage.is-soon .qm-clip-soon{opacity:1;transform:none}
+.qm-clip-list{display:flex;flex-direction:column;gap:10px;margin:0;padding:0;list-style:none}
+.qm-clip-list li{flex:1 1 0;min-height:0}
+.qm-clip-item{display:flex;align-items:center;gap:14px;width:100%;height:100%;padding:8px 14px 8px 8px;border:1px solid #ececec;border-radius:12px;background:#fff;text-align:left;font:inherit;color:#1d1714;cursor:pointer;transition:border-color .2s,background .2s}
+.qm-clip-item:hover{border-color:#eb9da9}
+.qm-clip-item.on{border-color:#e27384;background:#fcf2f4}
+.qm-clip-th{position:relative;flex:0 0 auto;height:100%;aspect-ratio:16/9;border-radius:8px;overflow:hidden;background:#eee}
+.qm-clip-th img{width:100%;height:100%;object-fit:cover;display:block}
+.qm-clip-th::after{content:'';position:absolute;left:50%;top:50%;width:0;height:0;margin:-7px 0 0 -4px;border-style:solid;border-width:7px 0 7px 11px;border-color:transparent transparent transparent #fff;filter:drop-shadow(0 1px 3px rgba(0,0,0,.4))}
+.qm-clip-item.on .qm-clip-th::after{border-left-color:#e27384;filter:none}
+.qm-clip-tx{min-width:0}
+.qm-clip-tx b{display:block;font-size:16px;font-weight:700;line-height:1.4;color:#1d1714}
+.qm-clip-tx span{display:-webkit-box;-webkit-line-clamp:1;-webkit-box-orient:vertical;overflow:hidden;margin-top:4px;font-size:14px;line-height:1.5;color:#777}
+.qm-clip-item.on .qm-clip-tx b{color:#da495f}
+@media (max-width:1024px){
+  .qm-clip{grid-template-columns:1fr;gap:16px}
+  .qm-clip-list li{flex:none}
+  .qm-clip-th{height:auto;width:124px}
+}
+@media (max-width:768px){
+  .qm-clip-stage{border-radius:12px}
+  .qm-clip-play{width:60px;height:60px;margin:-30px 0 0 -30px}
+  .qm-clip-play svg{width:22px;height:22px;margin-left:4px}
+  .qm-clip-cap{left:18px;right:18px;bottom:16px}
+  .qm-clip-cap .n{font-size:11px;margin-bottom:4px}
+  .qm-clip-cap h3{font-size:19px}
+  .qm-clip-cap p{display:none}
+  .qm-clip-th{width:104px}
+  .qm-clip-tx b{font-size:15px}
+  .qm-clip-tx span{font-size:13px;-webkit-line-clamp:2}
+}
+</style><style id="qm-story-css">.qm-persp .comm-txt .desc p.qt{padding-left:20px;border-left:2px solid #e27384;font-size:min(4.6vw,20px);font-weight:600;line-height:1.7;color:#26211f}
 .qm-persp .comm-txt .desc p.qt cite{display:block;margin-top:8px;font-size:14px;font-style:normal;font-weight:400;color:#888}
 .qm-persp .comm-txt .desc p.sign{font-weight:700;color:#26211f}
 .qm-persp .comm-txt .desc p.badges{display:flex;flex-wrap:wrap;gap:8px}
@@ -576,14 +622,7 @@ html body .qm-rv .qm-rv-body{max-height:calc(1.8em * 2)}
 <h2 class="h2">대표가 강의에서<br/>실제로 하는 말을 짧게 담았어요</h2>
 <p class="desc">따라 만들기 전에 먼저 알아야 할 것들이에요.</p>
 </div>
-<div class="grid c3">
-<div class="card soft"><div class="ph wide"><i data-lucide="play-circle"></i>짧은 강의 클립</div><h4>도안만 보지 마세요</h4><p>도안은 참고만. 직접 놓아보고 내 걸로 만들어 보세요.</p></div>
-<div class="card soft"><div class="ph wide"><i data-lucide="play-circle"></i>짧은 강의 클립</div><h4>돈값 하는 디자인</h4><p>7천원 백반과 7만원 한식의 차이는 담는 디테일이에요.</p></div>
-<div class="card soft"><div class="ph wide"><i data-lucide="play-circle"></i>짧은 강의 클립</div><h4>같은 시간, 더 높은 값</h4><p>같은 시간을 들일 거면, 디테일을 챙겨서 제값을 받아요.</p></div>
-<div class="card soft"><div class="ph wide"><i data-lucide="play-circle"></i>짧은 강의 클립</div><h4>재료는 이것부터</h4><p>몇백 가지 재료 중에, 처음엔 많이 쓰는 꽃·수술·잎만.</p></div>
-<div class="card soft"><div class="ph wide"><i data-lucide="play-circle"></i>짧은 강의 클립</div><h4>꽃 하나만 바꿔도</h4><p>같은 구조에 꽃과 색만 바꾸면 전혀 다른 작품이 돼요.</p></div>
-<div class="card soft"><div class="ph wide"><i data-lucide="play-circle"></i>짧은 강의 클립</div><h4>남의 작품 보는 것도 공부</h4><p>피드백데이에선 다른 사람 작품을 보는 것만으로도 늘어요.</p></div>
-</div>
+<div class="qm-clip"><div class="qm-clip-stage"><img alt="도안만 보지 마세요" src="assets/qm/SNOW_20250902_153119_3a508d8c51.jpg"/><button aria-label="강의 클립 재생" class="qm-clip-play" type="button"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M6 4.5v15a1 1 0 0 0 1.5.86l12.5-7.5a1 1 0 0 0 0-1.72L7.5 3.64A1 1 0 0 0 6 4.5z"></path></svg></button><span class="qm-clip-soon">영상 준비 중이에요</span><div class="qm-clip-cap"><span class="n">CLIP 01</span><h3>도안만 보지 마세요</h3><p>도안은 참고만. 직접 놓아보고 내 걸로 만들어 보세요.</p></div></div><ul class="qm-clip-list"><li><button aria-pressed="true" class="qm-clip-item on" data-desc="도안은 참고만. 직접 놓아보고 내 걸로 만들어 보세요." data-n="01" data-poster="assets/qm/SNOW_20250902_153119_3a508d8c51.jpg" data-src="" data-title="도안만 보지 마세요" type="button"><span class="qm-clip-th"><img alt="" loading="lazy" src="assets/qm/SNOW_20250902_153119_3a508d8c51.jpg"/></span><span class="qm-clip-tx"><b>도안만 보지 마세요</b><span>도안은 참고만. 직접 놓아보고 내 걸로 만들어 보세요.</span></span></button></li><li><button aria-pressed="false" class="qm-clip-item" data-desc="7천원 백반과 7만원 한식의 차이는 담는 디테일이에요." data-n="02" data-poster="assets/qm/SNOW_20250902_153119_6294198039.jpg" data-src="" data-title="돈값 하는 디자인" type="button"><span class="qm-clip-th"><img alt="" loading="lazy" src="assets/qm/SNOW_20250902_153119_6294198039.jpg"/></span><span class="qm-clip-tx"><b>돈값 하는 디자인</b><span>7천원 백반과 7만원 한식의 차이는 담는 디테일이에요.</span></span></button></li><li><button aria-pressed="false" class="qm-clip-item" data-desc="같은 시간을 들일 거면, 디테일을 챙겨서 제값을 받아요." data-n="03" data-poster="assets/qm/SNOW_20250902_154501_e0e1a4b082.jpg" data-src="" data-title="같은 시간, 더 높은 값" type="button"><span class="qm-clip-th"><img alt="" loading="lazy" src="assets/qm/SNOW_20250902_154501_e0e1a4b082.jpg"/></span><span class="qm-clip-tx"><b>같은 시간, 더 높은 값</b><span>같은 시간을 들일 거면, 디테일을 챙겨서 제값을 받아요.</span></span></button></li><li><button aria-pressed="false" class="qm-clip-item" data-desc="몇백 가지 재료 중에, 처음엔 많이 쓰는 꽃·수술·잎만." data-n="04" data-poster="assets/qm/SNOW_20250827_155637_c8125a2e2a.jpg" data-src="" data-title="재료는 이것부터" type="button"><span class="qm-clip-th"><img alt="" loading="lazy" src="assets/qm/SNOW_20250827_155637_c8125a2e2a.jpg"/></span><span class="qm-clip-tx"><b>재료는 이것부터</b><span>몇백 가지 재료 중에, 처음엔 많이 쓰는 꽃·수술·잎만.</span></span></button></li><li><button aria-pressed="false" class="qm-clip-item" data-desc="같은 구조에 꽃과 색만 바꾸면 전혀 다른 작품이 돼요." data-n="05" data-poster="assets/qm/SNOW_20250902_153119_780fa7f51f.jpg" data-src="" data-title="꽃 하나만 바꿔도" type="button"><span class="qm-clip-th"><img alt="" loading="lazy" src="assets/qm/SNOW_20250902_153119_780fa7f51f.jpg"/></span><span class="qm-clip-tx"><b>꽃 하나만 바꿔도</b><span>같은 구조에 꽃과 색만 바꾸면 전혀 다른 작품이 돼요.</span></span></button></li><li><button aria-pressed="false" class="qm-clip-item" data-desc="피드백데이에선 다른 사람 작품을 보는 것만으로도 늘어요." data-n="06" data-poster="assets/qm/SNOW_20250902_154501_97734e8830.jpg" data-src="" data-title="남의 작품 보는 것도 공부" type="button"><span class="qm-clip-th"><img alt="" loading="lazy" src="assets/qm/SNOW_20250902_154501_97734e8830.jpg"/></span><span class="qm-clip-tx"><b>남의 작품 보는 것도 공부</b><span>피드백데이에선 다른 사람 작품을 보는 것만으로도 늘어요.</span></span></button></li></ul></div>
 </div>
 </section>
 <!-- 8. 다 해봤죠 : 메인 타깃(퇴근 후 부업 직장인 · 여러 공예 해본 금손) — 대표 서사 03:58 + 타깃의 문제 표 -->
@@ -1040,7 +1079,33 @@ document.querySelectorAll('.car-wrap').forEach(w=>{const c=w.querySelector('.car
       var st=step(),i=Math.round(t.scrollLeft/st);t.scrollTo({left:i*st});});
     t.addEventListener('click',function(e){if(moved){e.preventDefault();e.stopPropagation();}},true);
   });
-})();</script><script id="qm-jq" src="assets/js/jquery-1.12.4.min.js"></script><script id="qm-slick-js" src="assets/qm/pore/slick.min.js?v=d5a61c74"></script><script id="qm-pore-js" src="assets/qm/pore/qm-pore.js?v=7cc47f1a"></script><script id="qm-about-js">(function(){
+})();</script><script id="qm-jq" src="assets/js/jquery-1.12.4.min.js"></script><script id="qm-slick-js" src="assets/qm/pore/slick.min.js?v=d5a61c74"></script><script id="qm-pore-js" src="assets/qm/pore/qm-pore.js?v=7cc47f1a"></script><script id="qm-clip-js">(function(){
+  var w=document.querySelector('.qm-clip'); if(!w) return;
+  var st=w.querySelector('.qm-clip-stage'), img=st.querySelector('img'), cap=st.querySelector('.qm-clip-cap');
+  var items=w.querySelectorAll('.qm-clip-item'), cur=items[0], t;
+  function stop(){var v=st.querySelector('video'); if(v){v.pause(); v.remove();} st.classList.remove('is-playing','is-soon');}
+  function pick(b){
+    if(b===cur) return; stop(); cur.classList.remove('on'); cur.setAttribute('aria-pressed','false');
+    cur=b; b.classList.add('on'); b.setAttribute('aria-pressed','true');
+    st.classList.add('is-swap');
+    setTimeout(function(){
+      img.src=b.getAttribute('data-poster'); img.alt=b.getAttribute('data-title');
+      cap.querySelector('.n').textContent='CLIP '+b.getAttribute('data-n');
+      cap.querySelector('h3').textContent=b.getAttribute('data-title');
+      cap.querySelector('p').textContent=b.getAttribute('data-desc');
+      st.classList.remove('is-swap');
+    },200);
+    if(window.innerWidth<=1024) st.scrollIntoView({behavior:'smooth',block:'center'});
+  }
+  Array.prototype.forEach.call(items,function(b){b.addEventListener('click',function(){pick(b);});});
+  st.querySelector('.qm-clip-play').addEventListener('click',function(){
+    var src=cur.getAttribute('data-src');
+    if(!src){ st.classList.add('is-soon'); clearTimeout(t); t=setTimeout(function(){st.classList.remove('is-soon');},2200); return; }
+    var v=document.createElement('video'); v.src=src; v.controls=true; v.playsInline=true; v.poster=img.src;
+    st.appendChild(v); st.classList.add('is-playing'); v.play();
+  });
+})();
+</script><script id="qm-about-js">(function(){
   var els=document.querySelectorAll('.qm-about .reveal-up, .qm-persp .reveal-up');
   if(!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('active');});return;}
   var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('active');io.unobserve(e.target);}});},{threshold:0.2});
