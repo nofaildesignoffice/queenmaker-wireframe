@@ -471,6 +471,33 @@ body.qm-wf.has-bar .quick_wrap{bottom:calc(3 * var(--qr) + 80px)}
   .qm-clip-tx b{font-size:15px}
   .qm-clip-tx span{font-size:13px;-webkit-line-clamp:2}
 }
+</style><style id="qm-wq-css">.qm-wq{display:flex;flex-direction:column;gap:18px;max-width:760px;margin:0 auto}
+.qm-wq .qm-bb{display:flex;align-items:flex-end;gap:12px;max-width:86%}
+.qm-wq .qm-bb:nth-child(even){align-self:flex-end;flex-direction:row-reverse}
+.qm-wq .qm-bb .av{flex:0 0 44px;width:44px;height:44px;border-radius:50%;background:#fcf2f4;color:#e27384;display:flex;align-items:center;justify-content:center}
+.qm-wq .qm-bb .av svg{width:20px;height:20px}
+.qm-wq .qm-bb .tx{position:relative;padding:18px 22px;border-radius:22px 22px 22px 6px;background:#fff;border:1px solid #ececec;box-shadow:0 6px 18px rgba(29,23,20,.05)}
+.qm-wq .qm-bb:nth-child(even) .tx{border-radius:22px 22px 6px 22px}
+.qm-wq .qm-bb .tx::after{content:'';position:absolute;bottom:-1px;left:-9px;width:14px;height:14px;background:#fff;border-left:1px solid #ececec;border-bottom:1px solid #ececec;clip-path:polygon(100% 0,100% 100%,0 100%);border-radius:0 0 0 4px}
+.qm-wq .qm-bb:nth-child(even) .tx::after{left:auto;right:-9px;transform:scaleX(-1)}
+.qm-wq .qm-bb b{display:block;font-size:18px;font-weight:700;color:#1d1714;margin-bottom:4px}
+.qm-wq .qm-bb p{margin:0;font-size:15px;line-height:1.6;color:#666}
+.qm-wq-one{display:flex;justify-content:center;margin:56px 0 0}
+.qm-wq-one h3{position:relative;margin:0;padding:22px 34px;border-radius:999px;background:#e27384;color:#fff!important;font-size:22px!important;font-weight:700;line-height:1.45;text-align:center;box-shadow:0 12px 28px rgba(226,115,132,.28)}
+.qm-wq-one h3::after{content:'';position:absolute;left:50%;bottom:-10px;margin-left:-11px;border-style:solid;border-width:12px 11px 0;border-color:#e27384 transparent transparent}
+.qm-wq-big{margin:48px 0 0;text-align:center;font-size:clamp(26px,3.2vw,40px);line-height:1.4;font-weight:500;color:#1d1714;letter-spacing:-.02em;word-break:keep-all}
+@media (max-width:768px){
+  .qm-wq{gap:14px}
+  .qm-wq .qm-bb{max-width:94%}
+  .qm-wq .qm-bb .av{flex-basis:36px;width:36px;height:36px}
+  .qm-wq .qm-bb .av svg{width:17px;height:17px}
+  .qm-wq .qm-bb .tx{padding:14px 16px}
+  .qm-wq .qm-bb b{font-size:16px}
+  .qm-wq .qm-bb p{font-size:14px}
+  .qm-wq-one{margin-top:40px}
+  .qm-wq-one h3{padding:16px 22px;border-radius:24px;font-size:17px!important}
+  .qm-wq-big{margin-top:36px}
+}
 </style><style id="qm-story-css">.qm-persp .comm-txt .desc p.qt{padding-left:20px;border-left:2px solid #e27384;font-size:min(4.6vw,20px);font-weight:600;line-height:1.7;color:#26211f}
 .qm-persp .comm-txt .desc p.qt cite{display:block;margin-top:8px;font-size:14px;font-style:normal;font-weight:400;color:#888}
 .qm-persp .comm-txt .desc p.sign{font-weight:700;color:#26211f}
@@ -632,15 +659,8 @@ html body .qm-rv .qm-rv-body{max-height:calc(1.8em * 2)}
 <p class="eyebrow">같은 고민</p>
 <h2 class="h2">퇴근 후에 할 부업,<br/>이것저것 다 해보지 않았나요?</h2>
 </div>
-<div class="grid c2">
-<div class="qcard"><div class="icon-box"><i data-lucide="file-text"></i></div><div><b>블로그 · 애드센스를 해봤어요</b><p>남들 다 한다길래 시작했는데, 손에 잘 안 잡히더라고요.</p></div></div>
-<div class="qcard"><div class="icon-box"><i data-lucide="sparkles"></i></div><div><b>공예를 하나 더 배웠어요</b><p>할 줄 아는 건 많아졌는데, 이걸로 뭘 할 수 있는지는 여전히 모르겠어요.</p></div></div>
-<div class="qcard"><div class="icon-box"><i data-lucide="smartphone"></i></div><div><b>쇼츠 보고 따라 만들어 봤어요</b><p>반짝이는 공예 영상이 자꾸 떠서 따라 해봤는데, 흉내 내는 데서 끝났어요.</p></div></div>
-<div class="qcard"><div class="icon-box"><i data-lucide="monitor-play"></i></div><div><b>퇴근 후에 온라인 강의를 결제했어요</b><p>막혀도 그때그때 물어볼 데가 없어서 답답했어요.</p></div></div>
-</div>
-<div class="answer">
-<div><h3 style="color:#fff;font-size:20px">손재주는 있는데, 내 이름으로 내놓을 건 아직 없어요</h3><p>퇴근하고 시간 쪼개서 배우고, 만들어 봤는데. 왜 그럴까요?</p></div>
-</div>
+<div class="qm-wq"><div class="qm-bb"><span aria-hidden="true" class="av"><i data-lucide="file-text"></i></span><div class="tx"><b>블로그 · 애드센스를 해봤어요</b><p>남들 다 한다길래 시작했는데, 손에 잘 안 잡히더라고요.</p></div></div><div class="qm-bb"><span aria-hidden="true" class="av"><i data-lucide="sparkles"></i></span><div class="tx"><b>공예를 하나 더 배웠어요</b><p>할 줄 아는 건 많아졌는데, 이걸로 뭘 할 수 있는지는 여전히 모르겠어요.</p></div></div><div class="qm-bb"><span aria-hidden="true" class="av"><i data-lucide="smartphone"></i></span><div class="tx"><b>쇼츠 보고 따라 만들어 봤어요</b><p>반짝이는 공예 영상이 자꾸 떠서 따라 해봤는데, 흉내 내는 데서 끝났어요.</p></div></div><div class="qm-bb"><span aria-hidden="true" class="av"><i data-lucide="monitor-play"></i></span><div class="tx"><b>퇴근 후에 온라인 강의를 결제했어요</b><p>막혀도 그때그때 물어볼 데가 없어서 답답했어요.</p></div></div></div>
+<div class="qm-wq-one"><h3>손재주는 있는데, 내 이름으로 내놓을 건 아직 없어요</h3></div><p class="qm-wq-big">퇴근하고 시간 쪼개서 배우고, 만들어 봤는데. 왜 그럴까요?</p>
 <p class="note mt16 center">대표 인터뷰와 공예 강의 후기(클래스101 · 네이버 블로그 · 카페)에 실제로 나온 이야기예요.</p>
 </div>
 </section>
