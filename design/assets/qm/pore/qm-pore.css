@@ -44,6 +44,9 @@
   .qm-pore .step-slider .slick-dots li button{display:block;width:100%;height:100%;padding:0;border:none;border-radius:50%;background-color:#d6d6d6;font-size:0;text-indent:-9999px;cursor:pointer;transition:background-color .3s}
   .qm-pore .step-slider .slick-dots li.slick-active button{background-color:#231815}
 }
+/* 서브페이지용 : 제목 가운데 정렬 */
+.qm-pore.qm-pore-c .title-cont{justify-content:center;align-items:center;text-align:center}
+.qm-pore.qm-pore-c .title-cont .title-wrap{align-items:center}
 /* cellpark animation.css .reveal-up */
 .qm-pore.reveal-up{opacity:0;animation-duration:1s;animation-timing-function:ease-out;animation-fill-mode:forwards}
 .qm-pore.reveal-up.active{animation-name:qmSlideUpFade}
