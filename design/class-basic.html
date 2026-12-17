@@ -558,20 +558,6 @@ body.qm-wf.has-bar .quick_wrap{bottom:calc(3 * var(--qr) + 80px)}
 .qm-sold .grid > .card:hover{background:#fcf2f4;border-color:#f4c8cf;transform:rotate(-1.6deg) translateY(-6px);box-shadow:0 18px 40px rgba(226,115,132,.16)}
 .qm-sold .grid > .card:nth-child(even):hover{transform:rotate(1.6deg) translateY(-6px)}
 @media (hover:none){.qm-sold .grid > .card:hover{transform:none}}
-</style><style id="qm-cmp-css">.qm-cmp{border:0!important;border-radius:18px;overflow:hidden;background:#fff;box-shadow:0 10px 30px rgba(29,23,20,.06)}
-.qm-cmp table{width:100%;border-collapse:separate;border-spacing:0;min-width:640px}
-.qm-cmp th,.qm-cmp td{padding:20px 16px;border:0!important;border-bottom:1px solid #f3ece9!important;text-align:center;font-size:16px;color:#1d1714;background:#fff}
-.qm-cmp thead th{background:#fdf9f6;color:#1d1714;font-weight:700;font-size:15px;letter-spacing:-.01em}
-.qm-cmp thead th:last-child{background:#e27384;color:#fff}
-.qm-cmp tbody td:first-child{text-align:left;padding-left:28px;font-weight:600;background:#fff!important;color:#1d1714}
-.qm-cmp tbody td.hl:last-child{background:#fcf2f4!important;color:#da495f;font-weight:700}
-.qm-cmp tbody tr:last-child td{border-bottom:0!important}
-.qm-cmp .mk{display:inline-block;font-size:18px;line-height:1}
-.qm-cmp .mk.o{color:#e27384}
-.qm-cmp .mk.x{color:#c9c3bf}
-.qm-cmp .mk.t{color:#eb9da9}
-.qm-cmp tbody td.hl:last-child .mk{color:#da495f;margin-right:6px}
-@media (max-width:768px){.qm-cmp th,.qm-cmp td{padding:14px 10px;font-size:14px}.qm-cmp tbody td:first-child{padding-left:16px}}
 </style><style id="qm-who-css">.qm-who{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;margin:0;padding:0;list-style:none}
 .qm-who li{display:flex;flex-direction:column;gap:18px}
 .qm-who .im{aspect-ratio:4/5;border-radius:14px;overflow:hidden;background:#eee}
@@ -667,6 +653,27 @@ html body .qm-rv .qm-rv-body{max-height:calc(1.8em * 2)}
   .qm-chero .btn-row{margin-top:20px!important}
 }
 @media (prefers-reduced-motion:reduce){.qm-chero .qm-chero-bg img{animation:none;transform:none}}
+</style><style id="qm-cmp-css">.qm-cmp{border:0!important;border-radius:18px;overflow-x:auto;background:#fff;box-shadow:0 10px 30px rgba(29,23,20,.06)}
+.qm-cmp table{width:100%;border-collapse:separate;border-spacing:0}
+.qm-cmp.wide table{min-width:640px}
+.qm-cmp th,.qm-cmp td{padding:20px 16px;border:0!important;border-bottom:1px solid #f3ece9!important;text-align:center;font-size:16px;color:#1d1714;background:#fff;vertical-align:middle;word-break:keep-all}
+.qm-cmp thead th{background:#fdf9f6;color:#1d1714;font-weight:700;font-size:15px;letter-spacing:-.01em}
+.qm-cmp tbody td.c1{text-align:left;padding-left:28px;font-weight:600;background:#fff!important;color:#1d1714}
+.qm-cmp.hl-last thead th:last-child{background:#e27384;color:#fff}
+.qm-cmp.hl-last tbody td:last-child{background:#fcf2f4!important;color:#da495f;font-weight:700}
+.qm-cmp td.hl{background:#fff}
+.qm-cmp tbody tr:last-child td{border-bottom:0!important}
+.qm-cmp .note{display:block;margin-top:4px;font-size:13px;font-weight:400;color:#999}
+.qm-cmp .mk{display:inline-block;font-size:18px;line-height:1}
+.qm-cmp .mk.o{color:#e27384}
+.qm-cmp .mk.x{color:#c9c3bf}
+.qm-cmp .mk.t{color:#eb9da9}
+.qm-cmp.hl-last tbody td:last-child .mk{color:#da495f;margin-right:6px}
+@media (max-width:768px){.qm-cmp th,.qm-cmp td{padding:14px 10px;font-size:14px}.qm-cmp tbody td.c1{padding-left:16px}}
+.vsbox > .card.qm-vs-on{border:1.5px solid #e27384!important;background:#fcf2f4;box-shadow:0 12px 30px rgba(226,115,132,.12)}
+.vsbox > .card.qm-vs-on .num{color:#da495f}
+.vsbox > .card.qm-vs-on .list-check svg{color:#e27384;stroke:#e27384}
+.vsbox > .card:not(.qm-vs-on) .list-check svg{color:#c9c3bf;stroke:#c9c3bf}
 </style><style id="qm-white-css">section.sec.tone-b,section.pagehead,section.qm-pore{background:#fff!important}</style></head>
 <body class="has-bar qm-wf qm-ov"><header class="qm-hd" data-hero="dark" id="qm_hd">
 <a class="qm-hd__logo" href="index.html">
@@ -797,15 +804,15 @@ html body .qm-rv .qm-rv-body{max-height:calc(1.8em * 2)}
 </div>
 <div class="vsbox">
 <div class="card soft"><span class="num">다들 이렇게 해요</span><ul class="list-check"><li><i data-lucide="x"></i>부업거리 찾아 이것저것 배우기</li><li><i data-lucide="x"></i>수업 작품 그대로 따라 만들기</li><li><i data-lucide="x"></i>이걸 어떻게 팔지부터 고민하기</li><li><i data-lucide="x"></i>따라 만든 작품이라 내 걸로 못 내놓음</li><li><i data-lucide="x"></i>다른 부업 하나 더 찾기</li></ul></div>
-<div class="card" style="border:1.5px solid var(--text-black)"><span class="num">사실 이 순서예요</span><ul class="list-check"><li><i data-lucide="check"></i>퇴근 후 · 주말에 재료와 원리 익히기</li><li><i data-lucide="check"></i>꽃 · 디테일 바꿔 내 디자인 만들기</li><li><i data-lucide="check"></i>피드백데이에서 확인받기</li><li><i data-lucide="check"></i>내 디자인이 생기면 무엇을 팔지 고르기</li><li><i data-lucide="check"></i>완제품은 기준 통과 시 메종아르벨에서 판매 시작</li></ul></div>
+<div class="card qm-vs-on"><span class="num">사실 이 순서예요</span><ul class="list-check"><li><i data-lucide="check"></i>퇴근 후 · 주말에 재료와 원리 익히기</li><li><i data-lucide="check"></i>꽃 · 디테일 바꿔 내 디자인 만들기</li><li><i data-lucide="check"></i>피드백데이에서 확인받기</li><li><i data-lucide="check"></i>내 디자인이 생기면 무엇을 팔지 고르기</li><li><i data-lucide="check"></i>완제품은 기준 통과 시 메종아르벨에서 판매 시작</li></ul></div>
 </div>
-<div class="tbl mt40"><table>
+<div class="tbl mt40 qm-cmp hl-last"><table>
 <thead><tr><th>지금까지</th><th>순서를 바꾸면</th></tr></thead>
 <tbody>
-<tr><td>부업거리마다 새로 배우기</td><td class="hl">원리 하나로 계속 새 디자인</td></tr>
-<tr><td>따라 만든 작품</td><td class="hl">내 이름으로 내놓을 수 있는 작품</td></tr>
-<tr><td>퇴근 후 막히면 혼자 끙끙</td><td class="hl">피드백데이 · 카톡방에서 확인</td></tr>
-<tr><td>팔 곳부터 찾기</td><td class="hl">내 디자인 먼저, 완제품은 메종아르벨에서 판매 시작</td></tr>
+<tr><td class="c1">부업거리마다 새로 배우기</td><td class="hl">원리 하나로 계속 새 디자인</td></tr>
+<tr><td class="c1">따라 만든 작품</td><td class="hl">내 이름으로 내놓을 수 있는 작품</td></tr>
+<tr><td class="c1">퇴근 후 막히면 혼자 끙끙</td><td class="hl">피드백데이 · 카톡방에서 확인</td></tr>
+<tr><td class="c1">팔 곳부터 찾기</td><td class="hl">내 디자인 먼저, 완제품은 메종아르벨에서 판매 시작</td></tr>
 </tbody>
 </table></div>
 </div>
@@ -824,11 +831,11 @@ html body .qm-rv .qm-rv-body{max-height:calc(1.8em * 2)}
 <section class="sec tone-a" id="curriculum">
 <div class="wrap narrow">
 <div class="qm-faq qm-cur"><div class="tt"><h2>CURRICULUM</h2><p>한눈에 보는 12개 모듈</p><p class="sm">재료와 기본 스킬부터 잡고, 작품 종류를 하나씩 늘려가요.</p></div><ul><li class="on"><button aria-expanded="true" class="q" type="button"><span><em class="tg">01</em>재료 가이드</span><svg aria-hidden="true" class="ar" fill="none" height="12" viewbox="0 0 25 12" width="25"><path d="M.9 10.14S7.91 4.66 12.4 1.14l11.5 9" stroke="currentColor" stroke-linecap="round" stroke-width="1.8"></path></svg></button><div class="a"><p>와이어, 스톤, 진주, 부자재. 뭘 어떤 기준으로 고르는지부터 알려드려요<br/><span class="note">강의: 1-1 기본 재료 소개 · 1-2 스톤, 진주 비즈 종류 · 1-3 금속 재료 소개 · 수업자료 PDF</span></p></div></li><li><button aria-expanded="false" class="q" type="button"><span><em class="tg">02</em>기본 스킬</span><svg aria-hidden="true" class="ar" fill="none" height="12" viewbox="0 0 25 12" width="25"><path d="M.9 10.14S7.91 4.66 12.4 1.14l11.5 9" stroke="currentColor" stroke-linecap="round" stroke-width="1.8"></path></svg></button><div class="a"><p>와이어를 일정하게 꼬고, 끊기지 않게 잇는 손 연습<br/><span class="note">강의: 2-1 가지의 구조 이해하기 · 2-2 스톤 가지 만들기 · 2-3 진주, 비즈 가지 만들기 · 2-4 전문가처럼 꼬는 방법 · 2-5 디테일 · 2-6 꽃, 수술 사용 방법 · 2-7 잎 사용 방법 · 수업자료 PDF</span></p></div></li><li><button aria-expanded="false" class="q" type="button"><span><em class="tg">03</em>헤어핀</span><svg aria-hidden="true" class="ar" fill="none" height="12" viewbox="0 0 25 12" width="25"><path d="M.9 10.14S7.91 4.66 12.4 1.14l11.5 9" stroke="currentColor" stroke-linecap="round" stroke-width="1.8"></path></svg></button><div class="a"><p>가장 작은 작품으로 구조와 균형부터 익혀요<br/><span class="note">강의: 3-1 헤어핀 디자인 이론 · 3-2 헤어핀 디자인 실전 · 3-3 헤어핀 착용 방법 · 수업자료 PDF</span></p></div></li><li><button aria-expanded="false" class="q" type="button"><span><em class="tg">04</em>헤어콤</span><svg aria-hidden="true" class="ar" fill="none" height="12" viewbox="0 0 25 12" width="25"><path d="M.9 10.14S7.91 4.66 12.4 1.14l11.5 9" stroke="currentColor" stroke-linecap="round" stroke-width="1.8"></path></svg></button><div class="a"><p>빗에 단단히 고정하는 법, 꽂았을 때 편한 착용감<br/><span class="note">강의: 4-1 헤어콤 디자인 이론 · 4-2 헤어콤 디자인 실전 · 4-3 헤어콤 착용 방법 · 수업자료 PDF</span></p></div></li><li><button aria-expanded="false" class="q" type="button"><span><em class="tg">05</em>헤어피스</span><svg aria-hidden="true" class="ar" fill="none" height="12" viewbox="0 0 25 12" width="25"><path d="M.9 10.14S7.91 4.66 12.4 1.14l11.5 9" stroke="currentColor" stroke-linecap="round" stroke-width="1.8"></path></svg></button><div class="a"><p>빈 곳 없이 면을 채우고 볼륨을 살리는 구성<br/><span class="note">강의: 5-1 헤어피스 디자인 이론 · 5-2 헤어피스 디자인 실전 · 5-3 헤어피스 착용 방법 · 수업자료 PDF</span></p></div></li><li><button aria-expanded="false" class="q" type="button"><span><em class="tg">06</em>헤어밴드</span><svg aria-hidden="true" class="ar" fill="none" height="12" viewbox="0 0 25 12" width="25"><path d="M.9 10.14S7.91 4.66 12.4 1.14l11.5 9" stroke="currentColor" stroke-linecap="round" stroke-width="1.8"></path></svg></button><div class="a"><p>둥근 밴드 위에 디자인을 어떻게 놓을지<br/><span class="note">강의: 6-1 헤어밴드 디자인 이론 · 6-2 헤어밴드 디자인 실전 · 6-3 헤어밴드 착용 방법 · 수업자료 PDF</span></p></div></li><li><button aria-expanded="false" class="q" type="button"><span><em class="tg">07</em>이어링</span><svg aria-hidden="true" class="ar" fill="none" height="12" viewbox="0 0 25 12" width="25"><path d="M.9 10.14S7.91 4.66 12.4 1.14l11.5 9" stroke="currentColor" stroke-linecap="round" stroke-width="1.8"></path></svg></button><div class="a"><p>작은 크기에서도 디테일이 보이게<br/><span class="note">강의: 7-1 이어링 디자인 이론 · 7-2 이어링 디자인 실전 · 수업자료 PDF</span></p></div></li><li><button aria-expanded="false" class="q" type="button"><span><em class="tg">08</em>티아라</span><svg aria-hidden="true" class="ar" fill="none" height="12" viewbox="0 0 25 12" width="25"><path d="M.9 10.14S7.91 4.66 12.4 1.14l11.5 9" stroke="currentColor" stroke-linecap="round" stroke-width="1.8"></path></svg></button><div class="a"><p>월계수 티아라를 직접 만들면서 큰 구조를 세워요<br/><span class="note">강의: 티아라 디자인 이론 · 티아라 창작 과정 · 크리스탈 꽃 제작 방법 · 월계수 티아라 만들기(잎가지 만들기 → 마무리 및 본드 마감) · 수업자료 · 크리스탈 꽃 도안 · 월계수 티아라 도안 PDF</span></p></div></li><li><button aria-expanded="false" class="q" type="button"><span><em class="tg">09</em>컬러링</span><svg aria-hidden="true" class="ar" fill="none" height="12" viewbox="0 0 25 12" width="25"><path d="M.9 10.14S7.91 4.66 12.4 1.14l11.5 9" stroke="currentColor" stroke-linecap="round" stroke-width="1.8"></path></svg></button><div class="a"><p>같은 구조도 색만 바꾸면 다른 작품이 돼요<br/><span class="note">강의: 9-1 컬러링 목적과 재료 소개 · 9-2 컬러링 실전 - 마감편 · 9-3 컬러링 실전 - 채색편 · 수업자료 PDF</span></p></div></li><li><button aria-expanded="false" class="q" type="button"><span><em class="tg">10</em>재료의 확장</span><svg aria-hidden="true" class="ar" fill="none" height="12" viewbox="0 0 25 12" width="25"><path d="M.9 10.14S7.91 4.66 12.4 1.14l11.5 9" stroke="currentColor" stroke-linecap="round" stroke-width="1.8"></path></svg></button><div class="a"><p>기본 재료 밖으로 디자인 폭을 넓혀요<br/><span class="note">강의: 10-1 재료의 확장 · 10-2 나만의 재료를 찾는 법 · 수업자료 PDF</span></p></div></li><li><button aria-expanded="false" class="q" type="button"><span><em class="tg">11</em>브로치</span><svg aria-hidden="true" class="ar" fill="none" height="12" viewbox="0 0 25 12" width="25"><path d="M.9 10.14S7.91 4.66 12.4 1.14l11.5 9" stroke="currentColor" stroke-linecap="round" stroke-width="1.8"></path></svg></button><div class="a"><p>웨딩 말고 일상에서도 쓰는 아이템으로<br/><span class="note">강의: 11-1 브로치 디자인 이론 · 11-2 브로치 디자인 실전 · 수업자료 PDF</span></p></div></li><li><button aria-expanded="false" class="q" type="button"><span><em class="tg">12</em>한복 장신구</span><svg aria-hidden="true" class="ar" fill="none" height="12" viewbox="0 0 25 12" width="25"><path d="M.9 10.14S7.91 4.66 12.4 1.14l11.5 9" stroke="currentColor" stroke-linecap="round" stroke-width="1.8"></path></svg></button><div class="a"><p>뒤꽂이처럼 한복에 어울리는 장신구<br/><span class="note">강의: 12-1 뒤꽂이 재료 소개 · 12-2 뒤꽂이 디자인 이론 · 12-3 뒤꽂이 디자인 실전 · 수업자료 PDF</span></p></div></li><li><button aria-expanded="false" class="q" type="button"><span><em class="tg">보너스</em>퀸메이커 디자인 20개</span><svg aria-hidden="true" class="ar" fill="none" height="12" viewbox="0 0 25 12" width="25"><path d="M.9 10.14S7.91 4.66 12.4 1.14l11.5 9" stroke="currentColor" stroke-linecap="round" stroke-width="1.8"></path></svg></button><div class="a"><p>2년 동안 매달 하나씩 공개해 온 디자인이에요. 모듈을 끝낼 때마다 그 종류에 해당하는 디자인 강의와 도안이 열려요. 만들어도 되고, 참고만 해도 돼요.<br/><span class="note">디자인: 글로우 헤어콤 · 미니 티아라 · 벚꽃 헤어피스 · 벚꽃엔딩 헤어밴드 · 벨 티아라 · 별꽃 헤어피스 · 별빛 헤어밴드 · 부케 헤어콤 · 부토니에 브로치 · 블러썸 헤어콤&amp;헤어핀 · 설유화 헤어피스 · 세잎꽃 진주 헤어밴드 · 수국 헤어밴드 · 안개꽃 티아라 · 언발란스 헤어밴드 · 엔젤 헤어피스 · 옥타곤 왕스톤 머리띠 · 은하수 헤어콤 · 플로라 브로치 · 혼주 헤어콤&amp;헤어핀 </span></p></div></li></ul></div>
-<div class="tbl mt40"><table>
+<div class="tbl mt40 qm-cmp"><table>
 <thead><tr><th>재료</th><th>가격</th><th>만드는 작품</th></tr></thead>
 <tbody>
-<tr><td class="hl">스타터 키트</td><td>170,000원<br/><span class="note">수강생 1회 특가 · 단품 195,000원</span></td><td>헤어핀 · 헤어콤 · 헤어피스 · 헤어밴드 · 이어링 · 티아라</td></tr>
-<tr><td class="hl">확장 파트까지 전체 재료</td><td>약 311,500원</td><td>기본 6개 + 확장 3개</td></tr>
+<tr><td class="hl c1">스타터 키트</td><td>170,000원<br/><span class="note">수강생 1회 특가 · 단품 195,000원</span></td><td>헤어핀 · 헤어콤 · 헤어피스 · 헤어밴드 · 이어링 · 티아라</td></tr>
+<tr><td class="hl c1">확장 파트까지 전체 재료</td><td>약 311,500원</td><td>기본 6개 + 확장 3개</td></tr>
 </tbody>
 </table></div>
 <p class="note mt16">재료는 수강료와 별도예요. 처음엔 스타터 키트만 있으면 돼요. </p>
@@ -855,13 +862,13 @@ html body .qm-rv .qm-rv-body{max-height:calc(1.8em * 2)}
 <h2 class="h2">"배우고 나서<br/>어떻게 팔아요?"</h2>
 <p class="desc">내 디자인이면 완제품 · 도안 · 키트 · 수업 다 팔 수 있어요. 그중 완제품은 메종아르벨에서 판매 시작을 같이 해요.</p>
 </div>
-<div class="tbl"><table>
+<div class="tbl qm-cmp"><table>
 <thead><tr><th>내 디자인으로 팔 수 있는 것</th><th>퀸메이커가 같이 하는 것</th></tr></thead>
 <tbody>
-<tr><td class="hl">완제품</td><td>수료 후 기준을 통과하면 메종아르벨에 내 브랜드로 입점, 판매 시작 지원 </td></tr>
-<tr><td class="hl">도안</td><td>직접 판매</td></tr>
-<tr><td class="hl">키트</td><td>직접 판매</td></tr>
-<tr><td class="hl">수업</td><td>직접 판매</td></tr>
+<tr><td class="hl c1">완제품</td><td>수료 후 기준을 통과하면 메종아르벨에 내 브랜드로 입점, 판매 시작 지원 </td></tr>
+<tr><td class="hl c1">도안</td><td>직접 판매</td></tr>
+<tr><td class="hl c1">키트</td><td>직접 판매</td></tr>
+<tr><td class="hl c1">수업</td><td>직접 판매</td></tr>
 </tbody>
 </table></div>
 <p class="tip"><b>단, 내 디자인만</b> — 강의 속 디자인과 도안은 저작권이 퀸메이커에 있어서 그대로 팔 수 없어요. 원리를 배워 직접 디자인한 작품만 팔 수 있어요.</p>
@@ -889,13 +896,13 @@ html body .qm-rv .qm-rv-body{max-height:calc(1.8em * 2)}
 <h2 class="h2">"원데이 클래스나 다른 강의<br/>하나 더 듣는 거랑 뭐가 달라요?"</h2>
 <p class="desc">만드는 법만 알려주고 끝나지 않아요. 내 디자인이 나오고, 확인받고, 팔아볼 곳까지 이어져요.</p>
 </div>
-<div class="tbl qm-cmp"><table>
+<div class="tbl qm-cmp wide hl-last"><table>
 <thead><tr><th>비교</th><th>원데이 클래스</th><th>일반 온라인 강의</th><th>영상 독학</th><th>창작 기본과정</th></tr></thead>
 <tbody>
-<tr><td class="hl">내 디자인 만들기</td><td><span class="mk x">×</span></td><td><span class="mk t">△</span></td><td><span class="mk x">×</span></td><td class="hl"><span class="mk o">○</span></td></tr>
-<tr><td class="hl">실력 직접 확인받기</td><td><span class="mk o">○</span></td><td><span class="mk x">×</span></td><td><span class="mk x">×</span></td><td class="hl"><span class="mk o">○</span>분기 피드백데이</td></tr>
-<tr><td class="hl">다시 보며 반복 연습</td><td><span class="mk x">×</span></td><td><span class="mk o">○</span></td><td><span class="mk o">○</span></td><td class="hl"><span class="mk o">○</span>365일</td></tr>
-<tr><td class="hl">팔아볼 곳</td><td><span class="mk x">×</span></td><td><span class="mk x">×</span></td><td><span class="mk x">×</span></td><td class="hl"><span class="mk o">○</span>메종아르벨</td></tr>
+<tr><td class="hl c1">내 디자인 만들기</td><td><span class="mk x">×</span></td><td><span class="mk t">△</span></td><td><span class="mk x">×</span></td><td class="hl"><span class="mk o">○</span></td></tr>
+<tr><td class="hl c1">실력 직접 확인받기</td><td><span class="mk o">○</span></td><td><span class="mk x">×</span></td><td><span class="mk x">×</span></td><td class="hl"><span class="mk o">○</span>분기 피드백데이</td></tr>
+<tr><td class="hl c1">다시 보며 반복 연습</td><td><span class="mk x">×</span></td><td><span class="mk o">○</span></td><td><span class="mk o">○</span></td><td class="hl"><span class="mk o">○</span>365일</td></tr>
+<tr><td class="hl c1">팔아볼 곳</td><td><span class="mk x">×</span></td><td><span class="mk x">×</span></td><td><span class="mk x">×</span></td><td class="hl"><span class="mk o">○</span>메종아르벨</td></tr>
 </tbody>
 </table></div>
 <p class="note mt16">일반적인 방식을 기준으로 비교했어요. 강의마다 다를 수 있어요.</p>
