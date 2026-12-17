@@ -99,7 +99,97 @@ body .sub_top02 ul li:first-child .hv_content{background-image:url("assets/qm/dj
 body .sub_top02 ul li:nth-child(2) .hv_content{background-image:url("assets/qm/qm_pdf_preview.jpg")}
 body .sub_top02 ul li:nth-child(3) .hv_content{background-image:url("assets/qm/qm_pattern_preview.jpg")}
 body .difference_w{background-image:url("assets/qm/difference_w_qm.png")}
-body .solu_content02 .right{background-image:url("assets/qm/solu_content02_qm.png")}</style><style id="qm-typo-css">html body .split-lines span.sortsmillgoudy, html body .about_last .tx_bx h2.sortsmillgoudy,
+body .solu_content02 .right{background-image:url("assets/qm/solu_content02_qm.png")}</style><style id="qm-subfix-css">/* 1 분홍 제목 띠 */
+.scar01.con_inner:has(> .section > .cont01_w > .cont03_cont > .tx_bx02){padding:0}
+.scar01 .cont01_w:has(> .cont03_cont > .tx_bx02){padding:70px 0 80px}
+/* 2 단계 카드 4개 이상 : 한 줄 */
+.acne01 .section02 .cont03_cont ul.step_content:is(:has(> li:nth-child(4))){flex-wrap:nowrap;width:min(1454px,94vw);max-width:none;margin-left:calc(50% - min(727px,47vw))}
+.acne01 .section02 .cont03_cont ul.step_content:is(:has(> li:nth-child(4))) > li:not(:last-child)::after{display:block}
+.acne01 .section02 .cont03_cont ul.step_content > li:last-child::after{display:none}
+@media (max-width:1280px){
+  .acne01 .section02 .cont03_cont ul.step_content:is(:has(> li:nth-child(4))){gap:4.6vw}
+  .acne01 .section02 .cont03_cont ul.step_content:is(:has(> li:nth-child(4))) > li{width:20vw}
+  .acne01 .section02 .cont03_cont ul.step_content:is(:has(> li:nth-child(4))) > li::after{right:-4.33vw}
+}
+@media (max-width:768px){
+  .acne01 .section02 .cont03_cont ul.step_content:is(:has(> li:nth-child(4))){flex-wrap:wrap;gap:4vw}
+  .acne01 .section02 .cont03_cont ul.step_content:is(:has(> li:nth-child(4))) > li{width:44vw}
+  .acne01 .section02 .cont03_cont ul.step_content:is(:has(> li:nth-child(4))) > li::after{display:none}
+}
+/* 2-1 단계 카드 5개 이상 : 4개씩 여러 줄, 줄 끝 화살표 숨김 */
+.acne01 .section02 .cont03_cont ul.step_content:has(> li:nth-child(5)){flex-wrap:wrap;row-gap:40px}
+.acne01 .section02 .cont03_cont ul.step_content:has(> li:nth-child(5)) > li:nth-child(4n)::after{display:none}
+@media (max-width:768px){.acne01 .section02 .cont03_cont ul.step_content:has(> li:nth-child(5)) > li::after{display:none}}
+/* 2-2 STEP 가로 카드(special_disease) : 부모보다 넓으면 가운데 기준으로 */
+.special_disease01 .cont03_cont{justify-content:center}
+.special_disease01 .cont03_cont > ul.step_content{flex-shrink:0;max-width:96vw}
+/* 2-3 셀프 체크 원형 : 한 줄에 다 넣지 말고 줄바꿈 */
+.one_list ul{flex-wrap:wrap;justify-content:center;gap:30px 40px}
+.one_list ul li{flex-shrink:0;padding:0 22px;text-align:center}
+@media (max-width:1860px){.one_list ul{gap:1.6vw 2.1vw}.one_list ul li{padding:0 1.2vw}}
+@media (max-width:768px){.one_list ul{gap:3vw}}
+/* 2-4 단계 카드 : 글이 길면 카드 밖으로 넘침 → 높이 자동, 줄 끝 화살표 확실히 숨김 */
+.acne01 .section02 .cont03_cont ul.step_content > li{height:auto!important;min-height:301px;padding-bottom:30px}
+@media (max-width:1860px){.acne01 .section02 .cont03_cont ul.step_content > li{min-height:16.18vw;padding-bottom:1.6vw}}
+@media (max-width:1280px){.acne01 .section02 .cont03_cont ul.step_content > li{min-height:23.5vw;padding-bottom:2.4vw}}
+.acne01 .section02 .cont03_cont ul.step_content:has(> li:nth-child(5)) > li:nth-child(4n):not(:last-child)::after{display:none}
+.special_disease01 .cont03_cont:has(> ul.step_content){align-items:center!important}
+.acne01 .section02 .cont03_cont ul.step_content:has(> li:nth-child(4)){align-items:stretch}
+.special_disease01 .section01 .cont03_cont ul.step_content > li{padding-left:18px;padding-right:18px;text-align:center}
+@media (min-width:769px){
+  .special_disease01 .section01 .cont03_cont ul.step_content:has(> li:nth-child(4)) > li:nth-child(3)::after{display:block}
+  .special_disease01 .section01 .cont03_cont ul.step_content > li:last-child::after{display:none}
+}
+.special_disease01 .cont03_cont > ul.step_content:has(> li:nth-child(5)) > li{width:260px}
+@media (max-width:1860px){.special_disease01 .cont03_cont > ul.step_content:has(> li:nth-child(5)) > li{width:14vw}}
+@media (max-width:1280px){.special_disease01 .cont03_cont > ul.step_content:has(> li:nth-child(5)) > li{width:13vw}}
+.qm-cmp ~ form .gall_con > li p,.qm-cmp ~ form .gall_con > li a{text-align:center!important;justify-content:center}
+/* 2-5 비교 표 : 머리줄(table)과 내용줄(ul) 칸 폭이 달라 어긋남 → 20 / 40 / 40 으로 맞춤 */
+.qm-cmp table.boardList col:nth-child(1){width:20%!important}
+.qm-cmp table.boardList col:nth-child(2),.qm-cmp table.boardList col:nth-child(3){width:40%!important}
+.qm-cmp + form .gall_con > li.gall_nember,.qm-cmp ~ form .gall_con > li.gall_nember{width:20%!important;text-align:center}
+.qm-cmp + form .gall_con > li.gall_href,.qm-cmp ~ form .gall_con > li.gall_href{width:40%!important;text-align:center}
+.qm-cmp + form .gall_con > li.gall_datetime,.qm-cmp ~ form .gall_con > li.gall_datetime{width:40%!important;text-align:center}
+/* 2-6 일반 표(강의/내용/길이 등) : 머리줄 13/auto/13 과 내용줄 폭이 달라 어긋남 → 20 / 60 / 20 가운데 정렬 */
+.qm-tbl table.boardList col:nth-child(1),.qm-tbl table.boardList col:nth-child(3){width:20%!important}
+.qm-tbl table.boardList col:nth-child(2){width:60%!important}
+.qm-tbl ~ form .gall_con > li.gall_nember{width:20%!important;text-align:center}
+.qm-tbl ~ form .gall_con > li.gall_href{width:60%!important;text-align:center}
+.qm-tbl ~ form .gall_con > li.gall_datetime{width:20%!important;text-align:center}
+.qm-tbl ~ form .gall_con > li p,.qm-tbl ~ form .gall_con > li a{text-align:center!important;justify-content:center}
+/* 2-6-1 두 칸 표(세 번째 머리칸이 빈 표) : 40 / 60 */
+.qm-tbl2 table.boardList col:nth-child(1){width:40%!important}
+.qm-tbl2 table.boardList col:nth-child(2){width:60%!important}
+.qm-tbl2 table.boardList col:nth-child(3),.qm-tbl2 table.boardList th:nth-child(3){width:0!important;padding:0!important}
+.qm-tbl2 ~ form .gall_con > li.gall_nember{width:40%!important;text-align:center}
+.qm-tbl2 ~ form .gall_con > li.gall_href{width:60%!important;text-align:center}
+.qm-tbl2 ~ form .gall_con > li.gall_datetime:not(:has(p:not(:empty))){display:none}
+.qm-tbl2 ~ form .gall_con > li p,.qm-tbl2 ~ form .gall_con > li a{text-align:center!important;justify-content:center}
+/* 2-7 스토어 상품 목록 : 화면 끝까지 붙어 있음 → 1450 안쪽으로 */
+.con_1450{width:92%;max-width:1450px;margin-left:auto;margin-right:auto}
+/* 2-8 공지 분류 : 꾸밈 없이 세로 목록으로 보임 → 스토어 탭과 같은 둥근 탭 */
+#bo_cate{display:flex;justify-content:center;margin:0 auto 50px}
+#bo_cate_ul{display:inline-flex;flex-wrap:wrap;justify-content:center;gap:10px 36px;padding:14px 40px;border:1px solid #e27384;border-radius:40px}
+#bo_cate_ul a{font-size:17px;color:#3f3f3f}
+#bo_cate_ul a#bo_cate_on{color:#e27384;font-weight:700}
+@media (max-width:768px){#bo_cate_ul{gap:8px 20px;padding:12px 22px}#bo_cate_ul a{font-size:14px}}
+/* 2-9 카드 아래 버튼 여러 개 : 세로로 쌓이던 것을 한 줄로 */
+.qm-btnrow{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin-top:40px}
+.qm-btnrow > a.sub_btn{margin:0!important}
+/* 3 사진+글 카드 */
+.step_content_02 li{height:auto!important;min-height:319px;align-items:stretch!important;overflow:hidden}
+.step_content_02 li img{width:42%!important;height:auto;object-fit:cover;flex:none;align-self:stretch}
+.step_content_02 li > div{flex:1;min-width:0;padding:28px 28px 28px 0;display:flex;flex-direction:column;justify-content:center;align-items:flex-start}
+@media (max-width:1860px){.step_content_02 li{min-height:17.15vw}.step_content_02 li > div{padding:1.5vw 1.5vw 1.5vw 0}}
+@media (max-width:768px){.step_content_02 li{min-height:0}.step_content_02 li > div{padding:4vw 4vw 4vw 0}}
+/* 5 서브 히어로 : 사진 위 흰 글자가 묻히지 않게 살짝 어둡게, 설명문은 제목 바로 아래 · 폭 제한 */
+.sub_bg_wrap .sub_top_view_bg::after{content:"";position:absolute;inset:0;background:rgba(24,18,16,.34);pointer-events:none}
+.sub_top_text .sub_t_p{padding-top:36px!important}
+.sub_top_text .sub_t_p p{max-width:880px;margin:0 auto}
+.sub_top_text_board > div > span.qm-eb{display:block;color:#fff;font-size:16px;line-height:1.6;font-weight:500;padding-bottom:24px}
+@media (max-width:768px){.sub_top_text .sub_t_p{padding-top:5vw!important}.sub_top_text .sub_t_p p{max-width:88vw}.sub_top_text_board > div > span.qm-eb{font-size:3.4vw;padding-bottom:4vw}}
+/* 4 상품 사진 자리표시 */
+img.qm-ph{object-fit:cover;background:#f4efea}</style><style id="qm-typo-css">html body .split-lines span.sortsmillgoudy, html body .about_last .tx_bx h2.sortsmillgoudy,
 html body .qm-pore .pore-title, html body .qm-persp .comm-txt .tit h3, html body .qm-detail .eng-title,
 html body h1.sw_title{font-size:60px!important;line-height:1.15!important}
 html body .split-lines h1.single-line-inner, html body .about_last .tx_bx h1,
@@ -656,19 +746,15 @@ $(function () {
 <div><img alt="" src="assets/qm/20260729_095954_624d3168f2.jpg"/></div>
 <ul>
 <li>
-<img alt="" src="assets/theme/forward/img/antiaging_cont03_img01.png"/>
 <h1>블로그 · 애드센스를 해봤어요</h1>
 <p>남들 다 한다길래 시작했는데, 손에 잘 안 잡히더라고요.</p>
 </li><li>
-<img alt="" src="assets/theme/forward/img/acne_cont03_img02.png"/>
 <h1>공예를 하나 더 배웠어요</h1>
 <p>할 줄 아는 건 많아졌는데, 이걸로 뭘 할 수 있는지는 여전히 모르겠어요.</p>
 </li><li>
-<img alt="" src="assets/theme/forward/img/acne_cont03_img03.png"/>
 <h1>쇼츠 보고 따라 만들어 봤어요</h1>
 <p>반짝이는 공예 영상이 자꾸 떠서 따라 해봤는데, 흉내 내는 데서 끝났어요.</p>
 </li><li>
-<img alt="" src="assets/theme/forward/img/acne_cont03_img04.png"/>
 <h1>퇴근 후에 온라인 강의를 결제했어요</h1>
 <p>막혀도 그때그때 물어볼 데가 없어서 답답했어요.</p>
 </li>
@@ -734,7 +820,7 @@ $(function () {
 </li>
 </ul>
 </div></div></div></div></div><div class="" id="bo_gall">
-<div class="bo_fx">
+<div class="bo_fx qm-tbl2">
 <!-- -->
 <table class="boardList">
 <colgroup>
@@ -986,7 +1072,7 @@ $(function () {
 </ul>
 </div>
 </div></div></div></div><div class="" id="bo_gall">
-<div class="bo_fx">
+<div class="bo_fx qm-cmp">
 <!-- -->
 <table class="boardList">
 <colgroup>
@@ -1090,7 +1176,7 @@ $(function () {
 <p>이런 걱정 드시죠<br/>내 디자인이면 완제품 · 도안 · 키트 · 수업 다 팔 수 있어요. 그중 완제품은 메종아르벨에서 판매 시작을 같이 해요.</p>
 <h1 class="">"배우고 나서<br/>어떻게 팔아요?"</h1>
 </div></div></div></div></div></div><div class="" id="bo_gall">
-<div class="bo_fx">
+<div class="bo_fx qm-tbl2">
 <!-- -->
 <table class="boardList">
 <colgroup>
@@ -1190,7 +1276,7 @@ $(function () {
 <p>이런 걱정 드시죠<br/>만드는 법만 알려주고 끝나지 않아요. 내 디자인이 나오고, 확인받고, 팔아볼 곳까지 이어져요.</p>
 <h1 class="">"원데이 클래스나 다른 강의<br/>하나 더 듣는 거랑 뭐가 달라요?"</h1>
 </div></div></div></div></div></div><div class="" id="bo_gall">
-<div class="bo_fx">
+<div class="bo_fx qm-cmp">
 <!-- -->
 <table class="boardList">
 <colgroup>
@@ -1285,19 +1371,15 @@ $(function () {
 <div><img alt="" src="assets/qm/20260402_152646_51b3b6a6da.jpg"/></div>
 <ul>
 <li>
-<img alt="" src="assets/theme/forward/img/antiaging_cont03_img01.png"/>
 <h1>회사 다니는 직장인</h1>
 <p>평일 저녁엔 강의를 보고, 주말에 만들어요. 수강 기간이 365일이라 바쁜 주는 쉬어도 돼요.</p>
 </li><li>
-<img alt="" src="assets/theme/forward/img/acne_cont03_img02.png"/>
 <h1>공예 여러 개 해본 금손</h1>
 <p>손재주는 이미 있어요. 이번엔 따라 만들기 말고, 팔 수 있는 내 디자인으로 만들어 봐요.</p>
 </li><li>
-<img alt="" src="assets/theme/forward/img/acne_cont03_img03.png"/>
 <h1>아이 키우는 엄마</h1>
 <p>쪼개진 시간도 괜찮아요. 강의는 짧게 끊어 보고, 막히면 카톡방에 물어보세요.</p>
 </li><li>
-<img alt="" src="assets/theme/forward/img/acne_cont03_img04.png"/>
 <h1>은퇴를 준비하는 50대</h1>
 <p>50대 후반에 시작한 수강생이 메종아르벨에서 40만원대 티아라를 팔았어요.</p>
 </li>
@@ -1505,7 +1587,7 @@ $(function () {
 <p>스타터 키트 수강생 1회 특가 170,000원 포함 (스토어 단품 195,000원) [클라이언트 확인 필요: 묶음 상품으로 팔지 · 특가 재료 링크 방식 유지할지]</p>
 </li>
 </ul>
-<a class="sub_btn" href="#">수강 신청하기</a><a class="sub_btn" href="contact.html">결제 전에 먼저 상담하기</a></div>
+<div class="qm-btnrow"><a class="sub_btn" href="#">수강 신청하기</a><a class="sub_btn" href="contact.html">결제 전에 먼저 상담하기</a></div></div>
 </div>
 </div>
 </div></div></div></div><div class="scar_wrap"><div class="scar01 con_inner"><div class="section section01" id="section01"><div class="cont01_w gs_reveal"><div class="cont03_cont"><div class="tx_bx02">
