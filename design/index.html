@@ -213,7 +213,22 @@ body .re03_container .swiper-slide.re02_slide04 .sw_con_bg{background-image:url(
 @media (max-width: 768px) { body .main_top_slider_img01{background-image:url("assets/qm/20261014_155411_f91d0003c7.jpg")} }
 @media (max-width: 768px) { body .main_top_slider_img02{background-image:url("assets/qm/DSC08680_da7622f72a.jpg")} }
 @media (max-width: 768px) { body .main_top_slider_img03{background-image:url("assets/qm/20250511_104059_1d5f7d60a3.webp")} }
-body .solu_content02 .right{background-image:url("assets/qm/solu_content02_qm.png")}</style><link href="assets/qm/quick/qm-quick-pink.css?v=5772038f" id="qm-quick-pink" rel="stylesheet"/><link href="assets/qm/footer/qm-footer.css?v=46ab8a9c" id="qm-ft-css" rel="stylesheet"/><style id="qm-typo-css">html body .split-lines span.sortsmillgoudy, html body .about_last .tx_bx h2.sortsmillgoudy,
+body .solu_content02 .right{background-image:url("assets/qm/solu_content02_qm.png")}</style><link href="assets/qm/quick/qm-quick-pink.css?v=5772038f" id="qm-quick-pink" rel="stylesheet"/><link href="assets/qm/footer/qm-footer.css?v=46ab8a9c" id="qm-ft-css" rel="stylesheet"/><style id="qm-intro-css">#qm-intro{position:fixed;inset:0;z-index:100000;display:flex;align-items:center;justify-content:center;background:#fdf9f6;cursor:pointer;
+  transition:transform 1s cubic-bezier(.77,0,.18,1)}
+#qm-intro .in{display:flex;flex-direction:column;align-items:center;gap:28px}
+#qm-intro .sym{width:110px;color:#e27384;opacity:0;transform:translateY(14px) scale(.92);animation:qmInSym 1s cubic-bezier(.22,1,.36,1) .15s forwards}
+#qm-intro .sym svg{display:block;width:100%;height:auto}
+#qm-intro .logo{width:min(64vw,320px);clip-path:inset(0 100% 0 0);animation:qmInLogo 1.1s cubic-bezier(.65,0,.35,1) .75s forwards}
+#qm-intro .logo img{display:block;width:100%;height:auto}
+#qm-intro .bar{width:min(64vw,320px);height:1px;background:#f4c8cf;overflow:hidden}
+#qm-intro .bar i{display:block;height:100%;background:#e27384;transform:scaleX(0);transform-origin:left;animation:qmInBar 1.6s cubic-bezier(.65,0,.35,1) .6s forwards}
+#qm-intro.out{transform:translateY(-100%)}
+#qm-intro.out .in{opacity:0;transform:translateY(-40px);transition:opacity .5s,transform .8s}
+html.qm-intro-lock,html.qm-intro-lock body{overflow:hidden}
+@keyframes qmInSym{to{opacity:1;transform:none}}
+@keyframes qmInLogo{to{clip-path:inset(0 0 0 0)}}
+@keyframes qmInBar{to{transform:scaleX(1)}}
+@media (max-width:768px){#qm-intro .sym{width:84px}#qm-intro .in{gap:22px}}</style><style id="qm-typo-css">html body .split-lines span.sortsmillgoudy, html body .about_last .tx_bx h2.sortsmillgoudy,
 html body .qm-pore .pore-title, html body .qm-persp .comm-txt .tit h3, html body .qm-detail .eng-title,
 html body h1.sw_title{font-size:60px!important;line-height:1.15!important}
 html body .split-lines h1.single-line-inner, html body .about_last .tx_bx h1,
@@ -252,7 +267,25 @@ html body a.main_btn, html body a.mv_btn, html body a.sub_btn, html body .qm-det
 }
 html body .qm-rv .qm-rv-body{max-height:calc(1.8em * 2)}
 </style></head>
-<body><header class="qm-hd" data-hero="dark" id="qm_hd">
+<body><div aria-hidden="true" id="qm-intro"><div class="in"><div class="sym"><svg viewbox="0 0 2184 1374" xmlns="http://www.w3.org/2000/svg"><path d="M483 1373C481 1373 475 1373 470 1372C446 1369 415 1363 392 1355C353 1342 311 1321 276 1297C134 1197 34 1014 7 804C-1 740 -2 668 4 602C23 393 114 205 250 96C316 44 386 13 465 2C482 0 542 -0 557 2C610 9 651 22 695 44C865 130 989 332 1019 572C1025 622 1028 679 1025 720C1022 763 1015 828 1013 830C1010 833 1009 829 1007 800C999 699 983 604 964 548C948 501 922 445 894 400C839 314 770 246 690 197C675 188 642 172 625 165C586 150 545 140 506 136C487 134 443 135 426 138C348 150 282 183 227 238C161 304 116 398 101 506C93 557 92 614 98 666C118 857 217 1038 360 1144C432 1199 514 1231 593 1238C611 1240 653 1239 669 1237C705 1231 742 1221 768 1207C812 1185 863 1147 908 1102C916 1094 924 1087 924 1087C925 1087 926 1088 927 1089C929 1091 927 1094 913 1117C863 1202 796 1270 724 1314C672 1345 620 1363 561 1372C550 1373 492 1374 483 1373ZM1059 1372C1058 1372 1038 1345 1015 1313C961 1236 965 1242 965 1237C965 1231 963 1234 1005 1175C1041 1124 1047 1115 1052 1097C1058 1080 1058 1083 1064 953C1065 937 1066 920 1066 915C1066 910 1066 906 1067 906C1067 907 1069 944 1072 990C1076 1078 1077 1083 1083 1101C1089 1120 1089 1120 1135 1185C1152 1209 1167 1231 1167 1233C1168 1234 1168 1237 1168 1239C1167 1243 1080 1367 1075 1371C1072 1374 1071 1374 1067 1374C1064 1374 1060 1373 1059 1372ZM1859 1317C1857 1316 1856 1313 1856 1309C1856 1307 1859 1305 1868 1301C1907 1279 1927 1255 1936 1217C1937 1210 1937 1169 1938 725L1938 240L1936 244C1935 247 1865 382 1781 544C1697 707 1621 853 1612 868C1587 913 1567 947 1561 952C1553 960 1543 964 1530 964C1518 964 1506 959 1498 950C1494 945 1473 909 1450 867C1439 845 1387 748 1374 724C1362 701 1326 635 1319 620C1315 613 1307 598 1302 588C1282 552 1257 505 1246 484C1240 471 1220 434 1203 402C1185 368 1167 335 1162 326C1158 317 1149 301 1143 290C1138 279 1129 262 1124 253C1103 213 1081 170 1066 142C1043 97 1042 97 1020 82C1009 74 1002 70 988 65C983 62 979 60 979 59C977 55 977 55 1071 55L1161 56L1192 113C1208 145 1301 319 1397 500L1572 830L1575 826C1576 823 1669 649 1780 439L1984 56L2082 56C2135 56 2181 56 2182 57C2183 57 2184 58 2184 59C2184 61 2182 62 2174 65C2161 70 2154 74 2140 83C2119 98 2102 117 2093 137L2090 146L2089 334C2089 437 2088 672 2088 857L2088 1192L2090 1207C2093 1225 2097 1241 2101 1250C2108 1266 2131 1286 2160 1302C2164 1304 2169 1307 2169 1308C2171 1311 2169 1315 2166 1317C2163 1318 1863 1318 1859 1317ZM868 998C866 997 857 985 832 950C800 905 799 902 799 898C799 894 800 891 832 846C862 804 866 798 870 797C877 794 877 794 913 845C931 871 947 893 947 895C948 897 948 899 947 901C947 902 931 925 913 951C886 990 879 998 877 999C873 1000 872 1000 868 998Z" fill="currentColor" fill-rule="evenodd"></path></svg></div><div class="logo"><img alt="" height="52" src="assets/qm/qm_logo_color.png" width="468"/></div><div class="bar"><i></i></div></div></div><script id="qm-intro-js">(function(){
+  var el=document.getElementById('qm-intro'),de=document.documentElement,seen=false;
+  try{seen=sessionStorage.getItem('qmIntro')==='1'}catch(e){}
+  var rm=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if(!el)return;
+  if(seen||rm){el.parentNode.removeChild(el);return;}
+  try{sessionStorage.setItem('qmIntro','1')}catch(e){}
+  de.classList.add('qm-intro-lock');
+  var done=false;
+  function L(){try{return typeof lenis!=='undefined'?lenis:null}catch(e){return null}}  /* 메인 부드러운 스크롤 */
+  document.addEventListener('DOMContentLoaded',function(){var l=L();if(l&&!done)l.stop();});
+  function out(){if(done)return;done=true;el.classList.add('out');de.classList.remove('qm-intro-lock');
+    var l=L();if(l)l.start();
+    setTimeout(function(){if(el.parentNode)el.parentNode.removeChild(el)},1100);}
+  el.addEventListener('click',out);
+  /* 핑크 선이 다 차고 잠깐 뒤 걷힘 (페이지가 느려도 애니메이션은 끝까지 보이게) */
+  el.querySelector('.bar i').addEventListener('animationend',function(){setTimeout(out,450);});
+  setTimeout(out,7000);
+})();</script><header class="qm-hd" data-hero="dark" id="qm_hd">
 <a class="qm-hd__logo" href="index.html">
 <img alt="QUEENMAKER 퀸메이커 홈" height="52" src="assets/qm/qm_logo_color.png" width="468"/>
 <img alt="" aria-hidden="true" class="qm-hd__logo-wh" height="54" src="assets/qm/qm_logo_white.png" width="483"/>
