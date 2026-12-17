@@ -467,7 +467,24 @@ html body .about_last.qm-store-last{height:auto!important;padding:120px 0}
 .qm-steps li .st b{display:block;margin-top:4px;font-size:17px;font-weight:700;line-height:1.4;word-break:keep-all}
 .qm-steps li p{margin:0;font-size:14px;font-weight:400;line-height:1.5;color:#fff;word-break:keep-all}
 @media (max-width:1024px){.qm-steps{gap:40px}.qm-steps li:not(:last-child)::after{right:-37px;width:34px}.qm-steps li .st b{font-size:15px}.qm-steps li p{font-size:13px}}
-@media (max-width:768px){.qm-steps{flex-direction:column;gap:14px;margin-top:30px}.qm-steps li{flex:none;min-height:0;padding:22px 20px}.qm-steps li:not(:last-child)::after{display:none}}</style><style id="qm-typo-css">html body .split-lines span.sortsmillgoudy, html body .about_last .tx_bx h2.sortsmillgoudy,
+@media (max-width:768px){.qm-steps{flex-direction:column;gap:14px;margin-top:30px}.qm-steps li{flex:none;min-height:0;padding:22px 20px}.qm-steps li:not(:last-child)::after{display:none}}</style><style id="qm-alt-css">.qm-alt{position:relative;display:flex;flex-direction:column;gap:90px;margin:64px 0 0;padding:0;list-style:none}
+.qm-alt::before{content:"";position:absolute;left:50%;top:-30px;bottom:-30px;width:1px;background:#e9e6e3}
+.qm-alt li{position:relative;display:grid;grid-template-columns:1fr 1fr;column-gap:120px;align-items:end}
+.qm-alt .tx{display:flex;flex-direction:column;gap:22px;padding-bottom:36px}
+.qm-alt .tx b{display:block;font-family:"QM Pretendard",sans-serif;font-size:26px;font-weight:600;line-height:1.4;letter-spacing:-.02em;color:#26211f;word-break:keep-all}
+.qm-alt .tx p{margin:0;font-size:17px;font-weight:400;line-height:1.85;color:#666;word-break:keep-all}
+.qm-alt .im{width:100%;max-width:420px;aspect-ratio:4/5;border-radius:10px;overflow:hidden;background:#f3f0ec}
+.qm-alt .im img{display:block;width:100%;height:100%;object-fit:cover}
+.qm-alt li:nth-child(odd) .tx{grid-column:1;grid-row:1;text-align:right;align-items:flex-end}
+.qm-alt li:nth-child(odd) .im{grid-column:2;grid-row:1;justify-self:start}
+.qm-alt li:nth-child(even) .im{grid-column:1;grid-row:1;justify-self:end}
+.qm-alt li:nth-child(even) .tx{grid-column:2;grid-row:1;text-align:left}
+@media (max-width:1024px){.qm-alt{gap:70px}.qm-alt li{column-gap:64px}.qm-alt .tx b{font-size:22px}.qm-alt .tx p{font-size:16px}}
+@media (max-width:768px){.qm-alt{gap:56px;margin-top:40px}.qm-alt::before{display:none}
+.qm-alt li{display:flex;flex-direction:column;align-items:stretch;gap:24px}
+.qm-alt li .im{order:1;max-width:none;aspect-ratio:4/3;justify-self:auto}
+.qm-alt li .tx{order:2;text-align:left!important;align-items:flex-start!important;gap:12px;padding-bottom:0}
+.qm-alt .tx b{font-size:20px}.qm-alt .tx p{font-size:15px;line-height:1.75}}</style><style id="qm-typo-css">html body .split-lines span.sortsmillgoudy, html body .about_last .tx_bx h2.sortsmillgoudy,
 html body .qm-pore .pore-title, html body .qm-persp .comm-txt .tit h3, html body .qm-detail .eng-title,
 html body h1.sw_title{font-size:60px!important;line-height:1.15!important}
 html body .split-lines h1.single-line-inner, html body .about_last .tx_bx h1,
@@ -537,11 +554,7 @@ html body .qm-rv .qm-rv-body{max-height:calc(1.8em * 2)}
 <section class="sec tone-a">
 <div class="wrap">
 <div class="head center"><p class="eyebrow">혼자 팔아보면</p><h2 class="h2">혼자 팔아보려고 하면,<br/>보통 여기서 막혀요</h2></div>
-<div class="grid c3">
-<div class="qcard"><div class="icon-box"><i data-lucide="camera"></i></div><div><b>"사진만 찍으면 느낌이 안 살아요"</b><p>실물은 예쁜데, 사진으로 보면 반짝이는 게 하나도 안 담겨요.</p></div></div>
-<div class="qcard"><div class="icon-box"><i data-lucide="tag"></i></div><div><b>"가격을 얼마로 해야 할지 모르겠어요"</b><p>재료비만 받자니 아깝고, 더 받자니 누가 살까 싶어요.</p></div></div>
-<div class="qcard"><div class="icon-box"><i data-lucide="users"></i></div><div><b>"사러 올 사람이 없어요"</b><p>내 계정 팔로워만으로는 첫 주문까지 너무 멀게 느껴져요.</p></div></div>
-</div>
+<ul class="qm-alt"><li><div class="tx"><b>"사진만 찍으면 느낌이 안 살아요"</b><p>실물은 예쁜데, 사진으로 보면 반짝이는 게 하나도 안 담겨요.</p></div><div class="im"><img alt="반짝이는 별빛 헤어밴드 작품" loading="lazy" src="assets/qm/별빛_헤어밴드_6b83221fe3.jpg"/></div></li><li><div class="tx"><b>"가격을 얼마로 해야 할지 모르겠어요"</b><p>재료비만 받자니 아깝고, 더 받자니 누가 살까 싶어요.</p></div><div class="im"><img alt="은하수 헤어콤 작품" loading="lazy" src="assets/qm/은하수_헤어콤_cb9e650c6b.jpg"/></div></li><li><div class="tx"><b>"사러 올 사람이 없어요"</b><p>내 계정 팔로워만으로는 첫 주문까지 너무 멀게 느껴져요.</p></div><div class="im"><img alt="안개꽃 티아라 작품" loading="lazy" src="assets/qm/안개꽃_티아라_c1d9f50755.jpg"/></div></li></ul>
 </div>
 </section>
 <section class="sec tone-b" id="mp-process">
