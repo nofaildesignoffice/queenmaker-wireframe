@@ -468,8 +468,30 @@ html body .tx_bx02 p, html body .cont01_cont .tx_bx p{font-size:15px!important;l
 html body a.main_btn, html body a.mv_btn, html body a.sub_btn, html body .qm-detail .btns a{font-size:14px!important;line-height:20px!important;padding:13px 28px!important;width:fit-content!important;min-width:0!important;height:auto!important;box-sizing:border-box!important;font-weight:500!important}
 }
 html body .qm-rv .qm-rv-body{max-height:calc(1.8em * 2)}
+</style><style id="qm-chero-css">body.qm-wf.qm-ov{padding-top:0}
+.subhero.qm-chero{position:relative;display:flex;align-items:center;height:100vh;min-height:620px;padding:90px 0 60px;overflow:hidden;background:#1d1714;box-sizing:border-box}
+.qm-chero .qm-chero-bg{position:absolute;inset:0;z-index:0}
+.qm-chero .qm-chero-bg img{width:100%;height:100%;object-fit:cover;display:block;transform:scale(1.06);animation:qmChZoom 2.4s cubic-bezier(.2,.7,.2,1) forwards}
+.qm-chero .qm-chero-bg::after{content:'';position:absolute;inset:0;background:linear-gradient(90deg,rgba(29,23,20,.78) 0%,rgba(29,23,20,.5) 55%,rgba(29,23,20,.25) 100%),linear-gradient(180deg,rgba(29,23,20,.45) 0%,rgba(29,23,20,0) 30%)}
+@keyframes qmChZoom{to{transform:scale(1)}}
+.qm-chero > .wrap{position:relative;z-index:1;width:100%}
+.qm-chero > .wrap.split{display:block}
+.qm-chero .media{display:none}
+.qm-chero .eyebrow{color:#f4c8cf}
+.qm-chero .btn-primary{background:#e27384!important;border-color:#e27384!important;color:#fff!important}
+.qm-chero .btn-secondary{background:transparent!important;border-color:rgba(255,255,255,.8)!important;color:#fff!important}
+.qm-chero .lead,.qm-chero .note{color:rgba(255,255,255,.86)!important}
+@media (max-width:768px){
+  .subhero.qm-chero{height:600px;min-height:0;padding:80px 0 32px;align-items:flex-end}
+  .qm-chero .qm-chero-bg::after{background:linear-gradient(180deg,rgba(29,23,20,.5) 0%,rgba(29,23,20,.35) 35%,rgba(29,23,20,.85) 100%)}
+  .qm-chero h1{font-size:28px!important;line-height:1.3}
+  .qm-chero .lead{font-size:14px!important;margin-top:14px!important;line-height:1.6}
+  .qm-chero .note{font-size:12px!important;margin-top:10px!important}
+  .qm-chero .btn-row{margin-top:20px!important}
+}
+@media (prefers-reduced-motion:reduce){.qm-chero .qm-chero-bg img{animation:none;transform:none}}
 </style></head>
-<body class="has-bar qm-wf"><header class="qm-hd" data-hero="light" id="qm_hd">
+<body class="has-bar qm-wf qm-ov"><header class="qm-hd" data-hero="dark" id="qm_hd">
 <a class="qm-hd__logo" href="index.html">
 <img alt="QUEENMAKER 퀸메이커 홈" height="52" src="assets/qm/qm_logo_color.png" width="468"/>
 <img alt="" aria-hidden="true" class="qm-hd__logo-wh" height="54" src="assets/qm/qm_logo_white.png" width="483"/>
@@ -488,7 +510,7 @@ html body .qm-rv .qm-rv-body{max-height:calc(1.8em * 2)}
 <main>
 <!-- ══════════ 1막 · 결론 먼저 : 약속 · 다른 점 · 결과 ══════════ -->
 <!-- 1. HERO : 약속 -->
-<section class="subhero">
+<section class="subhero qm-chero"><div aria-hidden="true" class="qm-chero-bg"><picture><source media="(max-width:768px)" srcset="assets/qm/DSC08680_e57bf849af.jpg"/><img alt="퀸메이커 티아라 작품" decoding="async" fetchpriority="high" src="assets/qm/DSC08680_132df4b5ed.jpg"/></picture></div>
 <div class="wrap">
 <p class="eyebrow">웨딩 액세서리 창작 기본과정</p>
 <h1>내 디자인으로 만들고,<br/>첫 판매까지 혼자 하지 않게</h1>
@@ -991,7 +1013,7 @@ document.querySelectorAll('.car-wrap').forEach(w=>{const c=w.querySelector('.car
   w.querySelector('[data-prev]')?.addEventListener('click',()=>c.scrollBy({left:-364,behavior:'smooth'}));
   w.querySelector('[data-next]')?.addEventListener('click',()=>c.scrollBy({left:364,behavior:'smooth'}));});
 </script>
-<script id="qm-gnb-js" src="assets/qm/gnb/qm-gnb.js?v=eaa84c29"></script><div class="quick_wrap" id="quick">
+<script id="qm-gnb-js" src="assets/qm/gnb/qm-gnb.js?v=5f187d0e"></script><div class="quick_wrap" id="quick">
 <div class="quick_btn_wrap">
 <button aria-label="퀵메뉴 열기" class="quick_btn" id="q_btn" type="button"><div class="open_btn"><div class="bounce1"></div><div class="bounce2"></div><div class="bounce3"></div></div></button>
 <div class="quick_btn topBtn_wrap"><button aria-label="맨 위로" class="top_btn" type="button"><img alt="" src="assets/theme/forward/img/top_btn.png"/></button></div>

@@ -3,7 +3,7 @@
   var hd=document.getElementById('qm_hd'),btn=document.getElementById('qm_burger'),menu=document.getElementById('qm_gnb_menu');
   if(!hd||!btn||!menu)return;
   var dark=hd.getAttribute('data-hero')==='dark';
-  var hero=document.querySelector('.main_cont01, .sub_top_view_bg');
+  var hero=document.querySelector('.main_cont01, .sub_top_view_bg, .qm-chero');
   function sync(){
     var y=window.pageYOffset||document.documentElement.scrollTop||0;
     var lim=hero?hero.getBoundingClientRect().bottom+y-hd.offsetHeight:0;
