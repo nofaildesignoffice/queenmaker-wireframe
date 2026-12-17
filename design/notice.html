@@ -405,6 +405,14 @@ body.qm-wf.has-bar .quick_wrap{bottom:calc(3 * var(--qr) + 80px)}
 </style><link href="assets/qm/footer/qm-footer.css?v=46ab8a9c" id="qm-ft-css" rel="stylesheet"/><style id="qm-store-css">.qm-hist{max-width:1920px;margin:0 auto;padding:110px max(24px,calc((100vw - 1152px) / 2)) 0;background:#fff}
 .qm-hist h1{margin:0;color:#26211f;font-family:"TiemposFine",serif;font-size:60px;font-weight:400;line-height:normal;letter-spacing:-0.6px;text-align:center}
 #kit .tabs button.on{background:#e27384;border-color:#e27384;color:#fff}
+#kit .tabs button{transition:background-color .35s ease,border-color .35s ease,color .35s ease}
+@keyframes qmKitIn{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+#kit .panel.on>.head,#kit .panel.on>.note,#kit .panel.on>p,#kit .panel.on>.grid>*{animation:qmKitIn .6s cubic-bezier(.22,.61,.36,1) both}
+#kit .panel.on>.grid>*:nth-child(4n+2){animation-delay:.06s}
+#kit .panel.on>.grid>*:nth-child(4n+3){animation-delay:.12s}
+#kit .panel.on>.grid>*:nth-child(4n+4){animation-delay:.18s}
+#kit .panel.on>.grid>*:nth-child(n+5){animation-delay:.24s}
+@media (prefers-reduced-motion:reduce){#kit .panel.on *{animation:none!important}}
 @media (max-width:1024px){.qm-hist{padding:60px 24px 0}.qm-hist h1{font-size:min(10vw,40px)}}
 
 .qm-hist .qm-hist-sub{margin:22px 0 0;text-align:center;font-family:"QM Pretendard",sans-serif;color:#26211f}
