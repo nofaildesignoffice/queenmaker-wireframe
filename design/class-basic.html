@@ -580,6 +580,15 @@ body.qm-wf.has-bar .quick_wrap{bottom:calc(3 * var(--qr) + 80px)}
 .qm-eff .txt p{margin:0;color:#666;font-size:16px;font-weight:500;line-height:1.7;letter-spacing:-.16px;word-break:keep-all}
 @media (max-width:1024px){.qm-eff{display:grid;grid-template-columns:1fr 1fr;gap:32px 12px}.qm-eff li{padding-top:0!important;gap:14px}.qm-eff .img-box{aspect-ratio:1/1}
 .qm-eff .txt h4{font-size:15px;line-height:1.55}.qm-eff .txt p{font-size:14px;line-height:1.55}}
+</style><style id="qm-calc-css">#calc{border:1.5px solid #e27384;box-shadow:0 14px 36px rgba(226,115,132,.12)}
+#calc .r{background:#fcf2f4}
+#calc #c-h{color:#da495f;font-weight:700}
+#calc .big{color:#e27384}
+#calc .big small{color:#e27384}
+#calc #c-m{font-weight:700;color:#1d1714}
+#calc .field label{color:#1d1714}
+#calc select{border-color:#f0dfe2;accent-color:#e27384}
+#calc select:focus{outline:none;border-color:#e27384;box-shadow:0 0 0 3px rgba(226,115,132,.15)}
 </style><style id="qm-story-css">.qm-persp .comm-txt .desc p.qt{padding-left:20px;border-left:2px solid #e27384;font-size:min(4.6vw,20px);font-weight:600;line-height:1.7;color:#26211f}
 .qm-persp .comm-txt .desc p.qt cite{display:block;margin-top:8px;font-size:14px;font-style:normal;font-weight:400;color:#888}
 .qm-persp .comm-txt .desc p.sign{font-weight:700;color:#26211f}
@@ -911,7 +920,6 @@ html body .qm-rv .qm-rv-body{max-height:calc(1.8em * 2)}
 <section class="sec tone-b">
 <div class="wrap">
 <div class="head center">
-<p class="eyebrow">이런 걱정도요</p>
 <h2 class="h2">"저도 할 수 있을까요?"</h2>
 <p class="desc">직업도, 나이도 상관없어요. 다만 만들어 보는 시간은 꼭 내야 해요.</p>
 </div>
@@ -922,7 +930,6 @@ html body .qm-rv .qm-rv-body{max-height:calc(1.8em * 2)}
 <section class="sec tone-a">
 <div class="wrap">
 <div class="head center">
-<p class="eyebrow">이런 걱정도요</p>
 <h2 class="h2">"시장이 너무 좁지 않아요?"</h2>
 <p class="desc">이름은 웨딩 액세서리지만, 사실은 와이어로 만드는 커스텀 주얼리에 가까워요.</p>
 </div>
@@ -933,9 +940,8 @@ html body .qm-rv .qm-rv-body{max-height:calc(1.8em * 2)}
 <section class="sec tone-b">
 <div class="wrap">
 <div class="head center">
-<p class="eyebrow">이런 걱정도요</p>
-<h2 class="h2">"회사 다니면서 시간이 될까요?"</h2>
-<p class="desc">내 시간을 넣어서 계산해 보세요.</p>
+<h2 class="h2">내 시간을 넣어서 계산해 보세요</h2>
+<p class="desc">강의만 몰아 보면 2~3일이면 끝나요. 하지만 실력은 만들어 본 시간만큼 늘어요.</p>
 </div>
 <div class="pricebox" id="calc">
 <div class="l form">
@@ -944,13 +950,12 @@ html body .qm-rv .qm-rv-body{max-height:calc(1.8em * 2)}
 <div class="field"><label for="c-we">주말에</label><select id="c-we"><option value="0">못 해요</option><option value="2">2시간</option><option selected="" value="3.5">3~4시간</option><option value="6">6시간</option><option value="8">하루 종일</option></select></div>
 </div>
 <div class="r">
-<p class="note">한 주에 <b id="c-h" style="color:var(--text-black)">5.5</b>시간이면</p>
+<p class="note">한 주에 <b id="c-h">5.5</b>시간이면</p>
 <p class="big">약 <span id="c-w">6</span><small>주</small></p>
-<p id="c-m" style="font-weight:700;color:var(--text-black)">두 달 안쪽이면 내 디자인까지 갈 수 있어요</p>
+<p id="c-m">두 달 안쪽이면 내 디자인까지 갈 수 있어요</p>
 <p class="note">대표 상담 기준(주말 3~4시간 → 약 두 달)으로 계산한 예상이에요. 만드는 속도에 따라 달라요. </p>
 </div>
 </div>
-<p class="tip"><b>기간 안내</b> — 강의만 몰아 보면 2~3일이면 끝나요. 하지만 실력은 만들어 본 시간만큼 늘어요.</p>
 </div>
 </section>
 <!-- 15. 비용 -->
