@@ -445,15 +445,16 @@ body.qm-wf.has-bar .quick_wrap{bottom:calc(3 * var(--qr) + 80px)}
 .qm-clip-list li{flex:1 1 0;min-height:0}
 .qm-clip-item{display:flex;align-items:center;gap:14px;width:100%;height:100%;padding:8px 14px 8px 8px;border:1px solid #ececec;border-radius:12px;background:#fff;text-align:left;font:inherit;color:#1d1714;cursor:pointer;transition:border-color .2s,background .2s}
 .qm-clip-item:hover{border-color:#eb9da9}
-.qm-clip-item.on{border-color:#e27384;background:#fcf2f4}
+.qm-clip-item.on{border-color:#e27384;background:#e27384}
 .qm-clip-th{position:relative;flex:0 0 auto;height:100%;aspect-ratio:16/9;border-radius:8px;overflow:hidden;background:#eee}
 .qm-clip-th img{width:100%;height:100%;object-fit:cover;display:block}
 .qm-clip-th::after{content:'';position:absolute;left:50%;top:50%;width:0;height:0;margin:-7px 0 0 -4px;border-style:solid;border-width:7px 0 7px 11px;border-color:transparent transparent transparent #fff;filter:drop-shadow(0 1px 3px rgba(0,0,0,.4))}
-.qm-clip-item.on .qm-clip-th::after{border-left-color:#e27384;filter:none}
+.qm-clip-item.on .qm-clip-th::after{border-left-color:#fff}
 .qm-clip-tx{min-width:0}
 .qm-clip-tx b{display:block;font-size:16px;font-weight:700;line-height:1.4;color:#1d1714}
 .qm-clip-tx span{display:-webkit-box;-webkit-line-clamp:1;-webkit-box-orient:vertical;overflow:hidden;margin-top:4px;font-size:14px;line-height:1.5;color:#777}
-.qm-clip-item.on .qm-clip-tx b{color:#da495f}
+.qm-clip-item.on .qm-clip-tx b{color:#fff}
+.qm-clip-item.on .qm-clip-tx span{color:rgba(255,255,255,.88)}
 @media (max-width:1024px){
   .qm-clip{grid-template-columns:1fr;gap:16px}
   .qm-clip-list li{flex:none}
