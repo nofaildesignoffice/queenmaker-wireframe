@@ -1042,27 +1042,28 @@
 .qm-burger .bars{display:block;width:100%;height:4px;background-color:#262626;transition:background-color .3s}
 .qm-burger #qm_bar2{transition-duration:.8s}
 .qm-hd.is-theme-light .qm-burger .bars{background-color:#fff}
-.qm-burger.is-open .bars{position:absolute;transition-duration:.5s;background:#fff}
+.qm-burger.is-open .bars{position:absolute;transition-duration:.5s;background:#1d1714}
+.qm-hd .qm-burger.is-open .bars{background-color:#1d1714!important}
 .qm-burger.is-open #qm_bar2{transform:scaleX(0);transition-duration:.5s}
 .qm-burger.is-open #qm_bar1{width:100%;transform:rotate(45deg);transition-duration:.5s}
 .qm-burger.is-open #qm_bar3{width:100%;transform:rotate(-45deg);transition-duration:.5s}
 .qm-burger.is-open{transition-duration:.5s;transform:rotate(180deg)}
 
 /* ---------- 사이드 메뉴 : cellpark #main_gnb_menu ---------- */
-#qm_gnb_menu{position:fixed;top:0;right:0;z-index:999;width:50%;max-width:851px;height:100vh;height:100svh;background:linear-gradient(167deg,#2F2A29 9.18%,#282222 106.27%);pointer-events:none;transform:translateX(100%);transition:transform .45s cubic-bezier(.4,0,.2,1);overflow-y:auto;overflow-x:hidden;box-sizing:border-box}
+#qm_gnb_menu{position:fixed;top:0;right:0;z-index:999;width:50%;max-width:851px;height:100vh;height:100svh;background:#fff;pointer-events:none;transform:translateX(100%);transition:transform .45s cubic-bezier(.4,0,.2,1);overflow-y:auto;overflow-x:hidden;box-sizing:border-box}
 #qm_gnb_menu *{box-sizing:border-box}
 #qm_gnb_menu.is-open{pointer-events:auto;transform:translateX(0)}
 #qm_gnb_menu .gnb-menu-inner{display:flex;flex-direction:column;min-height:100%;padding:50px 50px 0 100px}
 #qm_gnb_menu .gnb-menu-top{display:flex;justify-content:end;align-items:center;height:125px}
 #qm_gnb_menu .gnb-menu-body{display:flex;flex-direction:column;gap:70px;padding-right:79px;padding-bottom:80px}
 #qm_gnb_menu .gnb-menu-col{display:flex;flex-direction:column;cursor:pointer}
-#qm_gnb_menu .gnb-col-title{position:relative;margin:0;border-bottom:1px solid #7C7370;padding-bottom:16px;color:#fff;font-size:min(6.9vw,28px);font-weight:400;line-height:1.4;font-family:"TiemposFine", 'QM Pretendard', serif;letter-spacing:0}
-#qm_gnb_menu .gnb-col-title::after{transition:.5s;position:absolute;top:50%;transform:translateY(-100%) rotate(-180deg);right:20px;width:21px;height:9px;content:'';background:url("nav_arrow.svg") center center/cover no-repeat}
+#qm_gnb_menu .gnb-col-title{position:relative;margin:0;border-bottom:1px solid #e27384;padding-bottom:16px;color:#1d1714;font-size:min(6.9vw,28px);font-weight:400;line-height:1.4;font-family:"TiemposFine", 'QM Pretendard', serif;letter-spacing:0}
+#qm_gnb_menu .gnb-col-title::after{transition:.5s;position:absolute;top:50%;transform:translateY(-100%) rotate(-180deg);right:20px;width:21px;height:9px;content:'';background:#e27384;-webkit-mask:url("nav_arrow.svg") center/100% 100% no-repeat;mask:url("nav_arrow.svg") center/100% 100% no-repeat}
 #qm_gnb_menu .on .gnb-col-title::after{transform:translateY(-100%) rotate(0)}
 #qm_gnb_menu .gnb-col-links{display:flex;flex-wrap:wrap;gap:12px 70px;max-height:0;margin:0;padding:0;list-style:none;overflow:hidden;transition:.3s}
 #qm_gnb_menu .on .gnb-col-links{max-height:200px;margin-top:30px}
-#qm_gnb_menu .gnb-col-links li a{color:#DFDFDF;font-size:min(3.7vw,16px);font-family:'QM Pretendard', serif;font-style:normal;font-weight:600;line-height:1.5;letter-spacing:-0.16px;text-decoration:none;transition:color .3s}
-#qm_gnb_menu .gnb-col-links li a:hover{color:#fff}
+#qm_gnb_menu .gnb-col-links li a{color:#1d1714;font-size:min(3.7vw,16px);font-family:'QM Pretendard', serif;font-style:normal;font-weight:600;line-height:1.5;letter-spacing:-0.16px;text-decoration:none;transition:color .3s}
+#qm_gnb_menu .gnb-col-links li a:hover{color:#e27384}
 
 @media (max-width:1820px){
   .qm-burger{width:1.9231vw;height:1.6484vw;gap:.4396vw;min-width:26px;min-height:22px}
@@ -1082,9 +1083,7 @@
   #qm_gnb_menu .gnb-col-title::after{width:10px}
   #qm_gnb_menu .gnb-col-links{gap:13px;margin-top:15px}
   #qm_gnb_menu .on .gnb-col-links{padding-bottom:6px;margin-top:15px}
-  #qm_gnb_menu .gnb-col-links li a{display:block;font-size:min(3.5vw,17px);line-height:1.55;color:#DFDFDF}
-  .qm-hd.is-menu-open .qm-hd__logo img:first-child{opacity:0}
-  .qm-hd.is-menu-open .qm-hd__logo-wh{opacity:1}
+  #qm_gnb_menu .gnb-col-links li a{display:block;font-size:min(3.5vw,17px);line-height:1.55;color:#1d1714}
 }
 @media (max-width:768px){
   .qm-hd{padding:0 20px;height:80px}
