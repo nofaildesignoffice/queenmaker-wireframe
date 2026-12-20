@@ -1060,6 +1060,9 @@
 #qm_gnb_menu .gnb-col-title{position:relative;margin:0;border-bottom:1px solid #e27384;padding-bottom:16px;color:#1d1714;font-size:min(6.9vw,28px);font-weight:400;line-height:1.4;font-family:"TiemposFine", 'QM Pretendard', serif;letter-spacing:0}
 #qm_gnb_menu .gnb-col-title::after{transition:.5s;position:absolute;top:50%;transform:translateY(-100%) rotate(-180deg);right:20px;width:21px;height:9px;content:'';background:#e27384;-webkit-mask:url("nav_arrow.svg") center/100% 100% no-repeat;mask:url("nav_arrow.svg") center/100% 100% no-repeat}
 #qm_gnb_menu .on .gnb-col-title::after{transform:translateY(-100%) rotate(0)}
+#qm_gnb_menu .no-sub .gnb-col-title::after{display:none}
+#qm_gnb_menu .gnb-col-title a{display:block;color:inherit;text-decoration:none}
+#qm_gnb_menu .gnb-col-title a:hover{color:#e27384}
 #qm_gnb_menu .gnb-col-links{display:flex;flex-wrap:wrap;gap:12px 70px;max-height:0;margin:0;padding:0;list-style:none;overflow:hidden;transition:.3s}
 #qm_gnb_menu .on .gnb-col-links{max-height:200px;margin-top:30px}
 #qm_gnb_menu .gnb-col-links li a{color:#1d1714;font-size:min(3.7vw,16px);font-family:'QM Pretendard', serif;font-style:normal;font-weight:600;line-height:1.5;letter-spacing:-0.16px;text-decoration:none;transition:color .3s}
