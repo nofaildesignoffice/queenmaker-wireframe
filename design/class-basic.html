@@ -594,7 +594,7 @@ body.qm-wf.has-bar .quick_wrap{bottom:calc(3 * var(--qr) + 80px)}
 .qm-who p{margin:0;font-size:15px;line-height:1.7;color:#666;word-break:keep-all}
 @media (max-width:1024px){.qm-who{grid-template-columns:repeat(2,minmax(0,1fr));gap:32px 16px}}
 @media (max-width:768px){.qm-who b{font-size:16px}.qm-who p{font-size:14px}}
- .qm-who.c3{grid-template-columns:repeat(3,minmax(0,1fr))} .qm-who.c3 li:nth-child(2) .im{border:1px solid #f4c8cf} @media (max-width:768px){.qm-who.c3{grid-template-columns:1fr}}</style><style id="qm-chk-css">.card .num.qm-chk{color:#e27384!important}</style><style id="qm-acc-css">section.qm-acc .icon-box,section.qm-acc .icon-box svg{color:#e27384!important;stroke:#e27384!important}section.qm-acc .chip.on{background:#e27384!important;border-color:#e27384!important;color:#fff!important}section.qm-acc .pricebox{border-color:#e27384!important}section.qm-acc .pricebox .incl svg,section.qm-acc .pricebox .list-check svg{color:#e27384!important;stroke:#e27384!important}section.qm-acc .pricebox input{accent-color:#e27384}section.qm-acc .pricebox .btn-primary{background:#e27384!important;border-color:#e27384!important;color:#fff!important}section.qm-acc .pricebox .btn-primary:hover{background:#da495f!important;border-color:#da495f!important}section.qm-acc .pricebox .btn-secondary{border-color:#e27384!important;color:#e27384!important;background:#fff!important}section.qm-acc .pricebox .btn-secondary:hover{background:#fcf2f4!important}</style><style id="qm-buybar-css">.buybar .pp del{color:#e27384!important} .buybar .btn-primary{background:#e27384!important;border-color:#e27384!important;color:#fff!important} .buybar .btn-primary:hover{background:#da495f!important;border-color:#da495f!important}</style><style id="qm-story-css">.qm-persp .comm-txt .desc p.qt{padding-left:20px;border-left:2px solid #e27384;font-size:min(4.6vw,20px);font-weight:600;line-height:1.7;color:#26211f}
+ .qm-who.c3{grid-template-columns:repeat(3,minmax(0,1fr))} .qm-who.c3 li:nth-child(2) .im{border:1px solid #f4c8cf} @media (max-width:768px){.qm-who.c3{grid-template-columns:1fr}}</style><style id="qm-chk-css">.card .num.qm-chk{color:#e27384!important}</style><style id="qm-acc-css">section.qm-acc .icon-box,section.qm-acc .icon-box svg{color:#e27384!important;stroke:#e27384!important}section.qm-acc .chip.on{background:#e27384!important;border-color:#e27384!important;color:#fff!important}section.qm-acc .pricebox{border-color:#e27384!important}section.qm-acc .pricebox .incl svg,section.qm-acc .pricebox .list-check svg{color:#e27384!important;stroke:#e27384!important}section.qm-acc .pricebox input{accent-color:#e27384}section.qm-acc .pricebox .btn-primary{background:#e27384!important;border-color:#e27384!important;color:#fff!important}section.qm-acc .pricebox .btn-primary:hover{background:#da495f!important;border-color:#da495f!important}section.qm-acc .pricebox .btn-secondary{border-color:#e27384!important;color:#e27384!important;background:#fff!important}section.qm-acc .pricebox .btn-secondary:hover{background:#fcf2f4!important}section.qm-acc .pricebox .qm-pr{margin-bottom:10px}section.qm-acc .pricebox .qm-pr .mt16{margin-top:12px}section.qm-acc .pricebox .l{align-self:center}</style><style id="qm-buybar-css">.buybar .pp del{color:#e27384!important} .buybar .btn-primary{background:#e27384!important;border-color:#e27384!important;color:#fff!important} .buybar .btn-primary:hover{background:#da495f!important;border-color:#da495f!important}</style><style id="qm-story-css">.qm-persp .comm-txt .desc p.qt{padding-left:20px;border-left:2px solid #e27384;font-size:min(4.6vw,20px);font-weight:600;line-height:1.7;color:#26211f}
 .qm-persp .comm-txt .desc p.qt cite{display:block;margin-top:8px;font-size:14px;font-style:normal;font-weight:400;color:#888}
 .qm-persp .comm-txt .desc p.sign{font-weight:700;color:#26211f}
 .qm-persp .comm-txt .desc p.badges{display:flex;flex-wrap:wrap;gap:8px}
@@ -742,11 +742,7 @@ html body .qm-rv .qm-rv-body{max-height:calc(1.8em * 2)}
 <div class="card"><div class="icon-box"><i data-lucide="calendar"></i></div><h4>365일</h4><p>수강 기간</p></div>
 </div><div class="pricebox mt40" id="apply">
 <div class="l">
-<span class="chip on">얼리버드</span>
-<p class="mt16"><del>정가 1,100,000원</del></p>
-<p class="big">820,000<small>원</small></p>
-<p class="note mt8">카드 할부 가능 </p>
-<ul class="incl mt24">
+<ul class="incl">
 <li><i data-lucide="check"></i>VOD 68강 (44시간 56분) · 365일 수강</li>
 <li><i data-lucide="check"></i>디지털 자료 20개 (수업 자료 14개, 173쪽)</li>
 <li><i data-lucide="check"></i>분기별 오프라인 피드백데이 (수강 기간 무료)</li>
@@ -755,7 +751,7 @@ html body .qm-rv .qm-rv-body{max-height:calc(1.8em * 2)}
 <li><i data-lucide="check"></i>수료 후 메종아르벨 선별 입점 기회</li>
 </ul>
 </div>
-<div class="r">
+<div class="r"><div class="qm-pr"><span class="chip on">얼리버드</span><p class="mt16"><del>정가 1,100,000원</del></p><p class="big">820,000<small>원</small></p><p class="note mt8">카드 할부 가능 </p></div>
 <p style="font-weight:700;color:var(--text-black)">재료도 같이 준비할까요?</p>
 <label class="opt"><span><input checked="" name="kit" type="radio"/>강의만 신청</span><b>820,000원</b></label>
 <label class="opt"><span><input name="kit" type="radio"/>강의 + 스타터 키트</span><b>990,000원</b></label>
