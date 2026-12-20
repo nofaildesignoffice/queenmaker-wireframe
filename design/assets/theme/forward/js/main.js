@@ -483,6 +483,7 @@ window.addEventListener("DOMContentLoaded", () => {
 
 const re05_container = new Swiper('.re05_container', {
 	slidesPerView:'auto',
+	loop:true,/*qm*/ loopedSlides:8, loopAdditionalSlides:3,
 	speed:2000,
 	//centeredSlides: true,
 	autoplay: {
