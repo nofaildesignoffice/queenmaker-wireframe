@@ -1,0 +1,5 @@
+.qa-t{opacity:0;transform:translate3d(0,28px,0);filter:blur(8px);transition:opacity .9s cubic-bezier(.22,1,.36,1),transform .9s cubic-bezier(.22,1,.36,1),filter .9s cubic-bezier(.22,1,.36,1)!important}
+.qa-f{opacity:0;transition:opacity .8s ease!important}
+.qa-u{opacity:0;transform:translate3d(0,90px,0);transition:opacity 1s ease,transform 1.2s cubic-bezier(.22,1,.36,1)!important}
+.qa-t.qa-in,.qa-f.qa-in,.qa-u.qa-in{opacity:1;transform:none;filter:none}
+@media (prefers-reduced-motion:reduce){.qa-t,.qa-f,.qa-u{opacity:1!important;transform:none!important;filter:none!important}}
