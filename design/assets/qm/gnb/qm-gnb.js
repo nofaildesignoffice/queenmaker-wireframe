@@ -11,7 +11,10 @@
     hd.classList.toggle('is-theme-light',dark&&!past);
     hd.classList.toggle('is-fade',dark?past:y>10);
   }
+  var dim=document.createElement('div');dim.id='qm_gnb_dim';dim.setAttribute('aria-hidden','true');document.body.appendChild(dim);
+  dim.addEventListener('click',function(){setMenu(false);});
   function setMenu(o){
+    dim.classList.toggle('is-open',o);
     hd.classList.toggle('is-menu-open',o);
     menu.classList.toggle('is-open',o);
     btn.classList.toggle('is-open',o);

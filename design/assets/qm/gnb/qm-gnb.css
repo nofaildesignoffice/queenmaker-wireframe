@@ -1053,6 +1053,9 @@
 #qm_gnb_menu{position:fixed;top:0;right:0;z-index:999;width:50%;max-width:851px;height:100vh;height:100svh;background:#fff;pointer-events:none;transform:translateX(100%);transition:transform .45s cubic-bezier(.4,0,.2,1);overflow-y:auto;overflow-x:hidden;box-sizing:border-box}
 #qm_gnb_menu *{box-sizing:border-box}
 #qm_gnb_menu.is-open{pointer-events:auto;transform:translateX(0)}
+#qm_gnb_dim{position:fixed;inset:0;z-index:998;background:rgba(0,0,0,.5);opacity:0;visibility:hidden;transition:opacity .45s ease,visibility .45s;cursor:pointer}
+#qm_gnb_dim.is-open{opacity:1;visibility:visible}
+.qm-hd.is-menu-open::before{opacity:0!important}
 #qm_gnb_menu .gnb-menu-inner{display:flex;flex-direction:column;min-height:100%;padding:50px 50px 0 100px}
 #qm_gnb_menu .gnb-menu-top{display:flex;justify-content:end;align-items:center;height:125px}
 #qm_gnb_menu .gnb-menu-body{display:flex;flex-direction:column;gap:70px;padding-right:79px;padding-bottom:80px}
