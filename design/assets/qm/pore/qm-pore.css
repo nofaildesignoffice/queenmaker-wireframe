@@ -21,7 +21,17 @@
 .qm-pore .step-slider:not(.slick-initialized){display:flex;overflow:hidden}
 .qm-pore .step-slider .slick-dots{display:none}
 /* 다음 카드(오른쪽에 잘려 보이는 카드) 호버 : 원형 테두리 + 화살표 커서, 클릭하면 다음 */
-.qm-pore .step-slider .item.qm-nx,.qm-pore .step-slider .item.qm-nx *{cursor:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='64' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='rgba(255,255,255,0.85)' stroke='%231d1714' stroke-width='1.5'/%3E%3Cpath d='M22 32h20M35 25l7 7-7 7' fill='none' stroke='%231d1714' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") 32 32,e-resize}
+.qm-pore .step-slider .item.qm-nx,.qm-pore .step-slider .item.qm-nx *{cursor:none}
+.qm-drag-cur{position:fixed;left:0;top:0;z-index:1500;width:116px;height:116px;margin:-58px 0 0 -58px;border-radius:50%;background:#e27384;box-shadow:0 10px 30px rgba(226,115,132,.35);pointer-events:none;display:flex;align-items:center;justify-content:center;transform:scale(0);opacity:0;transition:transform .35s cubic-bezier(.22,1,.36,1),opacity .25s ease;will-change:left,top}
+.qm-drag-cur.on{transform:scale(1);opacity:1}
+.qm-drag-cur svg{width:60px;height:60px;margin-top:-14px;overflow:visible}
+.qm-drag-cur .hand{animation:qmDragHand 1.6s cubic-bezier(.45,0,.25,1) infinite}
+.qm-drag-cur .trail{stroke-dasharray:20;stroke-dashoffset:20;animation:qmDragTrail 1.6s cubic-bezier(.45,0,.25,1) infinite}
+.qm-drag-cur .arw{animation:qmDragArw 1.6s cubic-bezier(.45,0,.25,1) infinite}
+@keyframes qmDragArw{0%,12%{opacity:0;transform:translateX(18px)}65%{opacity:1;transform:translateX(0)}85%,100%{opacity:0;transform:translateX(0)}}
+.qm-drag-cur .lbl{position:absolute;bottom:16px;left:0;right:0;text-align:center;font-size:10px;font-weight:700;letter-spacing:.18em;color:#fff}
+@keyframes qmDragHand{0%{transform:translateX(9px);opacity:0}15%{opacity:1}65%{transform:translateX(-9px);opacity:1}85%,100%{transform:translateX(-9px);opacity:0}}
+@keyframes qmDragTrail{0%,12%{stroke-dashoffset:20;opacity:1}65%{stroke-dashoffset:0;opacity:1}85%,100%{stroke-dashoffset:0;opacity:0}}
 @media (max-width:1024px){
   .qm-pore{gap:40px;padding:80px 5%}
   .qm-pore .inner-btm{width:100%}
