@@ -452,7 +452,7 @@ html body .tx_bx02 p, html body .cont01_cont .tx_bx p{font-size:15px!important;l
 html body a.main_btn, html body a.mv_btn, html body a.sub_btn, html body .qm-detail .btns a{font-size:14px!important;line-height:20px!important;padding:13px 28px!important;width:fit-content!important;min-width:0!important;height:auto!important;box-sizing:border-box!important;font-weight:500!important}
 }
 html body .qm-rv .qm-rv-body{max-height:calc(1.8em * 2)}
-</style><style id="qm-width-css">.wrap.narrow{max-width:1200px}
+</style><style id="qm-tabs-css">@media (max-width:768px){html body main .tabs{display:flex!important;flex-wrap:nowrap!important;overflow-x:auto;-webkit-overflow-scrolling:touch;scroll-snap-type:x proximity;scrollbar-width:none;gap:8px;margin-left:-20px;margin-right:-20px;padding:2px 20px 6px;scroll-padding-inline:20px;justify-content:flex-start!important}html body main .tabs::-webkit-scrollbar{display:none}html body main .tabs>button{flex:0 0 auto!important;white-space:nowrap;scroll-snap-align:start;width:auto!important}}</style><style id="qm-width-css">.wrap.narrow{max-width:1200px}
 @media (min-width:1025px){
   .qm-pore .title-cont,.qm-pore .inner-btm{width:min(1152px,calc(100% - 48px));max-width:none;margin-inline:auto}
   .qm-ctitle .common-title{width:min(1152px,calc(100% - 48px))!important;max-width:none!important;margin-inline:auto!important}
@@ -575,5 +575,5 @@ document.querySelectorAll('.car-wrap').forEach(w=>{const c=w.querySelector('.car
 <li class="quick_menu_list quick_menu_li_youtube"><a href="https://www.youtube.com/@%ED%80%B8%EB%A9%94%EC%9D%B4%EC%BB%A4_%ED%8B%B0%EC%95%84%EB%9D%BC%EA%B3%B5%EB%B0%A9" rel="noopener" target="_blank"><p class="normal pc_flex_768"><i class="quick_icon q_youtube"></i> 유튜브</p><i class="q_youtube m_quick_icon"></i></a></li>
 <li class="quick_menu_list quick_menu_li_insta"><a href="https://www.instagram.com/queenmaker_official/" rel="noopener" target="_blank"><p class="normal pc_flex_768"><i class="quick_icon q_insta"></i> 인스타</p><i class="q_insta m_quick_icon"></i></a></li>
 </ul></div>
-</div><script id="qm-quick-js" src="assets/qm/quick/qm-quick.js?v=c78ccd95"></script><script id="qm-anim-js" src="assets/qm/anim/qm-anim.js?v=49707183"></script></body>
+</div><script id="qm-quick-js" src="assets/qm/quick/qm-quick.js?v=c78ccd95"></script><script id="qm-tabs-js">document.querySelectorAll('main .tabs').forEach(function(t){t.addEventListener('click',function(e){var b=e.target.closest('button');if(!b||t.scrollWidth<=t.clientWidth)return;t.scrollTo({left:b.offsetLeft-(t.clientWidth-b.offsetWidth)/2,behavior:'smooth'});});});</script><script id="qm-anim-js" src="assets/qm/anim/qm-anim.js?v=49707183"></script></body>
 </html>
