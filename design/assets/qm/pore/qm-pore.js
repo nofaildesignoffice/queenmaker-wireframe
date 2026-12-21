@@ -12,14 +12,10 @@
         this.classList.toggle('qm-nx', on);
       }).on('mouseleave', '.item', function(){ this.classList.remove('qm-nx'); })
         .on('click', '.item.qm-nx', function(){ $sl.slick('slickNext'); });
-      /* 다음 카드 위 커서 : 핑크 원 + 왼쪽으로 끌라는 손 애니메이션 */
+      /* 다음 카드 위 커서 : 핑크 원 + DRAG + 오른쪽→왼쪽으로 차례로 반짝이는 점 3개 */
       if(window.matchMedia && matchMedia('(hover:hover) and (pointer:fine)').matches){
         var cur = document.createElement('div'); cur.className = 'qm-drag-cur'; cur.setAttribute('aria-hidden', 'true');
-        cur.innerHTML = '<svg viewBox="-3 -7 28 30" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">'
-          + '<path class="trail" d="M20 -3H0"/><path class="arw" d="M2.5 -5.5 0 -3 2.5 -.5"/>'
-          + '<g class="hand"><path d="M22 14a8 8 0 0 1-8 8"/><path d="M18 11v-1a2 2 0 0 0-2-2a2 2 0 0 0-2 2"/><path d="M14 10V9a2 2 0 0 0-2-2a2 2 0 0 0-2 2v1"/>'
-          + '<path d="M10 9.5V4a2 2 0 0 0-2-2a2 2 0 0 0-2 2v10"/><path d="M18 11a2 2 0 1 1 4 0v3a8 8 0 0 1-8 8h-2c-2.8 0-4.5-.86-5.99-2.34l-3.6-3.6a2 2 0 0 1 2.83-2.82L7 15"/></g></svg>'
-          + '<span class="lbl">DRAG</span>';
+        cur.innerHTML = '<span class="lbl">DRAG</span><span class="dots"><i></i><i></i><i></i></span>';
         document.body.appendChild(cur);
         document.addEventListener('mousemove', function(e){
           cur.style.left = e.clientX + 'px'; cur.style.top = e.clientY + 'px';

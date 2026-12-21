@@ -24,14 +24,12 @@
 .qm-pore .step-slider .item.qm-nx,.qm-pore .step-slider .item.qm-nx *{cursor:none}
 .qm-drag-cur{position:fixed;left:0;top:0;z-index:1500;width:116px;height:116px;margin:-58px 0 0 -58px;border-radius:50%;background:#e27384;box-shadow:0 10px 30px rgba(226,115,132,.35);pointer-events:none;display:flex;align-items:center;justify-content:center;transform:scale(0);opacity:0;transition:transform .35s cubic-bezier(.22,1,.36,1),opacity .25s ease;will-change:left,top}
 .qm-drag-cur.on{transform:scale(1);opacity:1}
-.qm-drag-cur svg{width:60px;height:60px;margin-top:-14px;overflow:visible}
-.qm-drag-cur .hand{animation:qmDragHand 1.6s cubic-bezier(.45,0,.25,1) infinite}
-.qm-drag-cur .trail{stroke-dasharray:20;stroke-dashoffset:20;animation:qmDragTrail 1.6s cubic-bezier(.45,0,.25,1) infinite}
-.qm-drag-cur .arw{animation:qmDragArw 1.6s cubic-bezier(.45,0,.25,1) infinite}
-@keyframes qmDragArw{0%,12%{opacity:0;transform:translateX(18px)}65%{opacity:1;transform:translateX(0)}85%,100%{opacity:0;transform:translateX(0)}}
-.qm-drag-cur .lbl{position:absolute;bottom:16px;left:0;right:0;text-align:center;font-size:10px;font-weight:700;letter-spacing:.18em;color:#fff}
-@keyframes qmDragHand{0%{transform:translateX(9px);opacity:0}15%{opacity:1}65%{transform:translateX(-9px);opacity:1}85%,100%{transform:translateX(-9px);opacity:0}}
-@keyframes qmDragTrail{0%,12%{stroke-dashoffset:20;opacity:1}65%{stroke-dashoffset:0;opacity:1}85%,100%{stroke-dashoffset:0;opacity:0}}
+.qm-drag-cur{flex-direction:column;gap:9px}
+.qm-drag-cur .lbl{font-family:"Sorts Mill Goudy", 'QM Pretendard', serif;font-size:19px;letter-spacing:.14em;color:#fff;line-height:1;padding-left:.14em}
+.qm-drag-cur .dots{display:flex;gap:6px}
+.qm-drag-cur .dots i{width:5px;height:5px;border-radius:50%;background:#fff;opacity:.3;animation:qmDragDot 1.2s ease-in-out infinite}
+.qm-drag-cur .dots i:nth-child(2){animation-delay:.15s}.qm-drag-cur .dots i:nth-child(1){animation-delay:.3s}
+@keyframes qmDragDot{0%,60%,100%{opacity:.3;transform:scale(1)}30%{opacity:1;transform:scale(1.35)}}
 @media (max-width:1024px){
   .qm-pore{gap:40px;padding:80px 5%}
   .qm-pore .inner-btm{width:100%}
