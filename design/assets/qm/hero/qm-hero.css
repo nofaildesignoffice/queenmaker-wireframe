@@ -1,3 +1,5 @@
+#main_top_slider,.main_top_slider{border-radius:0!important}
+
 /* Swiper 6 JS 는 .swiper-container-fade 를 붙이는데 로드된 CSS 는 v8(.swiper-fade) 용이라
    opacity 전환·transitionend 가 안 생겨 autoplay 가 2번째 장에서 멈춤 → v6 클래스에 맞춰 보정 */
 #main_top_slider.swiper-container-fade .swiper-slide{pointer-events:none;transition-property:opacity}
