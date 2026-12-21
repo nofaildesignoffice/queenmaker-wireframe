@@ -1,0 +1,629 @@
+<!DOCTYPE html>
+
+<html lang="ko">
+<head><link href="assets/qm/font/qm-font.css?v=82793afa" id="qm-font-css" rel="stylesheet"/>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+
+<title>전문가 재료 | 퀸메이커 스토어 - 와이어 공예 꽃 · 잎 · 수술 · 부자재 · 스톤 · 진주 · 비즈 · 프레스</title>
+
+<link href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" rel="stylesheet"/>
+<script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
+<style>
+:root{
+  --text-black:#1A1A1A; --text-dark:#333; --text-gray:#666; --text-light:#999; --text-muted:#BCBCBC;
+  --bg-white:#fff; --bg-light:#F5F5F5; --bg-dark:#2D2D2D; --bg-black:#1A1A1A;
+  --border-light:#E0E0E0; --border-default:#D0D0D0; --placeholder-bg:#E0E0E0; --placeholder-icon:#BCBCBC;
+  --radius-sm:8px; --radius-md:12px; --shadow-sm:0 1px 3px rgba(0,0,0,.08); --shadow-md:0 4px 12px rgba(0,0,0,.1);
+  --nav-h:76px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Pretendard,-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;color:var(--text-dark);background:#fff;line-height:1.65;word-break:keep-all;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+img{max-width:100%;display:block}
+button{font:inherit;cursor:pointer;border:0;background:none;color:inherit}
+ul{list-style:none}
+.wrap{max-width:1200px;margin:0 auto;padding:0 24px}
+.wrap.narrow{max-width:880px}
+i[data-lucide]{width:20px;height:20px;stroke-width:2;display:inline-block;vertical-align:middle}
+
+/* ---------- header ---------- */
+.topbar{background:var(--bg-black);color:#fff;font-size:13px;text-align:center;padding:9px 16px}
+.topbar a{text-decoration:underline;text-underline-offset:3px}
+.nav{position:sticky;top:0;z-index:50;background:#fff;border-bottom:1px solid var(--border-light);transition:height .2s}
+.nav-in{height:var(--nav-h);display:flex;align-items:center;justify-content:space-between;gap:24px;transition:height .2s}
+.nav.shrink .nav-in{height:60px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;letter-spacing:.14em;font-size:18px;color:var(--text-black)}
+.logo .mark{width:34px;height:34px;border:1.5px solid var(--text-black);border-radius:50%;display:grid;place-items:center}
+.logo .mark i{width:18px;height:18px}
+.nav.shrink .logo{font-size:16px}
+.gnb{display:flex;gap:6px;height:100%}
+.gnb>li{position:relative;display:flex;align-items:center}
+.gnb>li>a{padding:8px 16px;font-size:15.5px;font-weight:600;color:var(--text-dark);border-radius:var(--radius-sm)}
+.gnb>li>a.on,.gnb>li:hover>a{color:var(--text-black);background:var(--bg-light)}
+.gnb .sub{position:absolute;top:100%;left:50%;transform:translateX(-50%);min-width:200px;background:#fff;border:1px solid var(--border-light);border-radius:var(--radius-md);box-shadow:var(--shadow-md);padding:8px;display:none}
+.gnb>li:hover .sub{display:block}
+.gnb .sub a{display:block;padding:10px 14px;font-size:14px;border-radius:var(--radius-sm);color:var(--text-gray)}
+.gnb .sub a:hover{background:var(--bg-light);color:var(--text-black)}
+.gnb .sub a small{display:block;font-size:12px;color:var(--text-light)}
+.util{display:flex;gap:4px;align-items:center}
+.util a{font-size:13px;color:var(--text-gray);padding:6px 10px;display:flex;align-items:center;gap:4px}
+.util a:hover{color:var(--text-black)}
+.hamb{display:none;width:44px;height:44px;place-items:center}
+.mnav{display:none;position:fixed;inset:0;top:0;background:#fff;z-index:60;overflow-y:auto;padding:20px 24px 40px}
+.mnav.open{display:block}
+.mnav-head{display:flex;justify-content:space-between;align-items:center;height:48px;margin-bottom:16px}
+.mnav details{border-bottom:1px solid var(--border-light)}
+.mnav summary{list-style:none;padding:18px 0;font-weight:700;font-size:17px;display:flex;justify-content:space-between;cursor:pointer}
+.mnav summary::-webkit-details-marker{display:none}
+.mnav details a{display:block;padding:10px 12px;color:var(--text-gray);font-size:15px}
+.mnav details[open] summary i{transform:rotate(180deg)}
+.mnav .mutil{display:flex;gap:8px;margin-top:24px}
+.mnav .mutil a{flex:1;text-align:center;border:1px solid var(--border-default);border-radius:var(--radius-sm);padding:12px;font-size:14px}
+
+/* ---------- common section ---------- */
+.sec{padding:110px 0}
+.tone-a{background:var(--bg-white)}
+.tone-b{background:var(--bg-light)}
+.dark{background:var(--bg-dark);color:#fff}
+.dark .h2,.dark h3,.dark h4{color:#fff}
+.dark .desc,.dark p{color:#CFCFCF}
+.eyebrow{font-size:13px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--text-light);margin-bottom:14px}
+.dark .eyebrow{color:#A8A8A8}
+.h2{font-size:clamp(26px,3.2vw,40px);line-height:1.32;font-weight:800;color:var(--text-black);letter-spacing:-.02em}
+.h3{font-size:22px;font-weight:700;color:var(--text-black);line-height:1.4}
+.desc{font-size:17px;color:var(--text-gray);margin-top:16px;max-width:760px}
+.head{margin-bottom:56px}
+.head.center{text-align:center}
+.head.center .desc{margin-left:auto;margin-right:auto}
+.head.split{display:flex;justify-content:space-between;align-items:flex-end;gap:24px}
+.ck{display:inline-block;font-size:12.5px;font-weight:600;color:var(--text-gray);background:#fff;border:1px dashed var(--border-default);border-radius:6px;padding:2px 8px;margin:2px 0;line-height:1.5}
+.dark .ck{background:transparent;color:#CFCFCF;border-color:#777}
+.src{font-size:12.5px;color:var(--text-light);margin-top:8px}
+.dark .src{color:#9a9a9a}
+.note{font-size:13px;color:var(--text-light)}
+
+/* placeholders */
+.ph{background:var(--placeholder-bg);border-radius:var(--radius-md);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;color:#8f8f8f;font-size:13px;text-align:center;padding:16px;aspect-ratio:4/3;width:100%}
+.ph i{width:32px;height:32px;color:var(--placeholder-icon)}
+.ph.sq{aspect-ratio:1/1}.ph.wide{aspect-ratio:16/9}.ph.tall{aspect-ratio:3/4}.ph.portrait{aspect-ratio:4/5}
+.dark .ph{background:#444;color:#aaa}.dark .ph i{color:#777}
+
+/* grid & cards */
+.grid{display:grid;gap:24px}
+.c2{grid-template-columns:repeat(2,minmax(0,1fr))}.c3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.c4{grid-template-columns:repeat(4,minmax(0,1fr))}.c5{grid-template-columns:repeat(5,minmax(0,1fr))}
+.c6{grid-template-columns:repeat(6,minmax(0,1fr))}
+.card{background:#fff;border:1px solid var(--border-light);border-radius:var(--radius-md);padding:28px}
+.tone-a .card.soft{background:var(--bg-light);border-color:transparent}
+.card h3,.card h4{font-size:19px;font-weight:700;color:var(--text-black);margin-bottom:8px;line-height:1.45}
+.card p{font-size:15px;color:var(--text-gray)}
+.card .num{font-size:13px;font-weight:800;letter-spacing:.1em;color:var(--text-light);margin-bottom:14px;display:block}
+.card .ph{margin-bottom:20px}
+.dark .card{background:#383838;border-color:#4a4a4a}
+.dark .card h3,.dark .card h4{color:#fff}
+.icon-box{width:48px;height:48px;border-radius:var(--radius-sm);background:var(--bg-light);display:grid;place-items:center;margin-bottom:18px;color:var(--text-black)}
+.tone-b .icon-box{background:#fff}
+.dark .icon-box{background:#444;color:#fff}
+.price{font-size:20px;font-weight:800;color:var(--text-black);margin-top:14px}
+.price del{font-size:14px;font-weight:500;color:var(--text-light);margin-right:6px}
+.chip{display:inline-flex;align-items:center;gap:4px;font-size:12.5px;font-weight:600;padding:4px 10px;border-radius:999px;background:var(--bg-light);color:var(--text-gray);margin:0 6px 6px 0}
+.tone-b .chip{background:#fff}
+.chip.on{background:var(--text-black);color:#fff}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;height:52px;padding:0 26px;border-radius:var(--radius-sm);font-weight:700;font-size:15.5px;transition:background .15s}
+.btn-primary{background:var(--text-black);color:#fff}
+.btn-primary:hover{background:#000}
+.btn-secondary{background:#fff;color:var(--text-black);border:1.5px solid var(--text-black)}
+.dark .btn-primary{background:#fff;color:var(--text-black)}
+.dark .btn-secondary{background:transparent;color:#fff;border-color:#fff}
+.btn-row{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
+.cta-item{display:flex;flex-direction:column;gap:8px}
+.micro{font-size:13px;color:var(--text-light)}
+.dark .micro{color:#a8a8a8}
+.more{display:inline-flex;align-items:center;gap:6px;font-weight:700;font-size:15px;color:var(--text-black);border-bottom:1.5px solid var(--text-black);padding-bottom:2px;margin-top:18px}
+.dark .more{color:#fff;border-color:#fff}
+
+/* hero slider */
+.hero{position:relative;height:min(86vh,760px);min-height:560px;background:var(--bg-dark);color:#fff;overflow:hidden}
+.hero .slide{position:absolute;inset:0;display:flex;align-items:center;padding-bottom:68px;opacity:0;visibility:hidden;transition:opacity .6s}
+.hero .slide.active{opacity:1;visibility:visible}
+.hero .slide .bgph{position:absolute;inset:0;display:flex;align-items:flex-start;justify-content:flex-end;gap:8px;padding:20px 24px;color:#6b6b6b;font-size:13px}
+.hero .slide .bgph svg{width:16px;height:16px;color:#555}
+.hero .slide-content{position:relative;padding:0 24px;max-width:1200px;width:100%;margin:0 auto}
+.hero .slide-eyebrow{font-size:14px;letter-spacing:.2em;text-transform:uppercase;color:#bdbdbd;margin-bottom:16px;font-weight:600}
+.hero .slide-title{font-size:clamp(34px,5vw,60px);font-weight:800;line-height:1.22;letter-spacing:-.02em}
+.hero .slide-sub{font-size:clamp(16px,1.6vw,20px);color:#d6d6d6;margin-top:18px}
+.hero .btn{margin-top:32px;background:#fff;color:var(--text-black)}
+.hero-tabs{position:absolute;left:0;right:0;bottom:0;border-top:1px solid #4a4a4a}
+.hero-tabs .wrap{display:grid;grid-template-columns:repeat(3,1fr)}
+.hero-tabs button{color:#9a9a9a;text-align:left;padding:22px 0 24px;font-size:15px;font-weight:600;position:relative;display:flex;gap:12px}
+.hero-tabs button b{color:#6f6f6f;font-weight:700}
+.hero-tabs button.active{color:#fff}
+.hero-tabs button.active::before{content:"";position:absolute;left:0;right:12px;top:-1px;height:2px;background:#fff}
+.slider-prev,.slider-next{position:absolute;top:44%;width:52px;height:52px;border-radius:50%;border:1px solid #666;color:#fff;display:grid;place-items:center;z-index:3}
+.slider-prev{left:24px}.slider-next{right:24px}
+
+/* sub hero */
+.subhero{background:var(--bg-dark);color:#fff;padding:110px 0 90px}
+.subhero .grid{align-items:center}
+.subhero h1{font-size:clamp(32px,4.4vw,54px);line-height:1.25;font-weight:800;letter-spacing:-.02em;color:#fff}
+.subhero .lead{font-size:18px;color:#d0d0d0;margin-top:22px;max-width:620px}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin-top:56px;border-top:1px solid #4d4d4d}
+.stats div{padding:24px 0 0}
+.stats b{display:block;font-size:30px;font-weight:800;color:#fff;letter-spacing:-.02em}
+.stats span{font-size:14px;color:#a8a8a8}
+.pagehead{padding:90px 0 60px;background:var(--bg-light);text-align:center}
+.pagehead h1{font-size:clamp(30px,3.6vw,44px);font-weight:800;color:var(--text-black);letter-spacing:-.02em}
+.pagehead p{color:var(--text-gray);margin-top:12px;font-size:17px}
+.crumb{font-size:13px;color:var(--text-light);margin-bottom:16px}
+
+/* problem quotes */
+.qcard{background:#fff;border:1px solid var(--border-light);border-radius:var(--radius-md);padding:28px;display:flex;gap:16px}
+.qcard .icon-box{flex:0 0 48px;margin:0}
+.qcard b{display:block;font-size:18px;color:var(--text-black);margin-bottom:6px}
+.qcard p{font-size:15px;color:var(--text-gray)}
+
+/* split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}
+.split.r .media{order:2}
+blockquote.q{font-size:22px;font-weight:700;line-height:1.55;color:var(--text-black);border-left:3px solid var(--text-black);padding-left:22px;margin:28px 0}
+blockquote.q cite{display:block;font-size:14px;font-weight:500;color:var(--text-light);font-style:normal;margin-top:10px}
+.story p{font-size:16.5px;color:var(--text-gray);margin-top:14px}
+.story p strong{color:var(--text-black)}
+
+/* answer box */
+.answer{background:var(--bg-dark);color:#fff;border-radius:var(--radius-md);padding:36px 40px;margin-top:40px;display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap}
+.answer p{color:#d0d0d0;font-size:15px}
+.answer .axis{display:flex;gap:10px;flex-wrap:wrap}
+.answer .axis span{border:1px solid #666;border-radius:999px;padding:8px 16px;font-size:14px;font-weight:600}
+
+/* steps */
+.steps{display:grid;gap:20px;counter-reset:s}
+.steps.s4{grid-template-columns:repeat(4,1fr)}.steps.s5{grid-template-columns:repeat(5,1fr)}.steps.s6{grid-template-columns:repeat(6,1fr)}
+.step{position:relative;background:#fff;border:1px solid var(--border-light);border-radius:var(--radius-md);padding:24px 20px}
+.tone-a .step{background:var(--bg-light);border-color:transparent}
+.step .sn{font-size:12px;font-weight:800;letter-spacing:.12em;color:var(--text-light)}
+.step h4{font-size:17px;font-weight:700;color:var(--text-black);margin:8px 0 6px;line-height:1.4}
+.step p{font-size:14px;color:var(--text-gray)}
+.step:not(:last-child)::after{content:"";position:absolute;right:-14px;top:50%;width:8px;height:8px;border-top:2px solid var(--text-muted);border-right:2px solid var(--text-muted);transform:translateY(-50%) rotate(45deg)}
+.tip{margin-top:24px;background:#fff;border:1px dashed var(--border-default);border-radius:var(--radius-md);padding:18px 22px;font-size:14.5px;color:var(--text-gray)}
+.tone-b .tip{background:#fff}
+.tip b{color:var(--text-black)}
+
+/* accordion */
+.acc{border-top:1px solid var(--text-black)}
+.acc-item{border-bottom:1px solid var(--border-light)}
+.acc-q{width:100%;text-align:left;padding:22px 4px;display:flex;justify-content:space-between;align-items:center;gap:16px;font-size:17px;font-weight:700;color:var(--text-black)}
+.acc-q .tag{font-size:13px;font-weight:800;color:var(--text-light);margin-right:14px;letter-spacing:.06em}
+.acc-q i{transition:transform .2s;flex:0 0 auto}
+.acc-item.open .acc-q i{transform:rotate(180deg)}
+.acc-a{display:none;padding:0 4px 24px;font-size:15.5px;color:var(--text-gray)}
+.acc-item.open .acc-a{display:block}
+.acc-a ul{margin-top:10px}
+.acc-a li{padding:6px 0 6px 18px;position:relative;font-size:15px}
+.acc-a li::before{content:"";position:absolute;left:4px;top:15px;width:5px;height:5px;border-radius:50%;background:var(--text-muted)}
+
+/* tabs */
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:36px}
+.tabs button{height:44px;padding:0 20px;border-radius:999px;border:1px solid var(--border-default);font-size:14.5px;font-weight:600;color:var(--text-gray);background:#fff}
+.tabs button.on{background:var(--text-black);color:#fff;border-color:var(--text-black)}
+.panel{display:none}.panel.on{display:block}
+
+/* carousel */
+.car-wrap{position:relative}
+.car{display:flex;gap:24px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:12px;scrollbar-width:thin}
+.car>*{flex:0 0 340px;scroll-snap-align:start}
+.car-nav{display:flex;gap:8px}
+.car-nav button{width:44px;height:44px;border-radius:50%;border:1px solid var(--border-default);display:grid;place-items:center;background:#fff}
+.review{background:#fff;border:1px solid var(--border-light);border-radius:var(--radius-md);padding:24px;display:flex;flex-direction:column;gap:14px}
+.tone-a .review{background:var(--bg-light);border-color:transparent}
+.review .stars{display:flex;gap:2px;color:var(--text-black)}
+.review .stars i{width:16px;height:16px}
+.review h4{font-size:17px;color:var(--text-black);line-height:1.45}
+.review p{font-size:14.5px;color:var(--text-gray)}
+.review .who{font-size:13px;color:var(--text-light)}
+.reply{border-top:1px dashed var(--border-default);padding-top:12px;font-size:13.5px;color:var(--text-gray)}
+.reply b{color:var(--text-black)}
+
+/* table */
+.tbl{overflow-x:auto;border:1px solid var(--border-light);border-radius:var(--radius-md);background:#fff}
+table{width:100%;border-collapse:collapse;min-width:640px;font-size:15px}
+th,td{padding:16px 20px;border-bottom:1px solid var(--border-light);text-align:left;vertical-align:top}
+th{background:var(--bg-light);font-size:14px;color:var(--text-gray);font-weight:700}
+tr:last-child td{border-bottom:0}
+td.hl{font-weight:700;color:var(--text-black)}
+
+/* price box */
+.pricebox{display:grid;grid-template-columns:1.1fr .9fr;gap:0;background:#fff;border:1.5px solid var(--text-black);border-radius:var(--radius-md);overflow:hidden}
+.pricebox .l{padding:40px}
+.pricebox .r{padding:40px;background:var(--bg-light);display:flex;flex-direction:column;gap:14px;justify-content:center}
+.pricebox .big{font-size:44px;font-weight:800;color:var(--text-black);letter-spacing:-.02em;line-height:1.1}
+.pricebox .big small{font-size:18px;font-weight:600}
+.pricebox del{color:var(--text-light);font-size:17px}
+.incl li{display:flex;gap:10px;align-items:flex-start;padding:7px 0;font-size:15px;color:var(--text-dark)}
+.incl li i{width:18px;height:18px;margin-top:3px;flex:0 0 18px}
+.opt{display:flex;justify-content:space-between;align-items:center;border:1px solid var(--border-default);background:#fff;border-radius:var(--radius-sm);padding:14px 16px;font-size:15px}
+.opt input{margin-right:10px;accent-color:#111}
+
+/* store products */
+.prod .ph{margin-bottom:14px}
+.prod h4{font-size:15.5px;font-weight:600;color:var(--text-dark);line-height:1.45}
+.prod .p{font-weight:800;color:var(--text-black);margin-top:6px}
+.prod .badge{display:inline-block;font-size:11.5px;font-weight:700;border:1px solid var(--text-black);border-radius:4px;padding:1px 6px;margin-bottom:6px}
+
+/* board */
+.board{border-top:1.5px solid var(--text-black)}
+.board a{display:grid;grid-template-columns:80px 1fr 120px;gap:16px;padding:20px 8px;border-bottom:1px solid var(--border-light);font-size:15.5px;align-items:center}
+.board a:hover{background:var(--bg-light)}
+.board .n{color:var(--text-light);font-size:14px;text-align:center}
+.board .d{color:var(--text-light);font-size:14px;text-align:right}
+.board .pin{font-size:12px;font-weight:700;border:1px solid var(--text-black);border-radius:4px;padding:2px 8px;justify-self:center}
+.pager{display:flex;justify-content:center;gap:6px;margin-top:40px}
+.pager a{width:38px;height:38px;display:grid;place-items:center;border-radius:var(--radius-sm);font-size:14px;color:var(--text-gray)}
+.pager a.on{background:var(--text-black);color:#fff}
+
+/* form */
+.form{display:grid;gap:20px}
+.field label{display:block;font-size:14.5px;font-weight:700;color:var(--text-black);margin-bottom:8px}
+.field label em{font-style:normal;color:var(--text-light);font-weight:500;font-size:13px;margin-left:4px}
+.field input,.field select,.field textarea{width:100%;height:52px;border:1px solid var(--border-default);border-radius:var(--radius-sm);padding:0 16px;font:inherit;font-size:15px;background:#fff;color:var(--text-dark)}
+.field textarea{height:140px;padding:14px 16px;resize:vertical}
+.radios{display:flex;flex-wrap:wrap;gap:8px}
+.radios label{display:flex;align-items:center;gap:6px;border:1px solid var(--border-default);border-radius:999px;padding:9px 16px;font-size:14px;font-weight:600;color:var(--text-gray);margin:0}
+.agree{display:flex;gap:8px;align-items:flex-start;font-size:14px;color:var(--text-gray)}
+
+/* contact us band */
+.contact-us{background:var(--bg-dark);color:#fff;padding:96px 0;text-align:center}
+.contact-us h2{font-size:clamp(26px,3vw,38px);font-weight:800;color:#fff;letter-spacing:-.02em;line-height:1.35}
+.contact-us p{color:#cfcfcf;margin-top:14px;font-size:17px}
+.contact-us .btn-row{justify-content:center}
+
+/* footer */
+footer.ft{background:var(--bg-black);color:#a8a8a8;padding:72px 0 40px;font-size:14px}
+.ft-top{display:grid;grid-template-columns:1.4fr repeat(5,1fr);gap:32px;padding-bottom:48px;border-bottom:1px solid #333}
+.ft .logo{color:#fff}.ft .logo .mark{border-color:#fff}
+.ft-top p{margin-top:16px;line-height:1.7}
+.ft h5{color:#fff;font-size:14px;margin-bottom:14px}
+.ft-top li a{display:block;padding:4px 0;color:#a8a8a8}
+.ft-top li a:hover{color:#fff}
+.ft-legal{display:flex;flex-wrap:wrap;gap:6px 20px;padding:28px 0 18px;font-size:13.5px}
+.ft-legal a{color:#ddd;font-weight:600}
+.ft-info{display:flex;flex-wrap:wrap;gap:4px 18px;font-size:13px;line-height:1.9}
+.ft-info span b{color:#ddd;font-weight:600;margin-right:6px}
+.ft .ck{background:transparent;border-color:#555;color:#bbb}
+.ft-bottom{display:flex;justify-content:space-between;align-items:center;margin-top:28px;font-size:13px}
+.sns{display:flex;gap:8px}
+.sns a{width:40px;height:40px;border:1px solid #444;border-radius:50%;display:grid;place-items:center;color:#ddd}
+.sns a i{width:18px;height:18px}
+
+/* floating */
+.quick{position:fixed;right:24px;bottom:96px;z-index:40;display:flex;flex-direction:column;gap:8px}
+.quick a{width:56px;height:56px;border-radius:50%;background:#fff;border:1px solid var(--border-default);box-shadow:var(--shadow-md);display:flex;flex-direction:column;align-items:center;justify-content:center;font-size:10.5px;font-weight:700;color:var(--text-black);gap:1px}
+.quick a i{width:18px;height:18px}
+.totop{position:fixed;right:24px;bottom:28px;z-index:40;width:56px;height:56px;border-radius:50%;background:var(--text-black);color:#fff;font-size:12px;font-weight:800;display:none;place-items:center;box-shadow:var(--shadow-md)}
+.totop.show{display:grid}
+body.has-bar .quick{bottom:170px}
+body.has-bar .totop{bottom:100px}
+
+/* sticky buy bar */
+.buybar{position:fixed;left:0;right:0;bottom:0;z-index:45;background:#fff;border-top:1px solid var(--border-default);box-shadow:0 -4px 12px rgba(0,0,0,.06)}
+.buybar .wrap{height:76px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.buybar .t{font-weight:700;color:var(--text-black)}
+.buybar .t small{display:block;font-size:13px;color:var(--text-light);font-weight:500}
+.buybar .r{display:flex;align-items:center;gap:20px}
+.buybar .pp{font-size:22px;font-weight:800;color:var(--text-black)}
+.buybar .pp del{font-size:14px;color:var(--text-light);font-weight:500;margin-right:6px}
+body.has-bar{padding-bottom:76px}
+
+/* misc */
+.list-check li{display:flex;gap:10px;padding:8px 0;font-size:16px;color:var(--text-dark)}
+.list-check li i{flex:0 0 20px;margin-top:3px}
+.dark .list-check li{color:#e6e6e6}
+.vsbox{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.divider-t{border-top:1px solid var(--border-light);margin-top:28px;padding-top:28px}
+.center{text-align:center}
+.mt8{margin-top:8px}.mt16{margin-top:16px}.mt24{margin-top:24px}.mt40{margin-top:40px}.mt56{margin-top:56px}
+.media-row{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.badge-row{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.badge-row .b{display:flex;align-items:center;gap:10px;border:1px solid var(--border-default);border-radius:var(--radius-sm);padding:12px 16px;font-size:14px;font-weight:600;color:var(--text-dark);background:#fff}
+.dark .badge-row .b{background:transparent;border-color:#555;color:#ddd}
+
+/* ---------- landing (class-basic) : 기존 컴포넌트 위 최소 보조 ---------- */
+.ck-grid{display:grid;grid-template-columns:1fr 1fr;grid-auto-rows:1fr;gap:8px 12px;max-width:960px;margin:0 auto}
+.ck-item{display:flex;align-items:center;height:100%;gap:12px;width:100%;text-align:left;padding:13px 14px;border-radius:14px;border:1px solid var(--border-light);background:var(--bg-white);color:var(--text-dark);font:inherit;font-size:15px;line-height:1.6;word-break:keep-all;cursor:pointer;transition:background .2s,border-color .2s,transform .15s}
+.ck-item:hover{border-color:var(--text-black)}
+.ck-item:active{transform:scale(.99)}
+.ck-box{flex-shrink:0;width:22px;height:22px;border-radius:50%;border:1.5px solid #c8c8c8;display:flex;align-items:center;justify-content:center;background:var(--bg-white);transition:background .2s,border-color .2s}
+.ck-box svg{width:14px;height:14px;fill:none;stroke:#fff;stroke-width:3;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:22;stroke-dashoffset:22;transition:stroke-dashoffset .25s}
+.ck-item.on{background:#EBEBEB;border-color:var(--text-black);color:var(--text-black);font-weight:600}
+.ck-item.on .ck-box{background:var(--text-black);border-color:var(--text-black)}
+.ck-item.on .ck-box svg{stroke-dashoffset:0}
+@media(max-width:768px){.ck-grid{grid-template-columns:1fr}}
+.qcard.pick{cursor:pointer;text-align:left;width:100%;font:inherit;color:inherit}
+.qcard.pick.on{border-color:var(--text-black);box-shadow:0 0 0 1px var(--text-black)}
+.qcard.pick.on .icon-box{background:var(--text-black);color:#fff}
+.pricebox .field{margin:0}
+.pricebox .field select{height:48px}
+
+/* ---------- store banner (home) ---------- */
+.storebanner{position:relative;background:#1f1f1f;padding:96px 0;overflow:hidden}
+.storebanner .bgph{position:absolute;inset:0;display:flex;align-items:flex-end;justify-content:flex-end;gap:6px;padding:16px 24px;font-size:12.5px;color:rgba(255,255,255,.35)}
+.storebanner .bgph svg{width:16px;height:16px}
+.storebanner::before{content:"";position:absolute;inset:0;background:rgba(0,0,0,.5);pointer-events:none}
+.storebanner .inner{position:relative;z-index:1;display:flex;align-items:center;justify-content:space-between;gap:32px}
+.storebanner .label{font-size:15px;font-weight:600;letter-spacing:.04em;color:rgba(255,255,255,.75);margin-bottom:12px}
+.storebanner h3{font-size:30px;font-weight:800;color:#fff;letter-spacing:-.02em;margin-bottom:10px;word-break:keep-all}
+.storebanner p{font-size:15.5px;color:rgba(255,255,255,.85);line-height:1.6;word-break:keep-all}
+.storebanner .inner>a{flex-shrink:0;display:flex;align-items:center;justify-content:center;width:280px;height:56px;background:#fff;border:1px solid #fff;color:var(--text-black);font-size:15px;font-weight:700;transition:background .3s,color .3s}
+.storebanner .inner>a:hover{background:transparent;color:#fff}
+@media (max-width:1024px){
+  .gnb,.util .txt{display:none}
+  .hamb{display:grid}
+  .c4,.c5,.c6{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .ft-top{grid-template-columns:1fr 1fr}
+  .steps.s5,.steps.s6{grid-template-columns:repeat(3,1fr)}
+  .steps .step::after{display:none}
+}
+@media (max-width:768px){
+  .storebanner{padding:64px 0}.storebanner .inner{flex-direction:column;align-items:flex-start;gap:24px}.storebanner h3{font-size:22px}.storebanner .label{font-size:13px}.storebanner p{font-size:14.5px}.storebanner .inner>a{width:100%;height:52px}
+  .sec{padding:72px 0}
+  .wrap{padding:0 20px}
+  .nav-in{gap:8px}.util a{padding:6px}.logo{font-size:16px;letter-spacing:.1em}
+  .c2,.c3,.c4{grid-template-columns:1fr}
+  .c5,.c6{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .split,.vsbox,.pricebox{grid-template-columns:1fr;gap:32px}
+  .split.r .media{order:0}
+  .pricebox{gap:0}
+  .steps.s4,.steps.s5,.steps.s6{grid-template-columns:1fr}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .head{margin-bottom:36px}
+  .head.split{flex-direction:column;align-items:flex-start}
+  .hero{height:auto;min-height:640px}
+  .hero .slide{padding-bottom:52px}
+  .hero-tabs button{font-size:12.5px;padding:16px 0}
+  .hero-tabs button span{display:none}
+  .slider-prev,.slider-next{display:none}
+  .car>*{flex-basis:82%}
+  .board a{grid-template-columns:48px 1fr;}
+  .board .d{display:none}
+  .ft-top{grid-template-columns:1fr}
+  .ft-bottom{flex-direction:column;gap:16px;align-items:flex-start}
+  .media-row{grid-template-columns:1fr}
+  .buybar .t small,.buybar .pp del{display:none}
+  .buybar .btn{padding:0 18px}
+  .answer{padding:28px 24px}
+  .pricebox .l,.pricebox .r{padding:28px 24px}
+  .quick{right:16px}.totop{right:16px}
+}
+</style>
+<link href="assets/qm/gnb/qm-gnb.css?v=9b97e568" id="qm-gnb-css" rel="stylesheet"/><link href="assets/qm/quick/qm-quick.css?v=d08ec609" id="qm-quick-css" rel="stylesheet"/><style id="qm-wf-css">body.qm-wf{padding-top:90px}
+@media (max-width:768px){body.qm-wf{padding-top:80px}}
+body.qm-wf.has-bar .quick_wrap{bottom:calc(3 * var(--qr) + 80px)}
+</style><link href="assets/qm/footer/qm-footer.css?v=46ab8a9c" id="qm-ft-css" rel="stylesheet"/><style id="qm-typo-css">html body .split-lines span.sortsmillgoudy, html body .about_last .tx_bx h2.sortsmillgoudy,
+html body .qm-pore .pore-title, html body .qm-persp .comm-txt .tit h3, html body .qm-detail .eng-title,
+html body h1.sw_title{font-size:60px!important;line-height:1.15!important}
+html body .split-lines h1.single-line-inner, html body .about_last .tx_bx h1,
+html body .qm-pore .title-cont .title-wrap .desc, html body .qm-persp .comm-txt .tit h4, html body .qm-detail .kor-sub-title,
+html body .tx_bx02 h1, html body .totototot h1, html body .qm-sec-tt{font-size:28px!important;line-height:1.5!important}
+html body .split-lines p.single-line-inner, html body .qm-pore .title-cont .title-wrap .desc2,
+html body .qm-pore .item .text-cont .info, html body .qm-persp .comm-txt .desc p, html body .qm-detail .kor-desc,
+html body .qm-rv .qm-rv-body, html body .qm-r01cards.sub_top02 ul li .hv_text p,
+html body .tx_bx02 p, html body .cont01_cont .tx_bx p{font-size:18px!important;line-height:1.8!important}
+html body a.main_btn, html body a.mv_btn, html body a.sub_btn, html body .qm-detail .btns a{font-size:16px!important;line-height:20px!important;padding:16px 36px!important;width:fit-content!important;min-width:0!important;height:auto!important;box-sizing:border-box!important;font-weight:500!important}
+@media (max-width:1280px){
+html body .split-lines span.sortsmillgoudy, html body .about_last .tx_bx h2.sortsmillgoudy,
+html body .qm-pore .pore-title, html body .qm-persp .comm-txt .tit h3, html body .qm-detail .eng-title,
+html body h1.sw_title{font-size:48px!important;line-height:1.15!important}
+html body .split-lines h1.single-line-inner, html body .about_last .tx_bx h1,
+html body .qm-pore .title-cont .title-wrap .desc, html body .qm-persp .comm-txt .tit h4, html body .qm-detail .kor-sub-title,
+html body .tx_bx02 h1, html body .totototot h1, html body .qm-sec-tt{font-size:24px!important;line-height:1.5!important}
+html body .split-lines p.single-line-inner, html body .qm-pore .title-cont .title-wrap .desc2,
+html body .qm-pore .item .text-cont .info, html body .qm-persp .comm-txt .desc p, html body .qm-detail .kor-desc,
+html body .qm-rv .qm-rv-body, html body .qm-r01cards.sub_top02 ul li .hv_text p,
+html body .tx_bx02 p, html body .cont01_cont .tx_bx p{font-size:17px!important;line-height:1.8!important}
+html body a.main_btn, html body a.mv_btn, html body a.sub_btn, html body .qm-detail .btns a{font-size:15px!important;line-height:20px!important;padding:15px 32px!important;width:fit-content!important;min-width:0!important;height:auto!important;box-sizing:border-box!important;font-weight:500!important}
+}
+@media (max-width:768px){
+html body .split-lines span.sortsmillgoudy, html body .about_last .tx_bx h2.sortsmillgoudy,
+html body .qm-pore .pore-title, html body .qm-persp .comm-txt .tit h3, html body .qm-detail .eng-title,
+html body h1.sw_title{font-size:36px!important;line-height:1.15!important}
+html body .split-lines h1.single-line-inner, html body .about_last .tx_bx h1,
+html body .qm-pore .title-cont .title-wrap .desc, html body .qm-persp .comm-txt .tit h4, html body .qm-detail .kor-sub-title,
+html body .tx_bx02 h1, html body .totototot h1, html body .qm-sec-tt{font-size:20px!important;line-height:1.5!important}
+html body .split-lines p.single-line-inner, html body .qm-pore .title-cont .title-wrap .desc2,
+html body .qm-pore .item .text-cont .info, html body .qm-persp .comm-txt .desc p, html body .qm-detail .kor-desc,
+html body .qm-rv .qm-rv-body, html body .qm-r01cards.sub_top02 ul li .hv_text p,
+html body .tx_bx02 p, html body .cont01_cont .tx_bx p{font-size:15px!important;line-height:1.8!important}
+html body a.main_btn, html body a.mv_btn, html body a.sub_btn, html body .qm-detail .btns a{font-size:14px!important;line-height:20px!important;padding:13px 28px!important;width:fit-content!important;min-width:0!important;height:auto!important;box-sizing:border-box!important;font-weight:500!important}
+}
+html body .qm-rv .qm-rv-body{max-height:calc(1.8em * 2)}
+</style><style id="qm-tabs-css">@media (max-width:768px){html body main .tabs{display:flex!important;flex-wrap:nowrap!important;overflow-x:auto;-webkit-overflow-scrolling:touch;scroll-snap-type:x proximity;scrollbar-width:none;gap:8px;margin-left:-20px!important;margin-right:-20px!important;padding:2px 20px 6px!important;scroll-padding-inline:20px;justify-content:flex-start!important}html body main .tabs::-webkit-scrollbar{display:none}html body main .tabs>button{flex:0 0 auto!important;white-space:nowrap;scroll-snap-align:start;width:auto!important}}</style><style id="qm-cmp-css">.qm-cmp{border:0!important;border-radius:18px;overflow-x:auto;background:#fff;box-shadow:0 10px 30px rgba(29,23,20,.06)}
+.qm-cmp table{width:100%;border-collapse:separate;border-spacing:0}
+.qm-cmp.wide table{min-width:640px}
+.qm-cmp th,.qm-cmp td{padding:20px 16px;border:0!important;border-bottom:1px solid #f3ece9!important;text-align:center;font-size:16px;color:#1d1714;background:#fff;vertical-align:middle;word-break:keep-all}
+.qm-cmp thead th{background:#fdf9f6;color:#1d1714;font-weight:700;font-size:15px;letter-spacing:-.01em}
+.qm-cmp tbody td.c1{text-align:left;padding-left:28px;font-weight:600;background:#fff!important;color:#1d1714}
+.qm-cmp.hl-last thead th:last-child{background:#e27384;color:#fff}
+.qm-cmp.hl-last tbody td:last-child{background:#fcf2f4!important;color:#da495f;font-weight:700}
+.qm-cmp td.hl{background:#fff}
+.qm-cmp tbody tr:last-child td{border-bottom:0!important}
+.qm-cmp .note{display:block;margin-top:4px;font-size:13px;font-weight:400;color:#999}
+.qm-cmp .mk{display:inline-block;font-size:18px;line-height:1}
+.qm-cmp .mk.o{color:#e27384}
+.qm-cmp .mk.x{color:#c9c3bf}
+.qm-cmp .mk.t{color:#eb9da9}
+.qm-cmp.hl-last tbody td:last-child .mk{color:#da495f;margin-right:6px}
+@media (max-width:768px){.qm-cmp th,.qm-cmp td{padding:14px 10px;font-size:14px}.qm-cmp tbody td.c1{padding-left:16px}}
+@media (max-width:768px){
+/* 비교표(4열 이상) 모바일 : 항목 열 숨기고, 비교 대상마다 세로 카드 열 + 칸마다 항목명 표기 (마지막 열 = 핑크 강조) */
+.qm-cmp.wide{overflow:visible;box-shadow:none;border-radius:0;background:none}
+.qm-cmp.wide table{min-width:0!important;table-layout:fixed;border-collapse:separate!important;border-spacing:6px 0!important;margin:0 -6px;width:calc(100% + 12px)}
+.qm-cmp.wide thead th:first-child,.qm-cmp.wide tbody td.c1{display:none!important}
+.qm-cmp.wide thead th{background:#fff!important;padding:18px 4px 12px!important;border:1.5px solid #e6dedb!important;border-bottom:0!important;border-radius:16px 16px 0 0;font-size:13px!important;font-weight:700;line-height:1.35;color:#8a817d!important;vertical-align:top}
+.qm-cmp.wide tbody td{position:relative;background:#fff!important;padding:12px 4px!important;border:0!important;border-left:1.5px solid #e6dedb!important;border-right:1.5px solid #e6dedb!important;font-size:12px!important;font-weight:700;line-height:1.4;color:#8a817d!important;vertical-align:top}
+.qm-cmp.wide tbody td::before{content:attr(data-k);display:block;margin-bottom:6px;font-size:11px;font-weight:500;line-height:1.35;color:#aaa29e;word-break:keep-all}
+.qm-cmp.wide tbody td::after{content:"";position:absolute;left:8px;right:8px;top:0;border-top:1px dotted #e6dedb}
+.qm-cmp.wide tbody tr:last-child td{padding-bottom:18px!important;border-bottom:1.5px solid #e6dedb!important;border-radius:0 0 16px 16px}
+.qm-cmp.wide .mk{display:block;font-size:17px;margin:0 auto 2px!important}
+.qm-cmp.wide.hl-last thead th:last-child{background:#e27384!important;color:#fff!important;border-color:#e27384!important}
+.qm-cmp.wide.hl-last tbody td:last-child{background:#fcf2f4!important;color:#da495f!important;border-color:#e27384!important}
+.qm-cmp.wide.hl-last tbody td:last-child::before{color:#eb9da9}
+.qm-cmp.wide.hl-last tbody td:last-child::after{border-top-color:#f4c8cf}
+.qm-cmp.wide.hl-last tbody tr:last-child td:last-child{border-bottom-color:#e27384!important}
+/* 2~3열 표 모바일 : 행마다 카드처럼 쌓기 (첫 칸 = 굵은 제목, 나머지 = 설명) */
+.qm-cmp:not(.wide){overflow:visible}
+.qm-cmp:not(.wide) table,.qm-cmp:not(.wide) tbody,.qm-cmp:not(.wide) tr,.qm-cmp:not(.wide) td{display:block;width:100%}
+.qm-cmp:not(.wide) thead{display:none}
+.qm-cmp:not(.wide) tbody tr{padding:16px 20px;border-bottom:1px solid #f3ece9}
+.qm-cmp:not(.wide) tbody tr:last-child{border-bottom:0}
+.qm-cmp:not(.wide) tbody td{padding:0!important;border:0!important;text-align:left;font-size:14px;line-height:1.55;color:#666;word-break:keep-all;overflow-wrap:anywhere;white-space:normal}
+.qm-cmp:not(.wide) table{table-layout:fixed;min-width:0!important}
+.qm-cmp:not(.wide) tbody td.c1{padding:0 0 4px!important;font-size:15px;font-weight:700;color:#1d1714}
+}
+.vsbox > .card.qm-vs-on{border:1.5px solid #e27384!important;background:#fcf2f4;box-shadow:0 12px 30px rgba(226,115,132,.12)}
+.vsbox > .card.qm-vs-on .num{color:#da495f}
+.vsbox > .card.qm-vs-on .list-check svg{color:#e27384;stroke:#e27384}
+.vsbox > .card:not(.qm-vs-on) .list-check svg{color:#c9c3bf;stroke:#c9c3bf}
+</style><style id="qm-width-css">.wrap.narrow{max-width:1200px}
+@media (min-width:1025px){
+  .qm-pore .title-cont,.qm-pore .inner-btm{width:min(1152px,calc(100% - 48px));max-width:none;margin-inline:auto}
+  .qm-ctitle .common-title{width:min(1152px,calc(100% - 48px))!important;max-width:none!important;margin-inline:auto!important}
+  .qm-hist .brand-story{width:min(1152px,calc(100% - 48px));max-width:none;margin-inline:auto}
+  .qm-persp .inner .comm-txt{padding-left:max(24px,calc((100vw - 1152px) / 2))!important}
+}
+</style><style id="qm-white-css">section.sec.tone-b,section.pagehead,section.qm-pore{background:#fff!important}</style><link href="assets/qm/anim/qm-anim.css?v=450ca142" id="qm-anim-css" rel="stylesheet"/><meta content="noindex, nofollow" name="robots"/><meta content="내 디자인에 맞춰 낱개로 고르는 와이어 공예 재료. 꽃, 잎, 수술, 부자재, 스톤 · 진주 · 비즈, 프레스." name="description"/><meta content="#e27384" name="theme-color"/><meta content="퀸메이커" name="apple-mobile-web-app-title"/><meta content="summary_large_image" name="twitter:card"/><meta content="전문가 재료 | 퀸메이커 스토어 - 와이어 공예 꽃 · 잎 · 수술 · 부자재 · 스톤 · 진주 · 비즈 · 프레스" name="twitter:title"/><meta content="내 디자인에 맞춰 낱개로 고르는 와이어 공예 재료. 꽃, 잎, 수술, 부자재, 스톤 · 진주 · 비즈, 프레스." name="twitter:description"/><meta content="https://nofaildesignoffice.github.io/queenmaker-wireframe/web/assets/qm/og/qm_og_home_89fccdad.jpg" name="twitter:image"/><meta content="website" property="og:type"/><meta content="퀸메이커" property="og:site_name"/><meta content="ko_KR" property="og:locale"/><meta content="전문가 재료 | 퀸메이커 스토어 - 와이어 공예 꽃 · 잎 · 수술 · 부자재 · 스톤 · 진주 · 비즈 · 프레스" property="og:title"/><meta content="내 디자인에 맞춰 낱개로 고르는 와이어 공예 재료. 꽃, 잎, 수술, 부자재, 스톤 · 진주 · 비즈, 프레스." property="og:description"/><meta content="https://nofaildesignoffice.github.io/queenmaker-wireframe/web/store-materials.html" property="og:url"/><meta content="https://nofaildesignoffice.github.io/queenmaker-wireframe/web/assets/qm/og/qm_og_home_89fccdad.jpg" property="og:image"/><meta content="1200" property="og:image:width"/><meta content="630" property="og:image:height"/><meta content="전문가 재료 | 퀸메이커 스토어 - 와이어 공예 꽃 · 잎 · 수술 · 부자재 · 스톤 · 진주 · 비즈 · 프레스" property="og:image:alt"/><link href="assets/qm/og/qm_ico32_9cb13d3a.png?v=9cb13d3a" rel="icon" sizes="32x32" type="image/png"/><link href="assets/qm/og/qm_ico192_1c8f5bc1.png?v=1c8f5bc1" rel="icon" sizes="192x192" type="image/png"/><link href="assets/qm/og/qm_ico180_a1d0eeb6.png?v=a1d0eeb6" rel="apple-touch-icon" sizes="180x180"/></head>
+<body class="qm-wf"><header class="qm-hd" data-hero="light" id="qm_hd">
+<a class="qm-hd__logo" href="index.html">
+<img alt="QUEENMAKER 퀸메이커 홈" height="52" src="assets/qm/qm_logo_color.png" width="468"/>
+<img alt="" aria-hidden="true" class="qm-hd__logo-wh" height="54" src="assets/qm/qm_logo_white.png" width="483"/>
+</a>
+<nav aria-label="주 메뉴" class="qm-gnb"><ul><li><a href="about.html">브랜드</a></li><li class="has-sub"><a aria-haspopup="true" onclick="return false" role="button" style="cursor:pointer" tabindex="0">클래스</a><div class="qm-gnb-sub"><ul><li><a href="class-basic.html">창작 기본과정</a></li><li><a href="class-rivet.html">리벳 티아라 창작과정</a></li><li><a href="class-oneday.html#free">무료 별꽃 헤어피스 클래스</a></li><li><a href="class.html">원데이 클래스</a></li></ul></div></li><li class="has-sub"><a class="is-active" href="store-kit.html">Store</a><div class="qm-gnb-sub"><ul><li><a href="store-kit.html">강의 재료 키트</a></li><li><a href="store-basic.html">기본 재료</a></li><li><a href="store-materials.html">전문가 재료</a></li></ul></div></li><li class="has-sub"><a href="maison.html">메종아르벨</a><div class="qm-gnb-sub"><ul><li><a href="maison.html">입점 프로그램</a></li><li><a href="https://maisonarbel.com" rel="noopener" target="_blank">메종아르벨 바로가기</a></li></ul></div></li><li class="has-sub"><a href="notice.html">고객센터</a><div class="qm-gnb-sub"><ul><li><a href="notice.html">공지사항</a></li><li><a href="faq.html">자주 묻는 질문</a></li><li><a href="contact.html">1:1 상담</a></li></ul></div></li></ul></nav>
+<button aria-controls="qm_gnb_menu" aria-expanded="false" aria-label="메뉴 열기" class="qm-burger" id="qm_burger" type="button">
+<span class="bars" id="qm_bar1"></span><span class="bars" id="qm_bar2"></span><span class="bars" id="qm_bar3"></span>
+</button>
+</header>
+<nav aria-hidden="true" data-lenis-prevent="" id="qm_gnb_menu">
+<div class="gnb-menu-inner">
+<div class="gnb-menu-top"></div>
+<div class="gnb-menu-body"><section class="gnb-menu-col"><h2 class="gnb-col-title">브랜드</h2><ul class="gnb-col-links"><li><a href="about.html">브랜드 소개</a></li></ul></section><section class="gnb-menu-col"><h2 class="gnb-col-title">클래스</h2><ul class="gnb-col-links"><li><a href="class-basic.html">창작 기본과정</a></li><li><a href="class-rivet.html">리벳 티아라 창작과정</a></li><li><a href="class-oneday.html#free">무료 별꽃 헤어피스 클래스</a></li><li><a href="class.html">원데이 클래스</a></li></ul></section><section class="gnb-menu-col on"><h2 class="gnb-col-title">Store</h2><ul class="gnb-col-links"><li><a href="store-kit.html">강의 재료 키트</a></li><li><a href="store-basic.html">기본 재료</a></li><li><a href="store-materials.html">전문가 재료</a></li></ul></section><section class="gnb-menu-col"><h2 class="gnb-col-title">메종아르벨</h2><ul class="gnb-col-links"><li><a href="maison.html">입점 프로그램</a></li><li><a href="https://maisonarbel.com" rel="noopener" target="_blank">메종아르벨 바로가기</a></li></ul></section><section class="gnb-menu-col"><h2 class="gnb-col-title">고객센터</h2><ul class="gnb-col-links"><li><a href="notice.html">공지사항</a></li><li><a href="faq.html">자주 묻는 질문</a></li><li><a href="contact.html">1:1 상담</a></li></ul></section></div>
+</div>
+</nav>
+<main>
+<section class="pagehead">
+<div class="wrap">
+<p class="crumb">홈 › Store › 전문가 재료</p>
+<h1>전문가 재료</h1>
+<p>내 디자인에 필요한 것만 낱개로. 강의에서 쓰던 파츠 그대로, 카테고리별 159가지.</p>
+</div>
+</section>
+<section class="sec tone-a" id="items" style="padding-top:64px">
+<div class="wrap" data-tabs="">
+<div class="tabs"><button class="on">꽃 64</button><button>잎 22</button><button>수술 14</button><button>부자재 25</button><button>스톤 · 진주 · 비즈 26</button><button>프레스 8</button></div><div class="panel on"><div class="head split" style="margin-bottom:28px"><div><h3 style="font-size:20px;font-weight:800">꽃</h3><p class="note mt8">금속 꽃 파츠 · 64개 · 품절 3개</p></div><p class="note">신상품순 · 낮은 가격순</p></div><div class="grid c6"><a class="prod" href="#"><div class="ph sq"><i data-lucide="image"></i>상품 이미지</div><h4>오잎별꽃 특대형 (실버)</h4><p class="p">2,500원</p></a><a class="prod" href="#"><div class="ph sq"><i data-lucide="image"></i>상품 이미지</div><h4>오잎별꽃 대형 (실버)</h4><p class="p">2,200원</p></a><a class="prod" href="#"><div class="ph sq"><i data-lucide="image"></i>상품 이미지</div><h4>세잎동백꽃 극소형 (골드)</h4><p class="p">1,000원</p></a><a class="prod" href="#"><div class="ph sq"><i data-lucide="image"></i>상품 이미지</div><h4>세잎동백꽃 극소형 (아이보리)</h4><p class="p">1,500원</p></a><a class="prod" href="#"><div class="ph sq"><i data-lucide="image"></i>상품 이미지</div><h4>세잎물결꽃 소형 (골드)</h4><p class="p">1,100원</p></a><a class="prod" href="#"><div class="ph sq"><i data-lucide="image"></i>상품 이미지</div><h4>장미꽃 중형 (골드)</h4><p class="p">2,500원</p></a><a class="prod" href="#"><div class="ph sq"><i data-lucide="image"></i>상품 이미지</div><h4>장미꽃 중형 (실버)</h4><p class="p">2,100원</p></a><a class="prod" href="#"><div class="ph sq"><i data-lucide="image"></i>상품 이미지</div><h4>장미꽃 소형 (골드)</h4><p class="p">2,200원</p></a><a class="prod" href="#"><div class="ph sq"><i data-lucide="image"></i>상품 이미지</div><h4>장미꽃 소형 (실버)</h4><p class="p">2,000원</p></a><a class="prod" href="#"><div class="ph sq"><i data-lucide="image"></i>상품 이미지</div><h4>육잎둥근꽃 대형 (골드)</h4><p class="p">2,700원</p></a><a class="prod" href="#"><div class="ph sq"><i data-lucide="image"></i>상품 이미지</div><h4>육잎둥근꽃 대형 (아이보리)</h4><p class="p">3,500원</p></a><a class="prod" href="#"><div class="ph sq"><i data-lucide="image"></i>상품 이미지</div><h4>육잎둥근꽃 중형 (아이보리)</h4><p class="p">2,700원</p></a><a class="prod" href="#"><div class="ph sq"><i data-lucide="image"></i>상품 이미지</div><h4>육잎뾰족꽃 소형 (고무)</h4><p class="p">2,200원</p></a><a class="prod" href="#"><div class="ph sq"><i data-lucide="image"></i>상품 이미지</div><h4>육잎뾰족꽃 소형 (아이보리)</h4><p class="p">1,700원</p></a><a class="prod" href="#"><div class="ph sq"><i data-lucide="image"></i>상품 이미지</div><h4>네잎나비꽃 중형 (골드에폭)</h4><p class="p">3,900원</p></a><a class="prod" href="#"><div class="ph sq"><i data-lucide="image"></i>상품 이미지</div><h4>네잎나비꽃 중형 (아이보리)</h4><p class="p">3,200원</p></a><a class="prod" href="#"><div class="ph sq"><i data-lucide="image"></i>상품 이미지</div><h4>오잎하트벚꽃 중형 (골드)</h4><p class="p">1,900원</p></a><a class="prod" href="#"><div class="ph sq"><i data-lucide="image"></i>상품 이미지</div><h4>오잎하트벚꽃 중형 (아이보리)</h4><p class="p">2,200원</p></a><a class="prod" href="#"><div class="ph sq"><i data-lucide="image"></i>상품 이미지</div><h4>오잎하트꽃 중형 (골드)</h4><p class="p">1,800원</p></a><a class="prod" href="#"><div class="ph sq"><i data-lucide="image"></i>상품 이미지</div><h4>오잎하트꽃 중형 (아이보리)</h4><p class="p">2,100원</p></a><a class="prod" href="#"><div class="ph sq"><i data-lucide="image"></i>상품 이미지</div><h4>오잎복사꽃 중형 (아이보리)</h4><p class="p">2,100원</p></a><a class="prod" href="#"><div class="ph sq"><i data-lucide="image"></i>상품 이미지</div><h4>오잎복사꽃 소형 (골드)</h4><p class="p">1,100원</p></a><a class="prod" href="#"><div class="ph sq"><i data-lucide="image"></i>상품 이미지</div><h4>오잎복사꽃 소형 (아이보리)</h4><p class="p">1,600원</p></a><a class="prod" href="#"><div class="ph sq"><i data-lucide="image"></i>상품 이미지</div><span class="badge">품절</span><br/><h4>오잎벚꽃 특대형 (아이보리)</h4><p class="p">3,200원</p></a><a class="prod" href="#"><div class="ph sq"><i data-lucide="image"></i>상품 이미지</div><span class="badge">품절</span><br/><h4>오잎벚꽃 중형 (아이보리)</h4><p class="p">2,100원</p></a><a class="prod" href="#"><div class="ph sq"><i data-lucide="image"></i>상품 이미지</div><h4>오잎바람꽃 중형 (골드)</h4><p class="p">1,400원</p></a><a class="prod" href="#"><div class="ph sq"><i data-lucide="image"></i>상품 이미지</div><h4>오잎바람꽃 중형 (아이보리)</h4><p class="p">1,900원</p></a><a class="prod" href="#"><div class="ph sq"><i data-lucide="image"></i>상품 이미지</div><h4>오잎꽃잔디 소형 (아이보리)</h4><p class="p">1,600원</p></a><a class="prod" href="#"><div class="ph sq"><i data-lucide="image"></i>상품 이미지</div><h4>오잎별꽃 특대형 (골드)</h4><p class="p">2,500원</p></a><a class="prod" href="#"><div class="ph sq"><i data-lucide="image"></i>상품 이미지</div><h4>오잎별꽃 특대형 (아이보리)</h4><p class="p">3,000원</p></a><a class="prod" href="#"><div class="ph sq"><i data-lucide="image"></i>상품 이미지</div><h4>오잎별꽃 대형 (골드)</h4><p class="p">2,200원</p></a><a class="prod" href="#"><div class="ph sq"><i data-lucide="image"></i>상품 이미지</div><h4>오잎별꽃 대형 (아이보리)</h4><p class="p">2,700원</p></a><a class="prod" href="#"><div class="ph sq"><i data-lucide="image"></i>상품 이미지</div><h4>오잎수술별꽃 소형 (골드)</h4><p class="p">1,400원</p></a><a class="prod" href="#"><div class="ph sq"><i data-lucide="image"></i>상품 이미지</div><h4>오잎수술별꽃 소형 (아이보리)</h4><p class="p">1,900원</p></a><a class="prod" href="#"><div class="ph sq"><i data-lucide="image"></i>상품 이미지</div><h4>오잎별꽃 소형 (골드)</h4><p class="p">1,100원</p></a><a class="prod" href="#"><div class="ph sq"><i data-lucide="image"></i>상품 이미지</div><h4>오잎별꽃 소형 (아이보리)</h4><p class="p">1,600원</p></a><a class="prod" href="#"><div class="ph sq"><i data-lucide="image"></i>상품 이미지</div><h4>오잎둥근꽃 소형 (아이보리)</h4><p class="p">1,600원</p></a><a class="prod" href="#"><div class="ph sq"><i data-lucide="image"></i>상품 이미지</div><h4>오잎꽃 소형 (아이보리)</h4><p class="p">1,600원</p></a><a class="prod" href="#"><div class="ph sq"><i data-lucide="image"></i>상품 이미지</div><h4>오잎꽃 극소형 (골드)</h4><p class="p">900원</p></a><a class="prod" href="#"><div class="ph sq"><i data-lucide="image"></i>상품 이미지</div><h4>오잎꽃 극소형 (아이보리)</h4><p class="p">1,400원</p></a><a class="prod" href="#"><div class="ph sq"><i data-lucide="image"></i>상품 이미지</div><h4>네잎수국꽃 특대형 (골드)</h4><p class="p">2,500원</p></a><a class="prod" href="#"><div class="ph sq"><i data-lucide="image"></i>상품 이미지</div><h4>네잎수국꽃 특대형 (실버)</h4><p class="p">2,500원</p></a><a class="prod" href="#"><div class="ph sq"><i data-lucide="image"></i>상품 이미지</div><h4>네잎수국꽃 대형 (골드)</h4><p class="p">2,200원</p></a><a class="prod" href="#"><div class="ph sq"><i data-lucide="image"></i>상품 이미지</div><h4>네잎수국꽃 대형 (실버)</h4><p class="p">2,200원</p></a><a class="prod" href="#"><div class="ph sq"><i data-lucide="image"></i>상품 이미지</div><h4>네잎수국꽃 대형 (골드에폭)</h4><p class="p">3,200원</p></a><a class="prod" href="#"><div class="ph sq"><i data-lucide="image"></i>상품 이미지</div><h4>네잎수국꽃 대형 (실버에폭)</h4><p class="p">3,200원</p></a><a class="prod" href="#"><div class="ph sq"><i data-lucide="image"></i>상품 이미지</div><h4>네잎수국꽃 중형 (골드에폭)</h4><p class="p">2,900원</p></a><a class="prod" href="#"><div class="ph sq"><i data-lucide="image"></i>상품 이미지</div><h4>네잎수국꽃 중형 (실버에폭)</h4><p class="p">2,900원</p></a><a class="prod" href="#"><div class="ph sq"><i data-lucide="image"></i>상품 이미지</div><h4>네잎수국꽃 소형 (골드에폭)</h4><p class="p">2,000원</p></a><a class="prod" href="#"><div class="ph sq"><i data-lucide="image"></i>상품 이미지</div><h4>네잎수국꽃 소형 (실버에폭)</h4><p class="p">2,000원</p></a><a class="prod" href="#"><div class="ph sq"><i data-lucide="image"></i>상품 이미지</div><h4>네잎개나리꽃 중형 (고무)</h4><p class="p">3,000원</p></a><a class="prod" href="#"><div class="ph sq"><i data-lucide="image"></i>상품 이미지</div><h4>네잎개나리꽃 소형 (아이보리)</h4><p class="p">2,100원</p></a><a class="prod" href="#"><div class="ph sq"><i data-lucide="image"></i>상품 이미지</div><h4>네잎뾰족꽃 소형 (고무)</h4><p class="p">2,300원</p></a><a class="prod" href="#"><div class="ph sq"><i data-lucide="image"></i>상품 이미지</div><h4>세잎동백꽃 대형 (골드)</h4><p class="p">2,100원</p></a><a class="prod" href="#"><div class="ph sq"><i data-lucide="image"></i>상품 이미지</div><h4>세잎동백꽃 대형 (고무)</h4><p class="p">3,400원</p></a><a class="prod" href="#"><div class="ph sq"><i data-lucide="image"></i>상품 이미지</div><h4>세잎동백꽃 중형 (골드)</h4><p class="p">1,700원</p></a><a class="prod" href="#"><div class="ph sq"><i data-lucide="image"></i>상품 이미지</div><h4>세잎동백꽃 중형 (고무)</h4><p class="p">2,700원</p></a><a class="prod" href="#"><div class="ph sq"><i data-lucide="image"></i>상품 이미지</div><span class="badge">품절</span><br/><h4>세잎뾰족꽃 중형 (골드)</h4><p class="p">2,000원</p></a><a class="prod" href="#"><div class="ph sq"><i data-lucide="image"></i>상품 이미지</div><h4>세잎뾰족꽃 중형 (고무)</h4><p class="p">3,000원</p></a><a class="prod" href="#"><div class="ph sq"><i data-lucide="image"></i>상품 이미지</div><h4>세잎물결꽃 중형 (골드)</h4><p class="p">1,300원</p></a><a class="prod" href="#"><div class="ph sq"><i data-lucide="image"></i>상품 이미지</div><h4>세잎물결꽃 중형 (아이보리)</h4><p class="p">1,700원</p></a><a class="prod" href="#"><div class="ph sq"><i data-lucide="image"></i>상품 이미지</div><h4>세잎물결꽃 소형 (아이보리)</h4><p class="p">1,600원</p></a><a class="prod" href="#"><div class="ph sq"><i data-lucide="image"></i>상품 이미지</div><h4>세잎주름꽃 소형 (골드)</h4><p class="p">1,100원</p></a><a class="prod" href="#"><div class="ph sq"><i data-lucide="image"></i>상품 이미지</div><h4>세잎주름꽃 소형 (아이보리)</h4><p class="p">1,600원</p></a></div></div><div class="panel"><div class="head split" style="margin-bottom:28px"><div><h3 style="font-size:20px;font-weight:800">잎</h3><p class="note mt8">잎 · 가지 파츠 · 22개</p></div><p class="note">신상품순 · 낮은 가격순</p></div><div class="grid c6"><a class="prod" href="#"><div class="ph sq"><i data-lucide="image"></i>상품 이미지</div><h4>겨울 잔가지 (골드)</h4><p class="p">3,000원</p></a><a class="prod" href="#"><div class="ph sq"><i data-lucide="image"></i>상품 이미지</div><h4>겨울 잔가지 (실버)</h4><p class="p">3,000원</p></a><a class="prod" href="#"><div class="ph sq"><i data-lucide="image"></i>상품 이미지</div><h4>잎가지 대형 (골드)</h4><p class="p">4,400원</p></a><a class="prod" href="#"><div class="ph sq"><i data-lucide="image"></i>상품 이미지</div><h4>잎가지 대형 (실버)</h4><p class="p">4,900원</p></a><a class="prod" href="#"><div class="ph sq"><i data-lucide="image"></i>상품 이미지</div><h4>잎가지 중형 (골드)</h4><p class="p">2,300원</p></a><a class="prod" href="#"><div class="ph sq"><i data-lucide="image"></i>상품 이미지</div><h4>잎가지 중형 (실버)</h4><p class="p">2,300원</p></a><a class="prod" href="#"><div class="ph sq"><i data-lucide="image"></i>상품 이미지</div><h4>잔가지 (골드)</h4><p class="p">4,900원</p></a><a class="prod" href="#"><div class="ph sq"><i data-lucide="image"></i>상품 이미지</div><h4>잔가지 (실버)</h4><p class="p">4,900원</p></a><a class="prod" href="#"><div class="ph sq"><i data-lucide="image"></i>상품 이미지</div><h4>5잎 대형 (골드)</h4><p class="p">2,200원</p></a><a class="prod" href="#"><div class="ph sq"><i data-lucide="image"></i>상품 이미지</div><h4>5잎 대형 (실버)</h4><p class="p">2,200원</p></a><a class="prod" href="#"><div class="ph sq"><i data-lucide="image"></i>상품 이미지</div><h4>5잎 중형 (골드)</h4><p class="p">2,000원</p></a><a class="prod" href="#"><div class="ph sq"><i data-lucide="image"></i>상품 이미지</div><h4>5잎 중형 (실버)</h4><p class="p">2,000원</p></a><a class="prod" href="#"><div class="ph sq"><i data-lucide="image"></i>상품 이미지</div><h4>입체3잎 중형 (골드)</h4><p class="p">1,700원</p></a><a class="prod" href="#"><div class="ph sq"><i data-lucide="image"></i>상품 이미지</div><h4>뾰족3잎 중형 (골드)</h4><p class="p">1,600원</p></a><a class="prod" href="#"><div class="ph sq"><i data-lucide="image"></i>상품 이미지</div><h4>뾰족3잎 중형 (실버)</h4><p class="p">1,600원</p></a><a class="prod" href="#"><div class="ph sq"><i data-lucide="image"></i>상품 이미지</div><h4>주름잎 대형 (고무)</h4><p class="p">2,000원</p></a><a class="prod" href="#"><div class="ph sq"><i data-lucide="image"></i>상품 이미지</div><h4>뾰족2잎 중형 (골드)</h4><p class="p">1,500원</p></a><a class="prod" href="#"><div class="ph sq"><i data-lucide="image"></i>상품 이미지</div><h4>뾰족2잎 중형 (실버)</h4><p class="p">1,500원</p></a><a class="prod" href="#"><div class="ph sq"><i data-lucide="image"></i>상품 이미지</div><h4>입체1잎 대형 (골드)</h4><p class="p">1,700원</p></a><a class="prod" href="#"><div class="ph sq"><i data-lucide="image"></i>상품 이미지</div><h4>입체1잎 대형 (실버)</h4><p class="p">1,700원</p></a><a class="prod" href="#"><div class="ph sq"><i data-lucide="image"></i>상품 이미지</div><h4>뾰족1잎 중형 (골드)</h4><p class="p">1,300원</p></a><a class="prod" href="#"><div class="ph sq"><i data-lucide="image"></i>상품 이미지</div><h4>뾰족1잎 중형 (실버)</h4><p class="p">1,300원</p></a></div></div><div class="panel"><div class="head split" style="margin-bottom:28px"><div><h3 style="font-size:20px;font-weight:800">수술</h3><p class="note mt8">수술 · 꽃술 · 14개</p></div><p class="note">신상품순 · 낮은 가격순</p></div><div class="grid c6"><a class="prod" href="#"><div class="ph sq"><i data-lucide="image"></i>상품 이미지</div><h4>뾰족수술 대형 (골드)</h4><p class="p">1,400원</p></a><a class="prod" href="#"><div class="ph sq"><i data-lucide="image"></i>상품 이미지</div><h4>뾰족수술 대형 (실버)</h4><p class="p">1,400원</p></a><a class="prod" href="#"><div class="ph sq"><i data-lucide="image"></i>상품 이미지</div><h4>뾰족수술 중형 (골드)</h4><p class="p">1,300원</p></a><a class="prod" href="#"><div class="ph sq"><i data-lucide="image"></i>상품 이미지</div><h4>뾰족수술 중형 (실버)</h4><p class="p">1,300원</p></a><a class="prod" href="#"><div class="ph sq"><i data-lucide="image"></i>상품 이미지</div><h4>코팅수술 중형 (골드)</h4><p class="p">1,300원</p></a><a class="prod" href="#"><div class="ph sq"><i data-lucide="image"></i>상품 이미지</div><h4>수술 대형 (골드)</h4><p class="p">1,000원</p></a><a class="prod" href="#"><div class="ph sq"><i data-lucide="image"></i>상품 이미지</div><h4>수술 대형 (실버)</h4><p class="p">1,000원</p></a><a class="prod" href="#"><div class="ph sq"><i data-lucide="image"></i>상품 이미지</div><h4>수술 중형 (골드)</h4><p class="p">900원</p></a><a class="prod" href="#"><div class="ph sq"><i data-lucide="image"></i>상품 이미지</div><h4>수술 중형 (실버)</h4><p class="p">900원</p></a><a class="prod" href="#"><div class="ph sq"><i data-lucide="image"></i>상품 이미지</div><h4>수술 소형 (아이보리)</h4><p class="p">1,400원</p></a><a class="prod" href="#"><div class="ph sq"><i data-lucide="image"></i>상품 이미지</div><h4>수술 소형 (골드)</h4><p class="p">700원</p></a><a class="prod" href="#"><div class="ph sq"><i data-lucide="image"></i>상품 이미지</div><h4>수술 소형 (실버)</h4><p class="p">700원</p></a><a class="prod" href="#"><div class="ph sq"><i data-lucide="image"></i>상품 이미지</div><h4>꽃술 소형 (골드)</h4><p class="p">600원</p></a><a class="prod" href="#"><div class="ph sq"><i data-lucide="image"></i>상품 이미지</div><h4>꽃술 극소형 (골드)</h4><p class="p">400원</p></a></div></div><div class="panel"><div class="head split" style="margin-bottom:28px"><div><h3 style="font-size:20px;font-weight:800">부자재</h3><p class="note mt8">난집 · 빗핀 · 틀 · 핀대 · 25개 · 품절 2개</p></div><p class="note">신상품순 · 낮은 가격순</p></div><div class="grid c6"><a class="prod" href="#"><div class="ph sq"><i data-lucide="image"></i>상품 이미지</div><h4>1088 SS39 난집 (실버)</h4><p class="p">500원</p></a><a class="prod" href="#"><div class="ph sq"><i data-lucide="image"></i>상품 이미지</div><span class="badge">품절</span><br/><h4>4320 18X13mm 난집 (골드)</h4><p class="p">1,000원</p></a><a class="prod" href="#"><div class="ph sq"><i data-lucide="image"></i>상품 이미지</div><span class="badge">품절</span><br/><h4>4320 18X13mm 난집 (실버)</h4><p class="p">1,000원</p></a><a class="prod" href="#"><div class="ph sq"><i data-lucide="image"></i>상품 이미지</div><h4>4228 15X7mm 난집 (실버)</h4><p class="p">750원</p></a><a class="prod" href="#"><div class="ph sq"><i data-lucide="image"></i>상품 이미지</div><h4>4447,4470 12mm 난집 (실버)</h4><p class="p">750원</p></a><a class="prod" href="#"><div class="ph sq"><i data-lucide="image"></i>상품 이미지</div><h4>헤어밴드용 리본</h4><p class="p">1,000원</p></a><a class="prod" href="#"><div class="ph sq"><i data-lucide="image"></i>상품 이미지</div><h4>1088 SS29 난집 (실버)</h4><p class="p">300원</p></a><a class="prod" href="#"><div class="ph sq"><i data-lucide="image"></i>상품 이미지</div><h4>4322 10X5mm 난집 (실버)</h4><p class="p">500원</p></a><a class="prod" href="#"><div class="ph sq"><i data-lucide="image"></i>상품 이미지</div><h4>4120 14X10mm 난집 (실버)</h4><p class="p">700원</p></a><a class="prod" href="#"><div class="ph sq"><i data-lucide="image"></i>상품 이미지</div><h4>4610 14X10mm 난집 (실버)</h4><p class="p">700원</p></a><a class="prod" href="#"><div class="ph sq"><i data-lucide="image"></i>상품 이미지</div><h4>3mm 머리띠 (실버)</h4><p class="p">3,000원</p></a><a class="prod" href="#"><div class="ph sq"><i data-lucide="image"></i>상품 이미지</div><h4>티아라 틀 (골드)</h4><p class="p">6,000원</p></a><a class="prod" href="#"><div class="ph sq"><i data-lucide="image"></i>상품 이미지</div><h4>티아라 틀 (실버)</h4><p class="p">6,000원</p></a><a class="prod" href="#"><div class="ph sq"><i data-lucide="image"></i>상품 이미지</div><h4>브로치 핀대 (실버)</h4><p class="p">700원</p></a><a class="prod" href="#"><div class="ph sq"><i data-lucide="image"></i>상품 이미지</div><h4>브로치 베이스 (실버)</h4><p class="p">1,600원</p></a><a class="prod" href="#"><div class="ph sq"><i data-lucide="image"></i>상품 이미지</div><h4>귀찌 (골드)</h4><p class="p">1,400원</p></a><a class="prod" href="#"><div class="ph sq"><i data-lucide="image"></i>상품 이미지</div><h4>귀찌 (실버)</h4><p class="p">1,400원</p></a><a class="prod" href="#"><div class="ph sq"><i data-lucide="image"></i>상품 이미지</div><h4>귀걸이 (골드)</h4><p class="p">1,600원</p></a><a class="prod" href="#"><div class="ph sq"><i data-lucide="image"></i>상품 이미지</div><h4>귀걸이 (실버)</h4><p class="p">1,600원</p></a><a class="prod" href="#"><div class="ph sq"><i data-lucide="image"></i>상품 이미지</div><h4>12발 빗핀 (골드)</h4><p class="p">2,200원</p></a><a class="prod" href="#"><div class="ph sq"><i data-lucide="image"></i>상품 이미지</div><h4>12발 빗핀 (실버)</h4><p class="p">2,200원</p></a><a class="prod" href="#"><div class="ph sq"><i data-lucide="image"></i>상품 이미지</div><h4>5발 빗핀 (골드)</h4><p class="p">1,500원</p></a><a class="prod" href="#"><div class="ph sq"><i data-lucide="image"></i>상품 이미지</div><h4>5발 빗핀 (실버)</h4><p class="p">1,500원</p></a><a class="prod" href="#"><div class="ph sq"><i data-lucide="image"></i>상품 이미지</div><h4>U핀 (골드)</h4><p class="p">1,500원</p></a><a class="prod" href="#"><div class="ph sq"><i data-lucide="image"></i>상품 이미지</div><h4>U핀 (실버)</h4><p class="p">1,500원</p></a></div></div><div class="panel"><div class="head split" style="margin-bottom:28px"><div><h3 style="font-size:20px;font-weight:800">스톤 · 진주 · 비즈</h3><p class="note mt8">품번 스톤 · 줄난 · 세트 · 26개 · 품절 4개</p></div><p class="note">신상품순 · 낮은 가격순</p></div><div class="grid c6"><a class="prod" href="#"><div class="ph sq"><i data-lucide="image"></i>상품 이미지</div><h4>골드샤넬줄난 PP24 (크리스탈 컬러)</h4><p class="p">21,000원</p></a><a class="prod" href="#"><div class="ph sq"><i data-lucide="image"></i>상품 이미지</div><h4>2080/4 화이트펄</h4><p class="p">3,400원</p></a><a class="prod" href="#"><div class="ph sq"><i data-lucide="image"></i>상품 이미지</div><h4>2080/4 크림펄</h4><p class="p">3,400원</p></a><a class="prod" href="#"><div class="ph sq"><i data-lucide="image"></i>상품 이미지</div><h4>4120 페리도트 14X10mm</h4><p class="p">4,600원</p></a><a class="prod" href="#"><div class="ph sq"><i data-lucide="image"></i>상품 이미지</div><h4>4120 문라이트 14X10mm</h4><p class="p">4,800원</p></a><a class="prod" href="#"><div class="ph sq"><i data-lucide="image"></i>상품 이미지</div><h4>4745 AB(Aurore Boreale)</h4><p class="p">6,600원</p></a><a class="prod" href="#"><div class="ph sq"><i data-lucide="image"></i>상품 이미지</div><h4>1088 페리도트</h4><p class="p">5,000원</p></a><a class="prod" href="#"><div class="ph sq"><i data-lucide="image"></i>상품 이미지</div><h4>실버샤넬줄난 PP24 (크리스탈 컬러)</h4><p class="p">47,000원</p></a><a class="prod" href="#"><div class="ph sq"><i data-lucide="image"></i>상품 이미지</div><h4>4228 라이트아메시스트</h4><p class="p">13,800원</p></a><a class="prod" href="#"><div class="ph sq"><i data-lucide="image"></i>상품 이미지</div><h4>4228 아쿠아마린</h4><p class="p">13,800원</p></a><a class="prod" href="#"><div class="ph sq"><i data-lucide="image"></i>상품 이미지</div><h4>4228 크리스탈</h4><p class="p">11,400원</p></a><a class="prod" href="#"><div class="ph sq"><i data-lucide="image"></i>상품 이미지</div><h4>1088 라이트아메시스트 SS16 40개</h4><p class="p">5,700원</p></a><a class="prod" href="#"><div class="ph sq"><i data-lucide="image"></i>상품 이미지</div><span class="badge">품절</span><br/><h4>1088 아메시스트 SS24 20개</h4><p class="p">5,000원</p></a><a class="prod" href="#"><div class="ph sq"><i data-lucide="image"></i>상품 이미지</div><h4>비즈 세트</h4><p class="p">5,000원</p></a><a class="prod" href="#"><div class="ph sq"><i data-lucide="image"></i>상품 이미지</div><h4>고급 아크릴 진주 세트</h4><p class="p">22,000원</p></a><a class="prod" href="#"><div class="ph sq"><i data-lucide="image"></i>상품 이미지</div><h4>1088 빈티지로즈</h4><p class="p">5,000원</p></a><a class="prod" href="#"><div class="ph sq"><i data-lucide="image"></i>상품 이미지</div><span class="badge">품절</span><br/><h4>샤넬줄난 SS16 (크리스탈 컬러)</h4><p class="p">50,000원</p></a><a class="prod" href="#"><div class="ph sq"><i data-lucide="image"></i>상품 이미지</div><h4>1088 크리스탈</h4><p class="p">3,800원</p></a><a class="prod" href="#"><div class="ph sq"><i data-lucide="image"></i>상품 이미지</div><h4>4610 페리도트 14X10mm</h4><p class="p">4,600원</p></a><a class="prod" href="#"><div class="ph sq"><i data-lucide="image"></i>상품 이미지</div><h4>4610 아쿠아마린 14X10mm</h4><p class="p">4,600원</p></a><a class="prod" href="#"><div class="ph sq"><i data-lucide="image"></i>상품 이미지</div><h4>4610 시암 14X10mm</h4><p class="p">4,600원</p></a><a class="prod" href="#"><div class="ph sq"><i data-lucide="image"></i>상품 이미지</div><h4>1088 아이스블루</h4><p class="p">5,000원</p></a><a class="prod" href="#"><div class="ph sq"><i data-lucide="image"></i>상품 이미지</div><span class="badge">품절</span><br/><h4>1088 바이올렛</h4><p class="p">5,000원</p></a><a class="prod" href="#"><div class="ph sq"><i data-lucide="image"></i>상품 이미지</div><span class="badge">품절</span><br/><h4>1088 라이트로즈</h4><p class="p">5,000원</p></a><a class="prod" href="#"><div class="ph sq"><i data-lucide="image"></i>상품 이미지</div><h4>스톤 여분</h4><p class="p">2,000원</p></a><a class="prod" href="#"><div class="ph sq"><i data-lucide="image"></i>상품 이미지</div><h4>스톤 세트(정품/고급형/일반형)</h4><p class="p">28,000원</p></a></div></div><div class="panel"><div class="head split" style="margin-bottom:28px"><div><h3 style="font-size:20px;font-weight:800">프레스</h3><p class="note mt8">프레스 파츠 · 8개</p></div><p class="note">신상품순 · 낮은 가격순</p></div><div class="grid c6"><a class="prod" href="#"><div class="ph sq"><i data-lucide="image"></i>상품 이미지</div><h4>클로버프레스(롱)</h4><p class="p">2,200원</p></a><a class="prod" href="#"><div class="ph sq"><i data-lucide="image"></i>상품 이미지</div><h4>클로버프레스(숏)</h4><p class="p">1,500원</p></a><a class="prod" href="#"><div class="ph sq"><i data-lucide="image"></i>상품 이미지</div><h4>엔틱프레스</h4><p class="p">1,700원</p></a><a class="prod" href="#"><div class="ph sq"><i data-lucide="image"></i>상품 이미지</div><h4>엔젤프레스</h4><p class="p">1,700원</p></a><a class="prod" href="#"><div class="ph sq"><i data-lucide="image"></i>상품 이미지</div><h4>물방울프레스</h4><p class="p">2,200원</p></a><a class="prod" href="#"><div class="ph sq"><i data-lucide="image"></i>상품 이미지</div><h4>눈꽃프레스</h4><p class="p">2,200원</p></a><a class="prod" href="#"><div class="ph sq"><i data-lucide="image"></i>상품 이미지</div><h4>둥근마름모프레스</h4><p class="p">1,400원</p></a><a class="prod" href="#"><div class="ph sq"><i data-lucide="image"></i>상품 이미지</div><h4>마름모프레스</h4><p class="p">2,200원</p></a></div></div>
+<p class="note mt24 center">상품 · 가격 · 품절은 현재 스토어(queenmaker.store) 공개 카테고리 기준 (2026-12-05 확인) </p>
+</div>
+</section>
+<section class="sec tone-b">
+<div class="wrap">
+<div class="head center"><p class="eyebrow">배송</p><h2 class="h2">배송 · 적립 안내</h2></div>
+<div class="grid c4">
+<div class="card soft"><div class="icon-box"><i data-lucide="truck"></i></div><h4>배송비</h4><p>3,000원 · 10만원 이상 무료</p></div>
+<div class="card soft"><div class="icon-box"><i data-lucide="coins"></i></div><h4>적립</h4></div>
+<div class="card soft"><div class="icon-box"><i data-lucide="clock"></i></div><h4>출고</h4></div>
+<div class="card soft"><div class="icon-box"><i data-lucide="refresh-ccw"></i></div><h4>교환 · 반품</h4></div>
+</div>
+</div>
+</section>
+<section class="sec tone-a">
+<div class="wrap">
+<div class="head center"><p class="eyebrow">퀸메이커가 운영하는 곳</p><h2 class="h2">재료 · 강의 · 완제품은 여기서</h2></div>
+<div class="grid c3">
+<div class="card"><div class="icon-box"><i data-lucide="shopping-bag"></i></div><h4>재료 스토어</h4><p>강의 재료 키트 · 기본 재료 · 전문가 재료</p><p class="note mt8">queenmaker.store</p></div>
+<div class="card"><div class="icon-box"><i data-lucide="play-circle"></i></div><h4>온라인 강의</h4><p>무료 체험 · 원데이 클래스 · 창작 기본과정 · 리벳 티아라 창작과정 · 시크릿 클래스 아카이브 · 디디킷</p><p class="note mt8">queenmaker.liveklass.com</p></div>
+<div class="card"><div class="icon-box"><i data-lucide="crown"></i></div><h4>완제품 편집숍 메종아르벨</h4><p>티아라 · 헤어콤 · 헤어밴드 · 헤어피스 · 브로치 · 이어링 · 뒤꽂이 완제품, 퀸메이커 포함 17개 브랜드 · 주문제작</p><p class="note mt8">maisonarbel.com</p></div>
+</div>
+<div class="tbl mt24 qm-cmp"><table>
+<thead><tr><th>채널</th><th>역할</th></tr></thead>
+<tbody>
+<tr><td class="c1">네이버 블로그 queenmaker_official</td><td data-k="네이버 블로그 queenmaker_official">콘텐츠</td></tr>
+<tr><td class="c1">인스타그램 @queenmaker_official</td><td data-k="인스타그램 @queenmaker_official">작품 · 소식</td></tr>
+<tr><td class="c1">유튜브 퀸메이커_티아라공방</td><td data-k="유튜브 퀸메이커_티아라공방">무료 강의</td></tr>
+<tr><td class="c1">카카오톡 채널 (퀸메이커)</td><td data-k="카카오톡 채널 (퀸메이커)">상담 · 문의</td></tr>
+<tr><td class="c1">인스타그램 @the_maisonarbel · 카카오톡 채널 (메종아르벨)</td><td data-k="인스타그램 @the_maisonarbel · 카카오톡 채널 (메종아르벨)">메종아르벨 소식 · 문의</td></tr>
+<tr><td class="c1">litt.ly/queenmaker</td><td data-k="litt.ly/queenmaker">링크 모음</td></tr>
+</tbody>
+</table></div>
+<p class="note mt16 center">스토어 · 라이브클래스 · 메종아르벨 사업자 정보 일치 확인. </p>
+</div>
+</section>
+</main>
+<footer class="qm-ft" id="qm_ft">
+<div class="qm-ft-in">
+<div class="qm-ft-logo"><a href="index.html"><img alt="QUEENMAKER 퀸메이커" height="54" src="assets/qm/qm_logo_white.png" width="483"/></a></div>
+<div class="qm-ft-wr">
+<div class="qm-ft-cnt qm-ft-company">
+<p><span>상호 : 퀸메이커(QUEENMAKER)</span> | <span>대표 : 구효은</span> | <span>사업자등록번호 : 473-56-00734</span><br/>
+<span>통신판매업신고 : 2023-서울종로-1586</span><br/>
+<span>주소 : 서울특별시 광진구 동일로38길 15, 1층 우측코너</span><br/>
+<span>이메일 : queenmaker.official@gmail.com</span> | <span>개인정보 보호책임자 : 구효은</span></p>
+</div>
+<div class="qm-ft-cnt qm-ft-cs">
+<p><span class="tel">상담 010-7526-6901</span><br/>평일 오전 9시 - 오후 6시<br/>
+<a href="contact.html">1:1 상담 신청</a> · <a href="faq.html">자주 묻는 질문</a> · <a href="notice.html">공지사항</a></p>
+</div>
+<div class="qm-ft-cnt qm-ft-right">
+<a class="qm-ft-btn" href="https://www.instagram.com/queenmaker_official/" rel="noopener" target="_blank">INSTAGRAM<svg aria-hidden="true" class="qm-ft-arr" viewbox="0 0 14 14"><path d="M3 11L11 3M5 3h6v6" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"></path></svg></a>
+<a class="qm-ft-btn" href="https://www.youtube.com/@%ED%80%B8%EB%A9%94%EC%9D%B4%EC%BB%A4_%ED%8B%B0%EC%95%84%EB%9D%BC%EA%B3%B5%EB%B0%A9" rel="noopener" target="_blank">YOUTUBE<svg aria-hidden="true" class="qm-ft-arr" viewbox="0 0 14 14"><path d="M3 11L11 3M5 3h6v6" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"></path></svg></a>
+<a class="qm-ft-btn" href="https://pf.kakao.com/_ZujkG" rel="noopener" target="_blank">KAKAO<svg aria-hidden="true" class="qm-ft-arr" viewbox="0 0 14 14"><path d="M3 11L11 3M5 3h6v6" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"></path></svg></a>
+</div>
+</div>
+<div class="qm-ft-policy"><a href="#">이용약관</a><a href="#"><b>개인정보처리방침</b></a><a href="#">환불 및 취소 규정</a><a href="#">이메일 무단수집거부</a></div>
+<div class="qm-ft-copy">COPYRIGHT © 2026 QUEENMAKER. ALL RIGHTS RESERVED.</div>
+</div>
+</footer>
+<script>
+lucide.createIcons();
+// header shrink + top button
+const nav=document.querySelector('.nav'),top_=document.querySelector('.totop');
+addEventListener('scroll',()=>{const y=scrollY;nav&&nav.classList.toggle('shrink',y>40);top_&&top_.classList.toggle('show',y>600)});
+top_&&top_.addEventListener('click',()=>scrollTo({top:0,behavior:'smooth'}));
+// mobile nav
+document.querySelectorAll('[data-mnav]').forEach(b=>b.addEventListener('click',()=>document.querySelector('.mnav').classList.toggle('open')));
+// hero slider
+document.querySelectorAll('.hero').forEach(h=>{
+  const s=[...h.querySelectorAll('.slide')],t=[...h.querySelectorAll('.hero-tabs button')];let i=0,timer;
+  const go=n=>{i=(n+s.length)%s.length;s.forEach((e,k)=>e.classList.toggle('active',k===i));t.forEach((e,k)=>e.classList.toggle('active',k===i));};
+  const auto=()=>{clearInterval(timer);timer=setInterval(()=>go(i+1),5000)};
+  t.forEach((b,k)=>b.addEventListener('click',()=>{go(k);auto()}));
+  h.querySelector('.slider-prev')?.addEventListener('click',()=>{go(i-1);auto()});
+  h.querySelector('.slider-next')?.addEventListener('click',()=>{go(i+1);auto()});
+  go(0);auto();
+});
+// accordion
+document.querySelectorAll('.acc-q').forEach(q=>q.addEventListener('click',()=>q.parentElement.classList.toggle('open')));
+// tabs
+document.querySelectorAll('[data-tabs]').forEach(g=>{
+  const btns=[...g.querySelectorAll('.tabs button')],ps=[...g.querySelectorAll('.panel')];
+  btns.forEach((b,k)=>b.addEventListener('click',()=>{btns.forEach(x=>x.classList.remove('on'));b.classList.add('on');
+    if(ps.length>1){ps.forEach(x=>x.classList.remove('on'));(ps[k]||ps[0]).classList.add('on')}}));
+});
+// carousel
+document.querySelectorAll('.car-wrap').forEach(w=>{const c=w.querySelector('.car');
+  w.querySelector('[data-prev]')?.addEventListener('click',()=>c.scrollBy({left:-364,behavior:'smooth'}));
+  w.querySelector('[data-next]')?.addEventListener('click',()=>c.scrollBy({left:364,behavior:'smooth'}));});
+</script>
+<script id="qm-gnb-js" src="assets/qm/gnb/qm-gnb.js?v=847832d3"></script><div class="quick_wrap" id="quick">
+<div class="quick_btn_wrap">
+<button aria-label="퀵메뉴 열기" class="quick_btn" id="q_btn" type="button"><div class="open_btn"><div class="bounce1"></div><div class="bounce2"></div><div class="bounce3"></div></div></button>
+<div class="quick_btn topBtn_wrap"><button aria-label="맨 위로" class="top_btn" type="button"><img alt="" src="assets/theme/forward/img/top_btn.png"/></button></div>
+</div>
+<div class="quick_menu_wrap" id="quick_menu_wrap"><ul class="quick_menu">
+<li class="quick_menu_list quick_menu_li_online"><a class="tel_btn" href="contact.html"><p class="normal pc_flex_768"><i class="quick_icon q_online"></i> 상담</p><i class="q_online m_quick_icon"></i></a></li>
+<li class="quick_menu_list quick_menu_li_kakao"><a href="https://pf.kakao.com/_ZujkG" rel="noopener" target="_blank"><p class="normal pc_flex_768"><i class="quick_icon q_kakao"></i> 카톡</p><i class="q_kakao m_quick_icon"></i></a></li>
+<li class="quick_menu_list quick_menu_li_youtube"><a href="https://www.youtube.com/@%ED%80%B8%EB%A9%94%EC%9D%B4%EC%BB%A4_%ED%8B%B0%EC%95%84%EB%9D%BC%EA%B3%B5%EB%B0%A9" rel="noopener" target="_blank"><p class="normal pc_flex_768"><i class="quick_icon q_youtube"></i> 유튜브</p><i class="q_youtube m_quick_icon"></i></a></li>
+<li class="quick_menu_list quick_menu_li_insta"><a href="https://www.instagram.com/queenmaker_official/" rel="noopener" target="_blank"><p class="normal pc_flex_768"><i class="quick_icon q_insta"></i> 인스타</p><i class="q_insta m_quick_icon"></i></a></li>
+</ul></div>
+</div><script id="qm-quick-js" src="assets/qm/quick/qm-quick.js?v=c78ccd95"></script><script id="qm-tabs-js">document.querySelectorAll('main .tabs').forEach(function(t){t.addEventListener('click',function(e){var b=e.target.closest('button');if(!b||t.scrollWidth<=t.clientWidth)return;t.scrollTo({left:b.offsetLeft-(t.clientWidth-b.offsetWidth)/2,behavior:'smooth'});});});</script><script id="qm-anim-js" src="assets/qm/anim/qm-anim.js?v=49707183"></script></body>
+</html>
