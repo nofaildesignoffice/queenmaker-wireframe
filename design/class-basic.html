@@ -715,6 +715,32 @@ html body .qm-rv .qm-rv-body{max-height:calc(1.8em * 2)}
 .qm-cmp .mk.t{color:#eb9da9}
 .qm-cmp.hl-last tbody td:last-child .mk{color:#da495f;margin-right:6px}
 @media (max-width:768px){.qm-cmp th,.qm-cmp td{padding:14px 10px;font-size:14px}.qm-cmp tbody td.c1{padding-left:16px}}
+@media (max-width:768px){
+/* 비교표(4열 이상) 모바일 : 항목 열 숨기고, 비교 대상마다 세로 카드 열 + 칸마다 항목명 표기 (마지막 열 = 핑크 강조) */
+.qm-cmp.wide{overflow:visible;box-shadow:none;border-radius:0;background:none}
+.qm-cmp.wide table{min-width:0!important;table-layout:fixed;border-collapse:separate!important;border-spacing:6px 0!important;margin:0 -6px;width:calc(100% + 12px)}
+.qm-cmp.wide thead th:first-child,.qm-cmp.wide tbody td.c1{display:none!important}
+.qm-cmp.wide thead th{background:#fff!important;padding:18px 4px 12px!important;border:1.5px solid #e6dedb!important;border-bottom:0!important;border-radius:16px 16px 0 0;font-size:13px!important;font-weight:700;line-height:1.35;color:#8a817d!important;vertical-align:top}
+.qm-cmp.wide tbody td{position:relative;background:#fff!important;padding:12px 4px!important;border:0!important;border-left:1.5px solid #e6dedb!important;border-right:1.5px solid #e6dedb!important;font-size:12px!important;font-weight:700;line-height:1.4;color:#8a817d!important;vertical-align:top}
+.qm-cmp.wide tbody td::before{content:attr(data-k);display:block;margin-bottom:6px;font-size:11px;font-weight:500;line-height:1.35;color:#aaa29e;word-break:keep-all}
+.qm-cmp.wide tbody td::after{content:"";position:absolute;left:8px;right:8px;top:0;border-top:1px dotted #e6dedb}
+.qm-cmp.wide tbody tr:last-child td{padding-bottom:18px!important;border-bottom:1.5px solid #e6dedb!important;border-radius:0 0 16px 16px}
+.qm-cmp.wide .mk{display:block;font-size:17px;margin:0 auto 2px!important}
+.qm-cmp.wide.hl-last thead th:last-child{background:#e27384!important;color:#fff!important;border-color:#e27384!important}
+.qm-cmp.wide.hl-last tbody td:last-child{background:#fcf2f4!important;color:#da495f!important;border-color:#e27384!important}
+.qm-cmp.wide.hl-last tbody td:last-child::before{color:#eb9da9}
+.qm-cmp.wide.hl-last tbody td:last-child::after{border-top-color:#f4c8cf}
+.qm-cmp.wide.hl-last tbody tr:last-child td:last-child{border-bottom-color:#e27384!important}
+/* 2~3열 표 모바일 : 행마다 카드처럼 쌓기 (첫 칸 = 굵은 제목, 나머지 = 설명) */
+.qm-cmp:not(.wide){overflow:visible}
+.qm-cmp:not(.wide) table,.qm-cmp:not(.wide) tbody,.qm-cmp:not(.wide) tr,.qm-cmp:not(.wide) td{display:block;width:100%}
+.qm-cmp:not(.wide) thead{display:none}
+.qm-cmp:not(.wide) tbody tr{padding:16px 20px;border-bottom:1px solid #f3ece9}
+.qm-cmp:not(.wide) tbody tr:last-child{border-bottom:0}
+.qm-cmp:not(.wide) tbody td{padding:0!important;border:0!important;text-align:left;font-size:14px;line-height:1.55;color:#666;word-break:keep-all;overflow-wrap:anywhere;white-space:normal}
+.qm-cmp:not(.wide) table{table-layout:fixed;min-width:0!important}
+.qm-cmp:not(.wide) tbody td.c1{padding:0 0 4px!important;font-size:15px;font-weight:700;color:#1d1714}
+}
 .vsbox > .card.qm-vs-on{border:1.5px solid #e27384!important;background:#fcf2f4;box-shadow:0 12px 30px rgba(226,115,132,.12)}
 .vsbox > .card.qm-vs-on .num{color:#da495f}
 .vsbox > .card.qm-vs-on .list-check svg{color:#e27384;stroke:#e27384}
@@ -881,10 +907,10 @@ html body .qm-rv .qm-rv-body{max-height:calc(1.8em * 2)}
 <div class="tbl qm-cmp wide hl-last"><table>
 <thead><tr><th>비교</th><th>원데이 클래스</th><th>일반 온라인 강의</th><th>영상 독학</th><th>창작 기본과정</th></tr></thead>
 <tbody>
-<tr><td class="hl c1">내 디자인 만들기</td><td><span class="mk x">×</span></td><td><span class="mk t">△</span></td><td><span class="mk x">×</span></td><td class="hl"><span class="mk o">○</span></td></tr>
-<tr><td class="hl c1">실력 직접 확인받기</td><td><span class="mk o">○</span></td><td><span class="mk x">×</span></td><td><span class="mk x">×</span></td><td class="hl"><span class="mk o">○</span>분기 피드백데이</td></tr>
-<tr><td class="hl c1">다시 보며 반복 연습</td><td><span class="mk x">×</span></td><td><span class="mk o">○</span></td><td><span class="mk o">○</span></td><td class="hl"><span class="mk o">○</span>365일</td></tr>
-<tr><td class="hl c1">팔아볼 곳</td><td><span class="mk x">×</span></td><td><span class="mk x">×</span></td><td><span class="mk x">×</span></td><td class="hl"><span class="mk o">○</span>메종아르벨</td></tr>
+<tr><td class="hl c1">내 디자인 만들기</td><td data-k="내 디자인 만들기"><span class="mk x">×</span></td><td data-k="내 디자인 만들기"><span class="mk t">△</span></td><td data-k="내 디자인 만들기"><span class="mk x">×</span></td><td class="hl" data-k="내 디자인 만들기"><span class="mk o">○</span></td></tr>
+<tr><td class="hl c1">실력 직접 확인받기</td><td data-k="실력 직접 확인받기"><span class="mk o">○</span></td><td data-k="실력 직접 확인받기"><span class="mk x">×</span></td><td data-k="실력 직접 확인받기"><span class="mk x">×</span></td><td class="hl" data-k="실력 직접 확인받기"><span class="mk o">○</span>분기 피드백데이</td></tr>
+<tr><td class="hl c1">다시 보며 반복 연습</td><td data-k="다시 보며 반복 연습"><span class="mk x">×</span></td><td data-k="다시 보며 반복 연습"><span class="mk o">○</span></td><td data-k="다시 보며 반복 연습"><span class="mk o">○</span></td><td class="hl" data-k="다시 보며 반복 연습"><span class="mk o">○</span>365일</td></tr>
+<tr><td class="hl c1">팔아볼 곳</td><td data-k="팔아볼 곳"><span class="mk x">×</span></td><td data-k="팔아볼 곳"><span class="mk x">×</span></td><td data-k="팔아볼 곳"><span class="mk x">×</span></td><td class="hl" data-k="팔아볼 곳"><span class="mk o">○</span>메종아르벨</td></tr>
 </tbody>
 </table></div>
 <p class="note mt16">일반적인 방식을 기준으로 비교했어요. 강의마다 다를 수 있어요.</p>
