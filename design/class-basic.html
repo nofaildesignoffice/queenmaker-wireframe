@@ -586,10 +586,20 @@ section.sec.tone-b.qm-wq-sec+section.sec.tone-b:has(.qm-made){background:linear-
 .qm-alt li .im{order:1;max-width:none;justify-self:auto}
 .qm-alt li .tx{order:2;text-align:left!important;align-items:flex-start!important;gap:12px;padding-bottom:0}
 .qm-alt .tx b{font-size:20px}.qm-alt .tx p{font-size:15px;line-height:1.75}} .qm-alt-nt{margin-top:72px!important}</style><style id="qm-sold-css">section.qm-sold{background:#fff!important}
-.qm-sold .grid > .card{transition:background-color .35s ease,transform .45s cubic-bezier(.2,.7,.2,1),box-shadow .35s ease,border-color .35s;will-change:transform}
-.qm-sold .grid > .card:hover{background:#fcf2f4;border-color:#f4c8cf;transform:rotate(-1.6deg) translateY(-6px);box-shadow:0 18px 40px rgba(226,115,132,.16)}
+.qm-sold .grid > .card{transition:background-color .5s ease,transform .5s cubic-bezier(.2,.7,.2,1),box-shadow .5s ease,border-color .5s ease;will-change:transform}
+.qm-sold .grid > .card h3,.qm-sold .grid > .card p,.qm-sold .grid > .card .chip{transition:color .5s ease}
+/* 데스크톱 : 마우스 호버 / 모바일 : 화면 가운데에 온 카드(.is-mid, JS) → 브랜드 핑크 */
+@media (hover:hover) and (min-width:769px){
+.qm-sold .grid > .card:hover{background:#e27384;border-color:#e27384;box-shadow:0 18px 40px rgba(226,115,132,.32);transform:rotate(-1.6deg) translateY(-6px)}
 .qm-sold .grid > .card:nth-child(even):hover{transform:rotate(1.6deg) translateY(-6px)}
-@media (hover:none){.qm-sold .grid > .card:hover{transform:none}}
+.qm-sold .grid > .card:hover h3,.qm-sold .grid > .card:hover p{color:#fff}
+.qm-sold .grid > .card:hover .chip{color:#da495f}
+}
+.qm-sold .grid > .card.is-mid{background:#e27384;border-color:#e27384;box-shadow:0 18px 40px rgba(226,115,132,.32);transform:rotate(-1.2deg) translateY(-4px)}
+.qm-sold .grid > .card.is-mid:nth-child(even){transform:rotate(1.2deg) translateY(-4px)}
+.qm-sold .grid > .card.is-mid h3,.qm-sold .grid > .card.is-mid p{color:#fff}
+.qm-sold .grid > .card.is-mid .chip{color:#da495f}
+@media (prefers-reduced-motion:reduce){.qm-sold .grid > .card,.qm-sold .grid > .card:hover,.qm-sold .grid > .card.is-mid{transform:none!important}}
 </style><style id="qm-eff-css">.qm-eff{display:flex;gap:8px;margin:0;padding:0;list-style:none;align-items:flex-start}
 .qm-eff li{flex:1 1 0;min-width:0;display:flex;flex-direction:column;gap:20px}
 .qm-eff li:nth-child(2){padding-top:60px}
@@ -1184,7 +1194,15 @@ document.addEventListener('keydown',function(e){if(!lb.classList.contains('on'))
  items.forEach(function(li){if(li.classList.contains('on'))set(li,true);
   li.querySelector('.q').addEventListener('click',function(){var on=!li.classList.contains('on');items.forEach(function(x){set(x,false)});if(on)set(li,true);});});
  window.addEventListener('resize',function(){items.forEach(function(li){if(li.classList.contains('on'))set(li,true)})});
-});})();</script><script id="qm-about-js">(function(){
+});})();</script><script id="qm-sold-js">(function(){
+  /* 모바일·터치 : 화면 가운데 선에 걸친 카드만 호버 디자인(.is-mid) */
+  if(!('IntersectionObserver' in window)) return;
+  var cs=document.querySelectorAll('.qm-sold .grid > .card'), mq=matchMedia('(max-width:768px),(hover:none)');
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){e.target.classList.toggle('is-mid',e.isIntersecting&&mq.matches);});},{rootMargin:'-49.5% 0px -49.5% 0px'});
+  function on(){io.disconnect();cs.forEach(function(c){c.classList.remove('is-mid');if(mq.matches)io.observe(c);});}
+  if(mq.addEventListener) mq.addEventListener('change',on);
+  on();
+})();</script><script id="qm-about-js">(function(){
   var els=document.querySelectorAll('.qm-about .reveal-up, .qm-persp .reveal-up');
   if(!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('active');});return;}
   var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('active');io.unobserve(e.target);}});},{threshold:0.2});
