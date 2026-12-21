@@ -478,6 +478,9 @@ html body .about_last.qm-store-last{height:auto!important;padding:120px 0;backgr
 .qm-ctitle .sub-menu li a:hover{color:#e27384;border-color:#e27384}
 /* 3. forward pigment sub_top02 */
 .qm-pig{padding:130px 0 150px;background:#fff}
+/* '퀸메이커가 하는 일' → 아래 QUEENMAKER 안내 섹션까지 한 장의 그라디언트로 이어짐 */
+section.sec.qm-pig.qm-about:has(+.qm-ctitle){background:linear-gradient(180deg,#fff 0%,#FCE3EB 100%)}
+section.sec.qm-pig.qm-about+section.qm-ctitle{background:linear-gradient(180deg,#FCE3EB 0%,#FABFD8 100%)}
 .qm-pig .qm-sec-tt{margin:0;text-align:center;font-family:"QM Pretendard",sans-serif;font-weight:600;color:#26211f;word-break:keep-all}
 .qm-pig .sub_top02{padding:80px 0 0}
 .qm-pig .sub_top02 ul{display:flex;gap:47px;justify-content:center;margin:0;padding:0;list-style:none}
