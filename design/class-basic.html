@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 
 <html lang="ko">
-<head><link href="assets/qm/font/qm-font.css?v=fd0f6a7f" id="qm-font-css" rel="stylesheet"/>
+<head><link href="assets/qm/font/qm-font.css?v=20dfe661" id="qm-font-css" rel="stylesheet"/>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
 <meta content="noindex, nofollow" name="robots"/>
@@ -472,7 +472,31 @@ body.qm-wf.has-bar .quick_wrap{bottom:calc(3 * var(--qr) + 80px)}
   .qm-clip-tx b{font-size:15px}
   .qm-clip-tx span{font-size:13px;-webkit-line-clamp:2}
 }
-</style><style id="qm-wq-css">section.sec.qm-wq-sec,section.sec.tone-b.qm-wq-sec{background:linear-gradient(180deg,#FABFD8 0%,#FCE3EB 100%)!important}
+</style><style id="qm-wb-css">.qm-wb{padding-bottom:120px}
+.qm-wb-wrap{position:relative;margin-top:56px}
+.qm-wb-track{display:flex;gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;padding:4px max(24px,calc((100vw - 1152px) / 2)) 24px;scroll-padding-inline:max(24px,calc((100vw - 1152px) / 2));scrollbar-width:none}
+.qm-wb-track::-webkit-scrollbar{display:none}
+.qm-wb-pg{flex:0 0 250px;scroll-snap-align:start;margin:0;padding:0;border:0;background:none;cursor:zoom-in;text-align:left}
+.qm-wb-pg .im{display:block;aspect-ratio:596/842;border-radius:10px;overflow:hidden;background:#fff;border:1px solid #ececec;box-shadow:0 10px 24px rgba(29,23,20,.06);transition:transform .35s ease,box-shadow .35s ease}
+.qm-wb-pg img{width:100%;height:100%;object-fit:cover;display:block}
+.qm-wb-pg:hover .im{transform:translateY(-6px);box-shadow:0 16px 32px rgba(29,23,20,.12)}
+.qm-wb-pg .n{display:block;margin-top:12px;font-size:13px;font-weight:600;color:#999;letter-spacing:.04em}
+.qm-wb-pg:hover .n{color:#e27384}
+.qm-wb-nav{display:flex;justify-content:center;align-items:center;gap:16px;margin-top:20px}
+.qm-wb-nav button{width:48px;height:48px;border-radius:50%;border:1px solid #e0d6d3;background:#fff;color:#1d1714;display:flex;align-items:center;justify-content:center;cursor:pointer;transition:.25s}
+.qm-wb-nav button:hover{border-color:#e27384;background:#e27384;color:#fff}
+.qm-wb-nav svg{width:20px;height:20px}
+.qm-wb-nav .cnt{min-width:64px;text-align:center;font-size:14px;color:#777}
+.qm-wb-lb{position:fixed;inset:0;z-index:2000;background:rgba(29,23,20,.86);display:flex;align-items:center;justify-content:center;opacity:0;visibility:hidden;transition:opacity .3s,visibility .3s}
+.qm-wb-lb.on{opacity:1;visibility:visible}
+.qm-wb-lb img{max-height:88vh;max-width:min(92vw,640px);width:auto;height:auto;border-radius:8px;background:#fff;box-shadow:0 20px 60px rgba(0,0,0,.4)}
+.qm-wb-lb button{position:absolute;border:0;background:rgba(255,255,255,.12);color:#fff;width:52px;height:52px;border-radius:50%;display:flex;align-items:center;justify-content:center;cursor:pointer;transition:background .25s}
+.qm-wb-lb button:hover{background:#e27384}
+.qm-wb-lb button svg{width:22px;height:22px}
+.qm-wb-lb .x{top:24px;right:24px}.qm-wb-lb .pv{left:24px;top:50%;transform:translateY(-50%)}.qm-wb-lb .nx{right:24px;top:50%;transform:translateY(-50%)}
+.qm-wb-lb .c{position:absolute;bottom:24px;left:50%;transform:translateX(-50%);color:#fff;font-size:14px;letter-spacing:.06em}
+@media(max-width:768px){.qm-wb{padding-bottom:80px}.qm-wb-wrap{margin-top:36px}.qm-wb-track{gap:12px;padding:4px 20px 20px;scroll-padding-inline:20px}.qm-wb-pg{flex-basis:46vw}
+.qm-wb-lb .pv,.qm-wb-lb .nx{top:auto;bottom:16px;transform:none}.qm-wb-lb .pv{left:20px}.qm-wb-lb .nx{right:20px}.qm-wb-lb .c{bottom:32px}.qm-wb-lb img{max-height:78vh}}</style><style id="qm-wq-css">section.sec.qm-wq-sec,section.sec.tone-b.qm-wq-sec{background:linear-gradient(180deg,#FABFD8 0%,#FCE3EB 100%)!important}
 section.sec.tone-b.qm-wq-sec+section.sec.tone-b:has(.qm-made){background:linear-gradient(180deg,#FCE3EB 0%,#F5F5F5 100%)!important}
 .qm-wq{display:flex;flex-direction:column;gap:18px;max-width:760px;margin:0 auto}
 .qm-wq .qm-bb{display:flex;align-items:flex-end;gap:12px;max-width:86%}
@@ -793,7 +817,7 @@ html body .qm-rv .qm-rv-body{max-height:calc(1.8em * 2)}
 </div>
 <div class="qm-clip"><div class="qm-clip-stage"><img alt="도안만 보지 마세요" src="assets/qm/SNOW_20250902_153119_3a508d8c51.jpg"/><button aria-label="강의 클립 재생" class="qm-clip-play" type="button"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M6 4.5v15a1 1 0 0 0 1.5.86l12.5-7.5a1 1 0 0 0 0-1.72L7.5 3.64A1 1 0 0 0 6 4.5z"></path></svg></button><span class="qm-clip-soon">영상 준비 중이에요</span><div class="qm-clip-cap"><span class="n">CLIP 01</span><h3>도안만 보지 마세요</h3><p>도안은 참고만. 직접 놓아보고 내 걸로 만들어 보세요.</p></div></div><ul class="qm-clip-list"><li><button aria-pressed="true" class="qm-clip-item on" data-desc="도안은 참고만. 직접 놓아보고 내 걸로 만들어 보세요." data-n="01" data-poster="assets/qm/SNOW_20250902_153119_3a508d8c51.jpg" data-src="" data-title="도안만 보지 마세요" type="button"><span class="qm-clip-th"><img alt="" loading="lazy" src="assets/qm/SNOW_20250902_153119_3a508d8c51.jpg"/></span><span class="qm-clip-tx"><b>도안만 보지 마세요</b><span>도안은 참고만. 직접 놓아보고 내 걸로 만들어 보세요.</span></span></button></li><li><button aria-pressed="false" class="qm-clip-item" data-desc="7천원 백반과 7만원 한식의 차이는 담는 디테일이에요." data-n="02" data-poster="assets/qm/SNOW_20250902_153119_6294198039.jpg" data-src="" data-title="돈값 하는 디자인" type="button"><span class="qm-clip-th"><img alt="" loading="lazy" src="assets/qm/SNOW_20250902_153119_6294198039.jpg"/></span><span class="qm-clip-tx"><b>돈값 하는 디자인</b><span>7천원 백반과 7만원 한식의 차이는 담는 디테일이에요.</span></span></button></li><li><button aria-pressed="false" class="qm-clip-item" data-desc="같은 시간을 들일 거면, 디테일을 챙겨서 제값을 받아요." data-n="03" data-poster="assets/qm/SNOW_20250902_154501_e0e1a4b082.jpg" data-src="" data-title="같은 시간, 더 높은 값" type="button"><span class="qm-clip-th"><img alt="" loading="lazy" src="assets/qm/SNOW_20250902_154501_e0e1a4b082.jpg"/></span><span class="qm-clip-tx"><b>같은 시간, 더 높은 값</b><span>같은 시간을 들일 거면, 디테일을 챙겨서 제값을 받아요.</span></span></button></li><li><button aria-pressed="false" class="qm-clip-item" data-desc="몇백 가지 재료 중에, 처음엔 많이 쓰는 꽃·수술·잎만." data-n="04" data-poster="assets/qm/SNOW_20250827_155637_c8125a2e2a.jpg" data-src="" data-title="재료는 이것부터" type="button"><span class="qm-clip-th"><img alt="" loading="lazy" src="assets/qm/SNOW_20250827_155637_c8125a2e2a.jpg"/></span><span class="qm-clip-tx"><b>재료는 이것부터</b><span>몇백 가지 재료 중에, 처음엔 많이 쓰는 꽃·수술·잎만.</span></span></button></li><li><button aria-pressed="false" class="qm-clip-item" data-desc="같은 구조에 꽃과 색만 바꾸면 전혀 다른 작품이 돼요." data-n="05" data-poster="assets/qm/SNOW_20250902_153119_780fa7f51f.jpg" data-src="" data-title="꽃 하나만 바꿔도" type="button"><span class="qm-clip-th"><img alt="" loading="lazy" src="assets/qm/SNOW_20250902_153119_780fa7f51f.jpg"/></span><span class="qm-clip-tx"><b>꽃 하나만 바꿔도</b><span>같은 구조에 꽃과 색만 바꾸면 전혀 다른 작품이 돼요.</span></span></button></li><li><button aria-pressed="false" class="qm-clip-item" data-desc="피드백데이에선 다른 사람 작품을 보는 것만으로도 늘어요." data-n="06" data-poster="assets/qm/SNOW_20250902_154501_97734e8830.jpg" data-src="" data-title="남의 작품 보는 것도 공부" type="button"><span class="qm-clip-th"><img alt="" loading="lazy" src="assets/qm/SNOW_20250902_154501_97734e8830.jpg"/></span><span class="qm-clip-tx"><b>남의 작품 보는 것도 공부</b><span>피드백데이에선 다른 사람 작품을 보는 것만으로도 늘어요.</span></span></button></li></ul></div>
 </div>
-</section>
+</section><section class="sec tone-a qm-wb"><div class="wrap"><div class="head center"><p class="eyebrow">수업 자료 미리보기</p><h2 class="h2">강의와 함께 보는 워크북,<br/>먼저 넘겨 보세요</h2><p class="desc">재료 완벽 가이드부터 헤어핀 · 헤어콤 · 티아라 · 한복 장신구까지, 12개 모듈을 따라가는 창작 기본과정 워크북의 앞부분이에요.</p></div></div><div class="qm-wb-wrap"><div class="qm-wb-track"><button aria-label="1쪽 크게 보기" class="qm-wb-pg" data-full="assets/qm/wb/wb_01.webp" type="button"><span class="im"><img alt="창작 기본과정 워크북 1쪽" loading="lazy" src="assets/qm/wb/wb_01_t.webp"/></span><span class="n">01</span></button><button aria-label="2쪽 크게 보기" class="qm-wb-pg" data-full="assets/qm/wb/wb_02.webp" type="button"><span class="im"><img alt="창작 기본과정 워크북 2쪽" loading="lazy" src="assets/qm/wb/wb_02_t.webp"/></span><span class="n">02</span></button><button aria-label="3쪽 크게 보기" class="qm-wb-pg" data-full="assets/qm/wb/wb_03.webp" type="button"><span class="im"><img alt="창작 기본과정 워크북 3쪽" loading="lazy" src="assets/qm/wb/wb_03_t.webp"/></span><span class="n">03</span></button><button aria-label="4쪽 크게 보기" class="qm-wb-pg" data-full="assets/qm/wb/wb_04.webp" type="button"><span class="im"><img alt="창작 기본과정 워크북 4쪽" loading="lazy" src="assets/qm/wb/wb_04_t.webp"/></span><span class="n">04</span></button><button aria-label="5쪽 크게 보기" class="qm-wb-pg" data-full="assets/qm/wb/wb_05.webp" type="button"><span class="im"><img alt="창작 기본과정 워크북 5쪽" loading="lazy" src="assets/qm/wb/wb_05_t.webp"/></span><span class="n">05</span></button><button aria-label="6쪽 크게 보기" class="qm-wb-pg" data-full="assets/qm/wb/wb_06.webp" type="button"><span class="im"><img alt="창작 기본과정 워크북 6쪽" loading="lazy" src="assets/qm/wb/wb_06_t.webp"/></span><span class="n">06</span></button><button aria-label="7쪽 크게 보기" class="qm-wb-pg" data-full="assets/qm/wb/wb_07.webp" type="button"><span class="im"><img alt="창작 기본과정 워크북 7쪽" loading="lazy" src="assets/qm/wb/wb_07_t.webp"/></span><span class="n">07</span></button><button aria-label="8쪽 크게 보기" class="qm-wb-pg" data-full="assets/qm/wb/wb_08.webp" type="button"><span class="im"><img alt="창작 기본과정 워크북 8쪽" loading="lazy" src="assets/qm/wb/wb_08_t.webp"/></span><span class="n">08</span></button><button aria-label="9쪽 크게 보기" class="qm-wb-pg" data-full="assets/qm/wb/wb_09.webp" type="button"><span class="im"><img alt="창작 기본과정 워크북 9쪽" loading="lazy" src="assets/qm/wb/wb_09_t.webp"/></span><span class="n">09</span></button><button aria-label="10쪽 크게 보기" class="qm-wb-pg" data-full="assets/qm/wb/wb_10.webp" type="button"><span class="im"><img alt="창작 기본과정 워크북 10쪽" loading="lazy" src="assets/qm/wb/wb_10_t.webp"/></span><span class="n">10</span></button><button aria-label="11쪽 크게 보기" class="qm-wb-pg" data-full="assets/qm/wb/wb_11.webp" type="button"><span class="im"><img alt="창작 기본과정 워크북 11쪽" loading="lazy" src="assets/qm/wb/wb_11_t.webp"/></span><span class="n">11</span></button><button aria-label="12쪽 크게 보기" class="qm-wb-pg" data-full="assets/qm/wb/wb_12.webp" type="button"><span class="im"><img alt="창작 기본과정 워크북 12쪽" loading="lazy" src="assets/qm/wb/wb_12_t.webp"/></span><span class="n">12</span></button><button aria-label="13쪽 크게 보기" class="qm-wb-pg" data-full="assets/qm/wb/wb_13.webp" type="button"><span class="im"><img alt="창작 기본과정 워크북 13쪽" loading="lazy" src="assets/qm/wb/wb_13_t.webp"/></span><span class="n">13</span></button><button aria-label="14쪽 크게 보기" class="qm-wb-pg" data-full="assets/qm/wb/wb_14.webp" type="button"><span class="im"><img alt="창작 기본과정 워크북 14쪽" loading="lazy" src="assets/qm/wb/wb_14_t.webp"/></span><span class="n">14</span></button><button aria-label="15쪽 크게 보기" class="qm-wb-pg" data-full="assets/qm/wb/wb_15.webp" type="button"><span class="im"><img alt="창작 기본과정 워크북 15쪽" loading="lazy" src="assets/qm/wb/wb_15_t.webp"/></span><span class="n">15</span></button><button aria-label="16쪽 크게 보기" class="qm-wb-pg" data-full="assets/qm/wb/wb_16.webp" type="button"><span class="im"><img alt="창작 기본과정 워크북 16쪽" loading="lazy" src="assets/qm/wb/wb_16_t.webp"/></span><span class="n">16</span></button></div><div class="qm-wb-nav"><button aria-label="이전" class="pv" type="button"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="m15 18-6-6 6-6"></path></svg></button><span class="cnt">01 / 16</span><button aria-label="다음" class="nx" type="button"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="m9 18 6-6-6-6"></path></svg></button></div></div></section>
 <!-- 8. 다 해봤죠 : 메인 타깃(퇴근 후 부업 직장인 · 여러 공예 해본 금손) — 대표 서사 03:58 + 타깃의 문제 표 -->
 <section class="sec tone-b qm-wq-sec">
 <div class="wrap">
@@ -1095,7 +1119,25 @@ document.querySelectorAll('.car-wrap').forEach(w=>{const c=w.querySelector('.car
     st.appendChild(v); st.classList.add('is-playing'); v.play();
   });
 })();
-</script><script id="qm-faq-js">(function(){document.querySelectorAll('.qm-faq').forEach(function(f){
+</script><script id="qm-wb-js">(function(){var sec=document.querySelector('.qm-wb');if(!sec)return;
+var tr=sec.querySelector('.qm-wb-track'),pgs=[].slice.call(sec.querySelectorAll('.qm-wb-pg')),cnt=sec.querySelector('.qm-wb-nav .cnt'),n=pgs.length;
+function step(){return pgs[0].getBoundingClientRect().width+parseFloat(getComputedStyle(tr).columnGap||20);}
+sec.querySelector('.qm-wb-nav .pv').onclick=function(){tr.scrollBy({left:-step()*2,behavior:'smooth'});};
+sec.querySelector('.qm-wb-nav .nx').onclick=function(){tr.scrollBy({left:step()*2,behavior:'smooth'});};
+function upd(){var i=Math.min(n,Math.round(tr.scrollLeft/step())+1);cnt.textContent=(i<10?'0':'')+i+' / '+n;}
+tr.addEventListener('scroll',upd,{passive:true});upd();
+var lb=document.createElement('div');lb.className='qm-wb-lb';lb.setAttribute('role','dialog');lb.setAttribute('aria-label','수업 자료 크게 보기');
+var ic=function(d){return '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'+d+'</svg>';};
+lb.innerHTML='<img alt=""><button class="x" type="button" aria-label="닫기">'+ic('<path d="M18 6 6 18M6 6l12 12"/>')+'</button><button class="pv" type="button" aria-label="이전 쪽">'+ic('<path d="m15 18-6-6 6-6"/>')+'</button><button class="nx" type="button" aria-label="다음 쪽">'+ic('<path d="m9 18 6-6-6-6"/>')+'</button><span class="c"></span>';
+document.body.appendChild(lb);var im=lb.querySelector('img'),c=lb.querySelector('.c'),cur=0;
+function show(i){cur=(i+n)%n;im.src=pgs[cur].getAttribute('data-full');im.alt=pgs[cur].querySelector('img').alt;c.textContent=(cur+1)+' / '+n;}
+function open(i){show(i);lb.classList.add('on');document.documentElement.style.overflow='hidden';try{lenis.stop();}catch(e){}}
+function close(){lb.classList.remove('on');document.documentElement.style.overflow='';try{lenis.start();}catch(e){}}
+pgs.forEach(function(b,i){b.addEventListener('click',function(){open(i);});});
+lb.querySelector('.x').onclick=close;lb.querySelector('.pv').onclick=function(){show(cur-1);};lb.querySelector('.nx').onclick=function(){show(cur+1);};
+lb.addEventListener('click',function(e){if(e.target===lb)close();});
+document.addEventListener('keydown',function(e){if(!lb.classList.contains('on'))return;if(e.key==='Escape')close();if(e.key==='ArrowLeft')show(cur-1);if(e.key==='ArrowRight')show(cur+1);});
+})();</script><script id="qm-faq-js">(function(){document.querySelectorAll('.qm-faq').forEach(function(f){
  var items=f.querySelectorAll(':scope > ul > li');
  function set(li,on){var a=li.querySelector('.a');li.classList.toggle('on',on);li.querySelector('.q').setAttribute('aria-expanded',on);a.style.maxHeight=on?a.scrollHeight+'px':'0px';}
  items.forEach(function(li){if(li.classList.contains('on'))set(li,true);
