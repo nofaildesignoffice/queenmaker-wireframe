@@ -125,6 +125,7 @@ html.qm-gnb-on body:not(:has(.main_cont01,.qm-chero)){padding-top:90px !importan
 #qm_hd.is-theme-light:not(.is-menu-open) .qm-util a,#qm_hd.is-theme-light:not(.is-menu-open) .qm-util a .text{color:rgba(255,255,255,.88) !important}
 @media (hover:hover) and (pointer:fine){#qm_hd.is-theme-light:not(.is-menu-open) .qm-util a:hover .text{color:var(--qm-accent) !important}}
 .qm-hd.is-menu-open .qm-util{opacity:0;pointer-events:none !important}
+#qm_hd.is-theme-light:not(.is-menu-open) .qm-util .login_btn_item+.login_btn_item::before{background:#fff !important}
 
 #qm_gnb_menu .gnb-menu-util{display:flex !important;align-items:center !important;flex-wrap:wrap !important;margin-top:auto !important;padding:28px 79px 48px 0 !important;border-top:1px solid #F1E6E8 !important}
 #qm_gnb_menu .gnb-menu-util .login_btn_item{display:flex !important;align-items:center !important}
