@@ -1,0 +1,120 @@
+/* 퀸메이커 아임웹 시스템 페이지 톤앤매너 (로그인·회원가입·상품상세·장바구니·마이페이지·결제·결제완료)
+   팔레트 #e27384 / #da495f / #fcf2f4 / #f4c8cf / #fdf9f6 / #1d1714, 라인 #f1e6e8 · #ead9dc */
+
+/* ---------- 공통: 입력 필드 ---------- */
+body.doz_sys .form-control,
+body.doz_sys .input_form input,
+body.doz_sys .widget.login input[type=text],
+body.doz_sys .widget.login input[type=email],
+body.doz_sys .widget.login input[type=password],
+body.doz_sys .widget.login input[type=tel],
+body.doz_sys select,
+body.doz_sys textarea{border:1px solid #ead9dc !important;border-radius:10px !important;background-color:#fff !important;color:#1d1714 !important;box-shadow:none !important}
+body.doz_sys .form-control:focus,
+body.doz_sys .input_form input:focus,
+body.doz_sys select:focus,
+body.doz_sys textarea:focus{border-color:#e27384 !important;outline:0 !important;box-shadow:0 0 0 3px rgba(226,115,132,.15) !important}
+body.doz_sys input::placeholder,body.doz_sys textarea::placeholder{color:#a8999b !important}
+html body.doz_sys input:-webkit-autofill,html body.doz_sys .widget.login input:-webkit-autofill,html body.doz_sys .widget.login .input_form input:-webkit-autofill{-webkit-box-shadow:0 0 0 1000px #fff inset !important;-webkit-text-fill-color:#1d1714 !important}
+body.doz_sys .icon-required,body.doz_sys .icon-required:before{color:#e27384 !important;background-color:#e27384 !important}
+
+/* ---------- 로그인 · 회원가입 ---------- */
+body.login .section_wrap,body.site_join .section_wrap,
+body.login .section_bg_color,body.site_join .section_bg_color{background:#fdf9f6 !important}
+body.login .widget.login,body.site_join .widget.login{max-width:480px !important;margin:40px auto 80px !important;padding:48px 40px 40px !important;background:#fff !important;border:1px solid #f1e6e8 !important;border-radius:20px !important;box-sizing:border-box !important}
+body.login .widget.login::before,body.site_join .widget.login::before{display:block !important;margin:0 0 6px !important;font-family:TiemposFine,'Noto Serif KR',serif !important;font-size:40px !important;font-weight:400 !important;line-height:1.2 !important;letter-spacing:-.4px !important;color:#1d1714 !important;text-align:center !important}
+body.login .widget.login::after,body.site_join .widget.login::after{content:none !important}
+body.login .widget.login::before{content:"Login" !important}
+body.site_join .widget.login::before{content:"Join" !important}
+body.login .widget.login form,body.site_join .widget.login form{margin-top:28px !important}
+body.login .widget.login .input_form,body.site_join .widget.login .input_form{margin:0 0 8px !important;border:0 !important}
+body.login .widget.login .input_form input,body.site_join .widget.login .input_form input{height:50px !important;padding:0 16px !important;font-size:15px !important}
+body.login .widget.login .btn-primary,body.site_join .widget.login .btn-brand{height:52px !important;border-radius:999px !important;font-size:16px !important;font-weight:600 !important}
+body.login .widget.login .over_h a,body.site_join .widget.login .over_h a{color:#6b5f5b !important;font-size:14px !important}
+body.login .widget.login .over_h a:hover{color:#e27384 !important}
+body.login .widget.login .divider .border{border-color:#f1e6e8 !important;background:#f1e6e8 !important}
+body.login .widget.login a.non_btn{display:flex !important;align-items:center !important;justify-content:center !important;height:48px !important;border:1px solid #ead9dc !important;border-radius:999px !important;background:#fff !important;color:#1d1714 !important;font-size:14px !important;font-weight:500 !important}
+body.login .widget.login a.non_btn:hover{border-color:#e27384 !important;color:#e27384 !important}
+body.site_join .widget.login .mini-tit{color:#1d1714 !important;font-weight:600 !important;font-size:14px !important}
+body.site_join .widget.login .text-gray{color:#8a7d7f !important}
+body.site_join .widget.login .selectbox{border:0 !important;box-shadow:none !important}
+body.site_join .widget.login .selectbox select,body.site_join .widget.login .selectbox .dropdown-toggle{border:1px solid #ead9dc !important;border-radius:10px !important}
+body.site_join .widget.login .img-circle{background-color:#fcf2f4 !important}
+@media (max-width:768px){
+ body.login .widget.login,body.site_join .widget.login{margin:24px 16px 56px !important;padding:36px 22px 28px !important;border-radius:16px !important}
+ body.login .widget.login::before,body.site_join .widget.login::before{font-size:32px !important}
+}
+
+/* ---------- 상품 상세 ---------- */
+#prod_detail .shop_sub_depth a{color:#8a7d7f !important}
+#prod_detail .shop_sub_depth a.active{color:#1d1714 !important}
+#prod_detail .view_tit{font-size:26px !important;font-weight:600 !important;line-height:1.4 !important;color:#1d1714 !important;letter-spacing:-.3px !important;word-break:keep-all !important}
+#prod_detail .pay_number .real_price{font-size:24px !important;font-weight:700 !important}
+#prod_detail .goods_summary{margin-top:18px !important}
+#prod_detail .goods_summary .fr-view:has(*){padding:16px 18px !important;background:#fdf9f6 !important;border:1px solid #f1e6e8 !important;border-radius:12px !important;color:#5b4f4c !important;font-size:14px !important;line-height:1.75 !important}
+#prod_detail .prod-detail-section__title{color:#6b5f5b !important}
+#prod_detail .form-select-wrap .dropdown-toggle,#prod_detail .form-select-wrap select{border:1px solid #ead9dc !important;border-radius:10px !important;background-color:#fff !important;color:#1d1714 !important}
+#prod_detail .form-select-wrap .dropdown-menu{border:1px solid #ead9dc !important;border-radius:10px !important;box-shadow:0 8px 24px rgba(29,23,20,.08) !important;overflow:hidden !important}
+#prod_detail .form-select-wrap .dropdown-item.selected,#prod_detail .form-select-wrap .dropdown-item:hover{background:#fcf2f4 !important}
+#prod_detail .visit_btn_wrap .btn{border-radius:999px !important}
+#prod_detail .goods_payment{background:transparent !important}
+#prod_detail .goods_payment .opt_block:not(.total){background:#fdf9f6 !important;border:1px solid #f1e6e8 !important}
+#prod_detail .goods_payment .opt_block:not(.total){border-radius:12px !important}
+#prod_detail .goods_payment .area_tit{border-color:#ead9dc !important}
+#prod_detail .option_btn_tools{display:inline-flex !important;align-items:center !important;border:1px solid #ead9dc !important;border-radius:999px !important;background:#fff !important;overflow:hidden !important}
+#prod_detail .option_btn_tools a,#prod_detail .option_btn_tools input{border:0 !important;background:transparent !important;box-shadow:none !important;border-radius:0 !important}
+#prod_detail .goods_payment .total{background:transparent !important}
+#prod_detail .goods_payment .total_price{color:#1d1714 !important;font-weight:700 !important}
+/* 상세 탭 */
+#prod_detail .site_prod_nav{border:0 !important;border-bottom:1px solid #ead9dc !important;background:transparent !important}
+#prod_detail .site_prod_nav li,#prod_detail .site_prod_nav li a{border:0 !important;background:transparent !important}
+#prod_detail .site_prod_nav li a{position:relative !important;color:#1d1714 !important;font-size:16px !important;font-weight:500 !important}
+#prod_detail .site_prod_nav li a:hover{color:#e27384 !important;box-shadow:inset 0 -2px 0 #e27384 !important}
+#prod_detail .site_prod_nav .badge{background:transparent !important;color:#e27384 !important}
+#prod_detail .prod_detail_badge{font-family:TiemposFine,'QM Pretendard',serif !important;font-size:22px !important;font-weight:400 !important;color:#1d1714 !important}
+#prod_detail .review_top,#prod_detail .no_comment_box{border-color:#f1e6e8 !important}
+#prod_detail .no_comment_box{background:#fdf9f6 !important;border-radius:12px !important;color:#8a7d7f !important}
+/* 모바일 옵션 시트 */
+#prod_detail .opt-group{border-radius:20px 20px 0 0 !important}
+
+/* ---------- 장바구니 (fo-shopping-cart) ---------- */
+fo-shopping-cart[data-clay-theme],fo-shopping-add-to-cart[data-clay-theme]{
+ --clay-color-palette-imBlue-50:#fcf2f4 !important;--clay-color-palette-imBlue-100:#f9e1e5 !important;--clay-color-palette-imBlue-200:#f4c8cf !important;--clay-color-palette-imBlue-300:#eb9da9 !important;--clay-color-palette-imBlue-400:#e6889a !important;--clay-color-palette-imBlue-500:#e27384 !important;--clay-color-palette-imBlue-600:#da495f !important;--clay-color-palette-imBlue-700:#c23a50 !important;--clay-color-palette-imBlue-800:#9e2f41 !important;--clay-color-palette-imBlue-900:#7a2432 !important;
+ --clay-color-palette-imBlue-tint-5:rgba(226,115,132,.05) !important;--clay-color-palette-imBlue-tint-10:rgba(226,115,132,.1) !important;--clay-color-palette-imBlue-tint-15:rgba(226,115,132,.15) !important;--clay-color-palette-imBlue-tint-20:rgba(226,115,132,.2) !important;
+ --clay-color-palette-slate-900:#1d1714 !important;--clay-color-palette-slate-800:#2b2320 !important;
+ --cart-border-input:#f1e6e8 !important;--cart-divider-input:#f1e6e8 !important;--cart-option-card-bg-input:#fdf9f6 !important;--cart-counter-border-input:#ead9dc !important;
+ --cart-font-family-input:'QM Pretendard',Pretendard,-apple-system,sans-serif !important;
+ --clay-rounded-medium:10px !important;--clay-rounded-large:16px !important}
+fo-shopping-cart .clay-heading-3xlarge-bold{font-family:TiemposFine,'QM Pretendard',serif !important;font-weight:400 !important;letter-spacing:-.3px !important}
+fo-shopping-cart .rounded-clay-full.h-6{background:#e27384 !important;color:#fff !important}
+fo-shopping-cart aside > div{padding:24px !important;background:#fdf9f6 !important;border:1px solid #f1e6e8 !important;border-radius:16px !important}
+fo-shopping-cart aside button.h-\[48px\]{border-radius:999px !important}
+fo-shopping-cart .cart-action-button:not([class*=cart-order-button]){border-color:#ead9dc !important;color:#1d1714 !important;background:#fff !important}
+fo-shopping-cart .cart-action-button:not([class*=cart-order-button]):hover{border-color:#e27384 !important;color:#e27384 !important}
+
+/* ---------- 마이페이지 ---------- */
+body.shop_mypage .section_wrap,body.shop_mypage .section_bg_color{background:#fdf9f6 !important}
+body.shop_mypage .mypage .col-md-2 li a{color:#6b5f5b !important}
+body.shop_mypage .mypage .col-md-2 li.on a{color:#1d1714 !important;font-weight:700 !important}
+body.shop_mypage #mypage-summary,body.shop_mypage #shop_mypage_order_summary,body.shop_mypage .mypage .table-wrap:not(:empty):not(.text-center){background:#fff !important;border:1px solid #f1e6e8 !important;border-radius:16px !important;box-shadow:none !important}
+body.shop_mypage #mypage-summary{overflow:hidden !important}
+body.shop_mypage #order_type_tabs{border-color:#ead9dc !important}
+body.shop_mypage #migration_order_banner{background:#fcf2f4 !important;color:#6b5f5b !important}
+body.shop_mypage #shop_mypage_orderlist_more{border:1px solid #ead9dc !important;border-radius:999px !important;background:#fff !important;color:#1d1714 !important}
+body.shop_mypage .mypage .btn:not(.btn-primary):not(.btn-brand){border-radius:999px !important}
+body.shop_mypage .left-menu #cart_menu{background:#fff !important;border-color:#f1e6e8 !important}
+
+/* ---------- 결제 · 결제완료 (OMS) ---------- */
+body[class*=shop_payment] .section_wrap,body[class*=shop_payment] .section_bg_color{background:#fdf9f6 !important}
+body[class*=shop_payment] [id^=oms-] h2{font-family:'QM Pretendard',Pretendard,sans-serif !important;font-size:28px !important;font-weight:700 !important;color:#1d1714 !important;letter-spacing:-.3px !important}
+body[class*=shop_payment] [id^=oms-] div:has(> header){border:1px solid #f1e6e8 !important;border-radius:16px !important;box-shadow:none !important}
+body[class*=shop_payment] #terms-content > div:first-child{border-radius:16px 16px 0 0 !important;border-bottom:0 !important}
+body[class*=shop_payment] #terms-content button{border-radius:0 0 16px 16px !important}
+body[class*=shop_payment] [id^=oms-] header{color:#1d1714 !important}
+body[class*=shop_payment] [id^=oms-] input:not([type=checkbox]):not([type=radio]),body[class*=shop_payment] [id^=oms-] select{border-color:#ead9dc !important;border-radius:10px !important}
+body[class*=shop_payment] [id^=oms-] input:not([type=checkbox]):not([type=radio]):focus,body[class*=shop_payment] [id^=oms-] select:focus{border-color:#e27384 !important;box-shadow:0 0 0 3px rgba(226,115,132,.15) !important;outline:0 !important}
+body[class*=shop_payment] [id^=oms-] input[readonly]{background:#fdf9f6 !important}
+body[class*=shop_payment] [id^=oms-] li{border-color:#f1e6e8 !important}
+body[class*=shop_payment] [id^=oms-] div:has(> ul){border-color:#f1e6e8 !important;border-radius:12px !important}
+body[class*=shop_payment] [id^=oms-] ul + div{border-color:#f1e6e8 !important;border-radius:0 0 12px 12px !important}
+body[class*=shop_payment] [id^=oms-] ul + div > div{background:#fdf9f6 !important}
