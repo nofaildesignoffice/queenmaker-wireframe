@@ -102,5 +102,5 @@ html body .rection05 .main_space_pagination05.qm-pbar:not(#qmz#qmz){position:rel
 html body .rection05 .main_space_pagination05.qm-pbar .swiper-pagination-progressbar-fill:not(#qmz#qmz){position:absolute;left:0;top:0;display:block;width:100%;height:100%;background:#e27384!important;transform-origin:left top;transform:scaleX(.08);transition:transform .3s}
 
 /* 스토어 페이지 상품 목록(아임웹 쇼핑 위젯): 원본처럼 본문 폭 1200px 안에 정렬 (화면 끝까지 붙어 있던 것) */
-body:has([data-qmu^="store-"]) [doz_type="widget"]:has(> .js-custom-widget-container):not(#qmz#qmz){max-width:1200px!important;margin-left:auto!important;margin-right:auto!important;padding-left:24px!important;padding-right:24px!important;box-sizing:border-box!important}
-@media (max-width:768px){body:has([data-qmu^="store-"]) [doz_type="widget"]:has(> .js-custom-widget-container):not(#qmz#qmz){padding-left:20px!important;padding-right:20px!important}}
+body:has([data-qmu^="store-"]) [doz_type="widget"]:has(> .js-custom-widget-container):not(#qmz#qmz),.qm-snav-shop [doz_type="widget"]:has(> .js-custom-widget-container):not(#qmz#qmz){max-width:1200px!important;margin-left:auto!important;margin-right:auto!important;padding-left:24px!important;padding-right:24px!important;box-sizing:border-box!important}
+@media (max-width:768px){body:has([data-qmu^="store-"]) [doz_type="widget"]:has(> .js-custom-widget-container):not(#qmz#qmz),.qm-snav-shop [doz_type="widget"]:has(> .js-custom-widget-container):not(#qmz#qmz){padding-left:20px!important;padding-right:20px!important}}
