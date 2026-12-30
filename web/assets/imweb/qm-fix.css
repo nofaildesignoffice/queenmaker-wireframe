@@ -1,0 +1,106 @@
+/* 퀸메이커 아임웹 디자인 보정 CSS
+   와이어프레임(web/*.html)과 라이브를 계산된 스타일로 대조해 어긋난 부분만 되돌린다.
+   1) 아임웹 기본 스타일(.num .badge .panel .btn .lead strong button label i, clearfix)이 코드 위젯 요소에 새는 것 차단
+      → !important 없이 넣어 위젯 자체 규칙(!important)은 그대로 이긴다.
+   2) 와이어프레임 공통 타이포·버튼 규칙(qm-typo-css)을 위젯보다 높은 우선순위로 복원 (:not(#qmz) = ID 가중치)
+   3) 위젯 변환 때 밀린 개별 규칙 복원 */
+
+/* ---------- 1. 아임웹 기본 스타일 누수 차단 ---------- */
+[class*="qm-w-"] .num:not(#qmz){display:unset;width:unset;height:unset;background-color:unset;color:unset;text-align:unset;line-height:unset}
+[class*="qm-w-"] .badge:not(#qmz){display:unset;min-width:unset;padding:unset;font-size:unset;font-weight:unset;line-height:unset;color:unset;text-align:unset;white-space:unset;vertical-align:unset;background-color:unset;border-radius:unset}
+[class*="qm-w-"] .panel:not(#qmz){margin-bottom:unset;background-color:unset;border:unset;border-radius:unset;box-shadow:unset}
+[class*="qm-w-"] .btn:not(#qmz){line-height:unset;text-align:unset;white-space:unset;vertical-align:unset;font-weight:unset;font-size:unset;letter-spacing:unset;border-radius:unset}
+[class*="qm-w-"] .lead:not(#qmz){margin-bottom:unset;font-size:unset;font-weight:unset;line-height:unset}
+[class*="qm-w-"] strong:not(#qmz),[class*="qm-w-"] b:not(#qmz){font-weight:700}
+[class*="qm-w-"] button:not(#qmz){border-radius:unset}
+[class*="qm-w-"] label:not(#qmz){color:unset}
+[class*="qm-w-"] i:not(#qmz){display:unset}
+/* 아임웹 clearfix(.wrap::after, .card::before/::after)가 flex·grid 항목이 되어 간격이 한 칸씩 더 생기던 문제 */
+[class*="qm-w-"] .wrap:not(#qmz)::after,
+[class*="qm-w-"] .card:not(#qmz)::before,
+[class*="qm-w-"] .card:not(#qmz)::after{content:none}
+
+/* ---------- 2. 와이어프레임 공통 타이포·버튼 (qm-typo-css) ---------- */
+html body .split-lines span.sortsmillgoudy:not(#qmz#qmz), html body .about_last .tx_bx h2.sortsmillgoudy:not(#qmz#qmz),
+html body .qm-pore .pore-title:not(#qmz#qmz), html body .qm-persp .comm-txt .tit h3:not(#qmz#qmz), html body .qm-detail .eng-title:not(#qmz#qmz),
+html body h1.sw_title:not(#qmz#qmz){font-size:60px!important;line-height:1.15!important}
+html body .split-lines h1.single-line-inner:not(#qmz#qmz), html body .about_last .tx_bx h1:not(#qmz#qmz),
+html body .qm-pore .title-cont .title-wrap .desc:not(#qmz#qmz), html body .qm-persp .comm-txt .tit h4:not(#qmz#qmz), html body .qm-detail .kor-sub-title:not(#qmz#qmz),
+html body .tx_bx02 h1:not(#qmz#qmz), html body .totototot h1:not(#qmz#qmz), html body .qm-sec-tt:not(#qmz#qmz){font-size:28px!important;line-height:1.5!important}
+html body .split-lines p.single-line-inner:not(#qmz#qmz), html body .qm-pore .title-cont .title-wrap .desc2:not(#qmz#qmz),
+html body .qm-pore .item .text-cont .info:not(#qmz#qmz), html body .qm-persp .comm-txt .desc p:not(#qmz#qmz), html body .qm-detail .kor-desc:not(#qmz#qmz),
+html body .qm-rv .qm-rv-body:not(#qmz#qmz), html body .qm-r01cards.sub_top02 ul li .hv_text p:not(#qmz#qmz),
+html body .tx_bx02 p:not(#qmz#qmz), html body .cont01_cont .tx_bx p:not(#qmz#qmz){font-size:18px!important;line-height:1.8!important}
+html body a.main_btn:not(#qmz#qmz), html body a.mv_btn:not(#qmz#qmz), html body a.sub_btn:not(#qmz#qmz), html body .qm-detail .btns a:not(#qmz#qmz){font-size:16px!important;line-height:20px!important;padding:16px 36px!important;width:fit-content!important;min-width:0!important;height:auto!important;box-sizing:border-box!important;font-weight:500!important}
+@media (max-width:1280px){
+html body .split-lines span.sortsmillgoudy:not(#qmz#qmz), html body .about_last .tx_bx h2.sortsmillgoudy:not(#qmz#qmz),
+html body .qm-pore .pore-title:not(#qmz#qmz), html body .qm-persp .comm-txt .tit h3:not(#qmz#qmz), html body .qm-detail .eng-title:not(#qmz#qmz),
+html body h1.sw_title:not(#qmz#qmz){font-size:48px!important;line-height:1.15!important}
+html body .split-lines h1.single-line-inner:not(#qmz#qmz), html body .about_last .tx_bx h1:not(#qmz#qmz),
+html body .qm-pore .title-cont .title-wrap .desc:not(#qmz#qmz), html body .qm-persp .comm-txt .tit h4:not(#qmz#qmz), html body .qm-detail .kor-sub-title:not(#qmz#qmz),
+html body .tx_bx02 h1:not(#qmz#qmz), html body .totototot h1:not(#qmz#qmz), html body .qm-sec-tt:not(#qmz#qmz){font-size:24px!important;line-height:1.5!important}
+html body .split-lines p.single-line-inner:not(#qmz#qmz), html body .qm-pore .title-cont .title-wrap .desc2:not(#qmz#qmz),
+html body .qm-pore .item .text-cont .info:not(#qmz#qmz), html body .qm-persp .comm-txt .desc p:not(#qmz#qmz), html body .qm-detail .kor-desc:not(#qmz#qmz),
+html body .qm-rv .qm-rv-body:not(#qmz#qmz), html body .qm-r01cards.sub_top02 ul li .hv_text p:not(#qmz#qmz),
+html body .tx_bx02 p:not(#qmz#qmz), html body .cont01_cont .tx_bx p:not(#qmz#qmz){font-size:17px!important;line-height:1.8!important}
+html body a.main_btn:not(#qmz#qmz), html body a.mv_btn:not(#qmz#qmz), html body a.sub_btn:not(#qmz#qmz), html body .qm-detail .btns a:not(#qmz#qmz){font-size:15px!important;line-height:20px!important;padding:15px 32px!important}
+}
+@media (max-width:768px){
+html body .split-lines span.sortsmillgoudy:not(#qmz#qmz), html body .about_last .tx_bx h2.sortsmillgoudy:not(#qmz#qmz),
+html body .qm-pore .pore-title:not(#qmz#qmz), html body .qm-persp .comm-txt .tit h3:not(#qmz#qmz), html body .qm-detail .eng-title:not(#qmz#qmz),
+html body h1.sw_title:not(#qmz#qmz){font-size:36px!important;line-height:1.15!important}
+html body .split-lines h1.single-line-inner:not(#qmz#qmz), html body .about_last .tx_bx h1:not(#qmz#qmz),
+html body .qm-pore .title-cont .title-wrap .desc:not(#qmz#qmz), html body .qm-persp .comm-txt .tit h4:not(#qmz#qmz), html body .qm-detail .kor-sub-title:not(#qmz#qmz),
+html body .tx_bx02 h1:not(#qmz#qmz), html body .totototot h1:not(#qmz#qmz), html body .qm-sec-tt:not(#qmz#qmz){font-size:20px!important;line-height:1.5!important}
+html body .split-lines p.single-line-inner:not(#qmz#qmz), html body .qm-pore .title-cont .title-wrap .desc2:not(#qmz#qmz),
+html body .qm-pore .item .text-cont .info:not(#qmz#qmz), html body .qm-persp .comm-txt .desc p:not(#qmz#qmz), html body .qm-detail .kor-desc:not(#qmz#qmz),
+html body .qm-rv .qm-rv-body:not(#qmz#qmz), html body .qm-r01cards.sub_top02 ul li .hv_text p:not(#qmz#qmz),
+html body .tx_bx02 p:not(#qmz#qmz), html body .cont01_cont .tx_bx p:not(#qmz#qmz){font-size:15px!important;line-height:1.8!important}
+html body a.main_btn:not(#qmz#qmz), html body a.mv_btn:not(#qmz#qmz), html body a.sub_btn:not(#qmz#qmz), html body .qm-detail .btns a:not(#qmz#qmz){font-size:14px!important;line-height:20px!important;padding:13px 28px!important}
+}
+
+/* 홈 스토어 안내 문단(qm-store-tx)은 공통 h1 규칙보다 원본의 개별 규칙이 우선 */
+html body .qm-store-last .tx_bx h1.qm-store-tx:not(#qmz#qmz),html body .qm-store-last .tx_bx h1.qm-store-tx strong:not(#qmz#qmz){font-size:18px!important;line-height:1.8!important}
+@media (max-width:1280px){html body .qm-store-last .tx_bx h1.qm-store-tx:not(#qmz#qmz),html body .qm-store-last .tx_bx h1.qm-store-tx strong:not(#qmz#qmz){font-size:17px!important}}
+@media (max-width:768px){html body .qm-store-last .tx_bx h1.qm-store-tx:not(#qmz#qmz),html body .qm-store-last .tx_bx h1.qm-store-tx strong:not(#qmz#qmz){font-size:15px!important}}
+
+/* 버튼 글자색: 위젯의 a:link{color:inherit} 규칙에 밀려 검게 보이던 것 */
+html body a.main_btn:not(#qmz#qmz){color:#fff!important}
+html body .qm-persp .comm-txt .desc a.main_btn.line:not(#qmz#qmz){color:#26211f!important}
+
+/* ---------- 3. 개별 규칙 복원 ---------- */
+/* 원본 HTML의 style="padding-top:64px"가 위젯 !important에 밀린 것 (클래스·FAQ·공지·상담·스토어 첫 섹션) */
+[class*="qm-w-"] .sec[style*="padding-top:64px"]:not(#qmz#qmz){padding-top:64px!important}
+
+/* 홈 '퀸메이커가 하는 일' 슬라이더: 원본은 body line-height:1 기준 */
+html body .qm-pore:not(.qm-pore-c):not(#qmz#qmz){line-height:1!important}
+html body .qm-pore:not(.qm-pore-c) .item .text-cont .num:not(#qmz#qmz),
+html body .qm-pore:not(.qm-pore-c) .item .text-cont h4:not(#qmz#qmz),
+html body .qm-pore:not(.qm-pore-c) .item .text-cont .sub:not(#qmz#qmz){line-height:1!important}
+
+/* 스토어 페이지 제목 행간 */
+html body .pagehead h1:not(#qmz#qmz){line-height:1.65!important}
+
+/* 브랜드 페이지 '퀸메이커가 하는 일' 섹션: 다음 섹션(클래스 안내)으로 이어지는 핑크 그라데이션 */
+body:has(.qm-ctitle) section.sec.qm-pig.qm-about:not(#qmz#qmz){background:linear-gradient(180deg,#fff 0%,#FCE3EB 100%)!important}
+
+/* 기본·리벳 과정 지그재그 POINT 블록: 모바일은 왼쪽 정렬 */
+@media (max-width:768px){
+html body .qm-alt li .tx:not(#qmz#qmz){text-align:left!important}
+/* 클래스 목록(원데이) 카드 간격 */
+html body #kit.qm-cls .panel .grid.c4:not(#qmz#qmz){gap:32px!important}
+}
+
+/* 과정 FAQ 답변: 게시판 본문이 여러 단락으로 쪼개져 'A.'만 따로 뜨던 것 → qm-fix.js가 한 단락으로 합침 */
+html body .qm-faq .a .file_area:not(#qmz#qmz){display:none!important}
+
+/* 홈 후기 슬라이더(.rection05): Swiper 대신 가로 스크롤 스냅 (qm-fix.js가 .qm-scroll·.qm-pbar 부여) */
+html body .rection05 .re05_container.qm-scroll:not(#qmz#qmz){overflow-x:auto!important;scroll-snap-type:x mandatory!important;scrollbar-width:none!important}
+html body .rection05 .re05_container.qm-scroll::-webkit-scrollbar{display:none}
+html body .rection05 .re05_container.qm-scroll .swiper-wrapper > *:not(#qmz#qmz){scroll-snap-align:start!important;flex-shrink:0!important}
+html body .rection05 .main_space_pagination05.qm-pbar:not(#qmz#qmz){position:relative;background:rgba(0,0,0,.25)!important;overflow:hidden!important}
+html body .rection05 .main_space_pagination05.qm-pbar .swiper-pagination-progressbar-fill:not(#qmz#qmz){position:absolute;left:0;top:0;display:block;width:100%;height:100%;background:#e27384!important;transform-origin:left top;transform:scaleX(.08);transition:transform .3s}
+
+/* 스토어 페이지 상품 목록(아임웹 쇼핑 위젯): 원본처럼 본문 폭 1200px 안에 정렬 (화면 끝까지 붙어 있던 것) */
+body:has([data-qmu^="store-"]) [doz_type="widget"]:has(> .js-custom-widget-container):not(#qmz#qmz){max-width:1200px!important;margin-left:auto!important;margin-right:auto!important;padding-left:24px!important;padding-right:24px!important;box-sizing:border-box!important}
+@media (max-width:768px){body:has([data-qmu^="store-"]) [doz_type="widget"]:has(> .js-custom-widget-container):not(#qmz#qmz){padding-left:20px!important;padding-right:20px!important}}
