@@ -9,6 +9,44 @@
   if(!hd||!btn||!menu)return;
   document.documentElement.classList.add('qm-gnb-on');
 
+  /* 0. 아임웹 메뉴관리 → 상단 메뉴·사이드 메뉴 자동 생성
+     디자인 모드 메뉴관리의 상위/하위 메뉴(메뉴 숨김 제외)를 아임웹 기본 GNB에서 읽어 우리 디자인 마크업으로 그림.
+     기본 GNB를 못 찾으면 바디 코드의 고정 메뉴를 그대로 둠. */
+  (function buildMenu(){
+    var nav=document.querySelector('#doz_header_wrap .viewport-nav.desktop._main_menu')||document.querySelector('.viewport-nav.desktop._main_menu');
+    if(!nav)return;
+    function item(li){
+      var a=li.querySelector(':scope > a');if(!a)return null;
+      var nm=a.querySelector('.plain_name');
+      var o={name:((nm?nm.textContent:a.textContent)||'').trim(),href:a.getAttribute('href')||'#',blank:a.getAttribute('target')==='_blank',
+        active:a.classList.contains('active'),kids:[]};
+      if(!o.name)return null;
+      Array.prototype.forEach.call(li.querySelectorAll(':scope > ul.dropdown-menu > li[data-code]'),function(k){var x=item(k);if(x)o.kids.push(x);});
+      return o;
+    }
+    var seen={},M=[];
+    Array.prototype.forEach.call(nav.querySelectorAll('li[data-code]'),function(li){
+      var p=li.parentElement;if(!(p===nav||(p&&p.classList.contains('_more_list'))))return;
+      var c=li.getAttribute('data-code');if(seen[c])return;seen[c]=1;
+      var it=item(li);if(it)M.push(it);
+    });
+    if(!M.length)return;
+    function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
+    function lnk(o,cls){return '<a href="'+esc(o.href)+'"'+(o.blank?' target="_blank" rel="noopener"':'')+(cls?' class="'+cls+'"':'')+'>'+esc(o.name)+'</a>';}
+    var ul=hd.querySelector('.qm-gnb > ul');
+    if(ul)ul.innerHTML=M.map(function(o){
+      var top=lnk(o,o.active?'is-active':'');
+      if(!o.kids.length)return '<li>'+top+'</li>';
+      return '<li class="has-sub">'+top+'<div class="qm-gnb-sub"><ul>'+o.kids.map(function(k){return '<li>'+lnk(k,k.active?'is-active':'')+'</li>';}).join('')+'</ul></div></li>';
+    }).join('');
+    var body=menu.querySelector('.gnb-menu-body');
+    var anyOn=M.some(function(o){return o.active;});
+    if(body)body.innerHTML=M.map(function(o,i){
+      var ks=o.kids.length?o.kids:[o];
+      return '<section class="gnb-menu-col'+((o.active||(!anyOn&&i===0))?' on':'')+'"><h2 class="gnb-col-title">'+esc(o.name)+'</h2><ul class="gnb-col-links">'+ks.map(function(k){return '<li>'+lnk(k)+'</li>';}).join('')+'</ul></section>';
+    }).join('');
+  })();
+
   /* 1. 아임웹 로그인 위젯 옮기기 */
   var util=hd.querySelector('.qm-util'),mutil=menu.querySelector('.gnb-menu-util');
   var src=document.querySelector('#inline_header_normal [data-widget-type="inline_login_btn"]')||document.querySelector('[data-widget-type="inline_login_btn"]');

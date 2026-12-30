@@ -142,3 +142,6 @@ html.qm-gnb-on body:not(:has(.main_cont01,.qm-chero)){padding-top:90px !importan
 @media (max-width:1024px){
   #qm_gnb_menu .gnb-menu-util{padding:22px 0 0 !important;margin-top:40px !important}
 }
+.qm-hd.is-theme-light:not(.is-menu-open) .qm-gnb .qm-gnb-sub a{color:#333 !important}
+.qm-hd.is-theme-light:not(.is-menu-open) .qm-gnb .qm-gnb-sub a:hover,.qm-hd.is-theme-light:not(.is-menu-open) .qm-gnb .qm-gnb-sub a.is-active{color:var(--qm-accent) !important}
+.qm-gnb .qm-gnb-sub a.is-active{color:var(--qm-accent) !important}
