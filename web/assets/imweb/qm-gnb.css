@@ -108,14 +108,22 @@ html.qm-gnb-on #doz_header_wrap{display:none !important}
 html:has(#qm_hd) body:not(:has(.main_cont01,.qm-chero)){padding-top:90px !important}
 html.qm-gnb-on body:not(:has(.main_cont01,.qm-chero)){padding-top:90px !important}
 @media (max-width:768px){html:has(#qm_hd) body:not(:has(.main_cont01,.qm-chero)){padding-top:80px !important}html.qm-gnb-on body:not(:has(.main_cont01,.qm-chero)){padding-top:80px !important}}
-.qm-hd{justify-content:flex-start !important}
-.qm-hd__logo{margin-right:auto !important;flex:none !important}
-.qm-burger{flex:none !important}
+
+.qm-hd{display:grid !important;grid-template-columns:minmax(max-content,1fr) auto minmax(max-content,1fr) !important;column-gap:24px !important;justify-content:normal !important}
+.qm-hd__logo{grid-column:1 !important;grid-row:1 !important;justify-self:start !important;margin-right:0 !important}
+.qm-burger{grid-column:3 !important;grid-row:1 !important;justify-self:end !important}
 .qm-hd a{text-decoration:none !important}
 :where(.qm-hd) ul,:where(.qm-hd) li{margin:0 !important;padding:0 !important;list-style:none !important}
-.qm-gnb{position:relative !important;top:auto !important;bottom:auto !important;left:auto !important;right:auto !important;height:100% !important;margin-left:0 !important;margin-right:44px !important}
+.qm-gnb{grid-column:2 !important;grid-row:1 !important;position:relative !important;top:auto !important;bottom:auto !important;left:auto !important;right:auto !important;height:100% !important;margin:0 !important;justify-content:center !important}
+.qm-gnb > ul > li > a{white-space:nowrap !important}
 
-.qm-util{position:relative !important;z-index:2 !important;display:flex !important;align-items:center !important;height:100% !important;margin-right:40px !important;transition:opacity .3s ease}
+.qm-hd__logo{height:24px !important}
+@media (max-width:768px){.qm-hd__logo{height:16px !important}}
+
+.qm-gnb .qm-gnb-sub a{padding:7px 24px !important}
+
+.qm-util{grid-column:3 !important;grid-row:1 !important;justify-self:end !important;position:relative !important;z-index:2 !important;display:flex !important;align-items:center !important;height:100% !important;margin-right:calc(35px + 40px) !important;transition:opacity .3s ease}
+@media (max-width:1820px){.qm-util{margin-right:calc(max(1.9231vw,26px) + 40px) !important}}
 .qm-util .inline-widget,.qm-util ._widget_data,.qm-util .widget,.qm-util .btn-wrap{display:flex !important;align-items:center !important;width:auto !important;height:auto !important;margin:0 !important;padding:0 !important;float:none !important;background:none !important;border:0 !important}
 .qm-util .login_btn_item{display:flex !important;align-items:center !important;margin:0 !important;padding:0 !important}
 .qm-util .login_btn_item+.login_btn_item::before,.gnb-menu-util .login_btn_item+.login_btn_item::before{content:"" !important;display:block !important;width:1px !important;height:10px !important;margin:0 12px !important;background:currentColor !important;opacity:.25}
@@ -135,9 +143,11 @@ html.qm-gnb-on body:not(:has(.main_cont01,.qm-chero)){padding-top:90px !importan
 #qm_gnb_menu .gnb-menu-util a,#qm_gnb_menu .gnb-menu-util a .text{display:inline-flex !important;align-items:center !important;gap:4px !important;margin:0 !important;padding:0 !important;border:0 !important;background:none !important;font-family:'QM Pretendard', -apple-system, BlinkMacSystemFont, sans-serif !important;font-size:15px !important;font-weight:600 !important;line-height:1.4 !important;color:#1d1714 !important;text-decoration:none !important;white-space:nowrap !important}
 #qm_gnb_menu .gnb-menu-util a:hover .text{color:#e27384 !important}
 @media (max-width:1280px){
-  .qm-gnb{margin-right:32px !important}
-  .qm-gnb ul{gap:32px !important}
-  .qm-util{margin-right:28px !important}
+  .qm-gnb > ul{gap:32px !important}
+  .qm-util{margin-right:calc(max(1.9231vw,26px) + 28px) !important}
+}
+@media (max-width:768px){
+  .qm-hd{column-gap:0 !important}
 }
 @media (max-width:1100px){
   .qm-util{display:none !important}
