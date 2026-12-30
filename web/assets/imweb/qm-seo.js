@@ -79,7 +79,7 @@
   /* 3) FAQ: 화면의 질문 목록(게시판 연동)과 같은 글을 읽어 FAQPage를 만든다 */
   function faq(){
     var nodes=[].slice.call(document.querySelectorAll('.acc-item[data-href], .qm-faq:not(.qm-cur) li[data-href]'));
-    if(!nodes.length) return false;
+    if(!nodes.length) return inline();
     var list=nodes.map(function(li){
       var q=li.querySelector('.acc-q, .q > span, .q');
       return {q:clean(q?q.textContent:'').replace(/^Q\.?\s*/,''),href:li.getAttribute('data-href')};
@@ -99,10 +99,26 @@
     return true;
   }
 
+  /* 게시판 연결이 없을 때: 화면에 보이는 질문·답변(.q/.a)을 그대로 쓴다. 게시판 렌더 대기를 위해 6초 뒤부터 */
+  function inline(){
+    if(tries<6) return false;
+    var main=[].slice.call(document.querySelectorAll('.qm-faq:not(.qm-cur) li')).map(function(li){
+      var q=li.querySelector('.q > span, .q'), a=li.querySelector('.a');
+      if(!q||!a) return null;
+      var raw=clean(q.textContent); if(!/^Q[.\s]|[?？]$/.test(raw)) return null;   // 질문 형식만(정보 아코디언 제외)
+      var tmp=document.createElement('div'); tmp.innerHTML=a.innerHTML.replace(/<br\s*\/?>/gi,' ');
+      var qt=raw.replace(/^Q\.?\s*/,''), at=clean(tmp.textContent).replace(/^A\.?\s*/,'');
+      return qt&&at?{'@type':'Question',name:qt,acceptedAnswer:{'@type':'Answer',text:at}}:null;
+    }).filter(Boolean).slice(0,30);
+    if(!main.length) return false;
+    put('qm-ld-faq',{'@context':'https://schema.org','@type':'FAQPage','@id':url+'#faq',url:url,inLanguage:'ko-KR',mainEntity:main});
+    return true;
+  }
+
   var tries=0;
   function later(){
     var done=faq();
-    if(!done && ++tries<10) setTimeout(later,1000);
+    if(!done && ++tries<12) setTimeout(later,1000);
   }
   if(document.readyState==='complete') setTimeout(later,600);
   else window.addEventListener('load',function(){ setTimeout(later,600); });
