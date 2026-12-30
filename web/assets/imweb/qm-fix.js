@@ -69,7 +69,38 @@
     setInterval(function(){ if(hold||document.hidden) return; var f=wr.children[0]; if(!f) return; var st=f.getBoundingClientRect().width;
       if(c.scrollLeft+c.clientWidth>=c.scrollWidth-4) c.scrollTo({left:0,behavior:'smooth'}); else c.scrollBy({left:st,behavior:'smooth'}); },3500);
   }
+  /* 홈 히어로(#startContent): 원본은 Swiper fade(speed 3500, delay 6500)가 활성 슬라이드에 swiper-slide-active를 붙여
+     카피(opacity 0 → qm_hero_up)를 띄운다. 아임웹엔 Swiper가 없어 카피가 안 보이던 것을 같은 동작의 페이드 슬라이더로 되살린다 */
+  function hero(root){
+    if(root.__qmHero) return;
+    var sl=root.querySelector('#main_top_slider');
+    if(!sl || sl.swiper || /swiper(-container)?-initialized/.test(sl.className)) return;
+    var ss=[].slice.call(sl.querySelectorAll('.swiper-wrapper > .swiper-slide')), n=ss.length;
+    if(!n) return;
+    root.__qmHero=1; sl.classList.add('swiper-container-fade');
+    var D=6500, S=3500, CLICK=1200, i=0, timer=null, busy=false,
+        cur=root.querySelector('.qm-hero-cur'), fill=root.querySelector('.qm-hero-bar i'), tot=root.querySelector('.qm-hero-total');
+    if(tot) tot.textContent=('0'+n).slice(-2);
+    ss.forEach(function(s,k){ s.style.transform='translate3d('+(-k*100)+'%,0,0)'; s.style.transitionProperty='opacity'; s.style.transitionDuration=S+'ms'; s.style.opacity=k?'0':'1'; });
+    function run(ms){ if(!fill) return; fill.style.transition='none'; fill.style.width='0%'; void fill.offsetWidth; fill.style.transition='width '+ms+'ms linear'; fill.style.width='100%'; }
+    function sched(ms){ clearTimeout(timer); timer=setTimeout(function(){ go(1,S); },ms); }
+    function go(dir,sp){
+      if(busy || n<2) return; busy=true; setTimeout(function(){ busy=false; },sp);
+      ss.forEach(function(s){ s.style.transitionDuration=sp+'ms'; });
+      ss[i].classList.remove('swiper-slide-active'); ss[i].style.opacity='0';
+      i=(i+dir+n)%n;
+      ss[i].style.opacity='1'; ss[i].classList.add('swiper-slide-active');
+      if(cur) cur.textContent=('0'+(i+1)).slice(-2);
+      run(sp+D); sched(sp+D);
+    }
+    var pv=root.querySelector('.qm-hero-prev'), nx=root.querySelector('.qm-hero-next');
+    if(pv) pv.addEventListener('click',function(){ go(-1,CLICK); });
+    if(nx) nx.addEventListener('click',function(){ go(1,CLICK); });
+    ss[0].classList.add('swiper-slide-active'); if(cur) cur.textContent='01';
+    run(D); sched(D);
+  }
   function scan(){
+    [].forEach.call(document.querySelectorAll('[class*="qm-w-"] #startContent'),hero);
     [].forEach.call(document.querySelectorAll('.qm-faq .a'),norm);
     [].forEach.call(document.querySelectorAll('.qm-wrv-bar i'),bar);
     [].forEach.call(document.querySelectorAll('[class*="qm-w-"] .rection05'),function(s){ if(!s.__qmRv) rv(s); });
