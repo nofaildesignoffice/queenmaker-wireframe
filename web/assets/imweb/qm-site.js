@@ -1,7 +1,7 @@
 /* 퀸메이커 아임웹 전역 스크립트 (헤더 코드에서 불러옴 · 늦게 불러와도 동작)
    A. 등장 애니메이션
       - 글자: 아래→위 슬라이드 + 블러인 / 버튼·이미지·표·카드: 페이드인
-      - 화면에 보이는 위쪽 요소부터 차례로. 기본 0.5초 간격, 한꺼번에 8개 넘게 들어오면 간격을 줄여 약 4초 안에 다 보여 줌
+      - 화면에 보이는 위쪽 요소부터 차례로. 기본 0.25초 간격, 한꺼번에 8개 넘게 들어오면 간격을 줄여 약 2초 안에 다 보여 줌
       - 카드 그리드는 카드 단위로 왼쪽→오른쪽. 이미지가 늦게 받아져도 순서는 그대로 지킴
       - 위젯이 읽히는 즉시 숨김 상태를 걸어, 보였다가 사라지는 깜빡임이 없게 함(그래서 헤더 코드에서 실행)
       - 검색·AI 수집 로봇, '동작 줄이기' 설정, 관리자·미리보기 프레임에서는 끔(내용이 처음부터 그대로 보임)
@@ -13,11 +13,11 @@ if(window.__qmSite)return;window.__qmSite=1;
 var W=window,d=document,root=d.documentElement;
 
 /* ---------- A. 등장 애니메이션 ---------- */
-var BASE=500,      /* 요소 사이 간격(ms) */
-    BUDGET=4000,   /* 한꺼번에 쌓인 요소를 다 보여 주는 데 쓰는 최대 시간(ms). 8개까지는 0.5초 간격, 더 많으면 간격 = BUDGET / 개수 */
-    MINGAP=100,    /* 간격 하한 */
+var BASE=250,      /* 요소 사이 간격(ms) */
+    BUDGET=2000,   /* 한꺼번에 쌓인 요소를 다 보여 주는 데 쓰는 최대 시간(ms). 8개까지는 0.25초 간격, 더 많으면 간격 = BUDGET / 개수 */
+    MINGAP=60,     /* 간격 하한 */
     WINDOW=60,     /* 같은 순간 화면에 들어온 요소를 한 묶음으로 모으는 시간 */
-    DUR=950,       /* 전환 시간(ms) : 아래 CSS와 맞춤 */
+    DUR=750,       /* 전환 시간(ms) : 아래 CSS와 맞춤 */
     IMGWAIT=2500,  /* 이미지가 덜 받아졌을 때 기다리는 최대 시간 */
     CSSWAIT=4000,  /* 스타일시트를 기다리는 최대 시간 */
     HOLD=1200;     /* 페이지를 다 읽기 전에는 등장을 시작하지 않고 기다리는 최대 시간(늦게 끼어드는 타이틀이 순서를 흐트러뜨리지 않게) */
@@ -31,8 +31,8 @@ var LATE=!!d.body;   /* 본문이 이미 그려진 뒤에 불려 온 경우 : �
 var HID='.qv-wait.qv-wait.qv-wait.qv-wait.qv-wait,.qv-p.qv-p.qv-p.qv-p.qv-p';
 var CSS=HID+'{opacity:0!important}'
   +'.qv-t0{translate:0 28px!important;filter:blur(8px)!important}'
-  +'.qv-tin{transition:opacity .9s cubic-bezier(.22,1,.36,1),translate .9s cubic-bezier(.22,1,.36,1),filter .9s cubic-bezier(.22,1,.36,1)!important}'
-  +'.qv-fin{transition:opacity .9s ease!important}'
+  +'.qv-tin{transition:opacity .7s cubic-bezier(.22,1,.36,1),translate .7s cubic-bezier(.22,1,.36,1),filter .7s cubic-bezier(.22,1,.36,1)!important}'
+  +'.qv-fin{transition:opacity .7s ease!important}'
   +'.qv-na{animation:none!important}'
   /* 위젯 자체의 묶음 등장(reveal-up)은 끄고 이 스크립트가 요소별로 대신함 */
   +'html.qv-on .qmw .reveal-up:not(.qm-pore){opacity:1!important;animation:none!important}'
